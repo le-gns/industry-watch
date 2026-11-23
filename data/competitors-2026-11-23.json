@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-23",
+ "generated_at": "2026-11-23T08:27:11.374303+00:00",
+ "item_count": 3,
+ "feeds_ok": 93,
+ "feeds_failed": 10,
+ "items": [
+  {
+   "title": "ShopeeVIP+ just got more perks. YouTube Premium Lite is the latest addition to the subscription, joining Netflix access and other shopping perks to bring entertainment and shopping together in one plan. To learn more, read the full article: https://tinyurl.com/6p",
+   "url": "https://www.facebook.com/abscbnNEWS/photos/shopeevip-just-got-more-perks-youtube-premium-lite-is-the-latest-addition-to-the/1777694737739108/",
+   "source": "Facebook",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-11-23T05:59:48+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Home stretch! 🏁 How's your Reading Challenge going? https://t.co/CrKu6AKQwQ",
+   "url": "https://x.com/goodreads/status/2124503179253489814",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-11-22T14:00:03.000Z",
+   "snippet": "Home stretch! 🏁 How's your Reading Challenge going? https://t.co/CrKu6AKQwQ"
+  },
+  {
+   "title": "The 10 Best Books for 'Sopranos' Fans, Ranked According to Goodreads",
+   "url": "https://collider.com/books-like-the-sopranos-ranked-goodreads/",
+   "source": "Collider",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-11-23T01:03:00+00:00",
+   "snippet": ""
+  }
+ ]
+}

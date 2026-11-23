@@ -1,0 +1,487 @@
+{
+ "date": "2026-11-23",
+ "generated_at": "2026-11-23T08:25:28.512282+00:00",
+ "lookback_hours": 30,
+ "item_count": 43,
+ "google_news_links": 37,
+ "google_news_resolved": 32,
+ "feeds_ok": 49,
+ "feeds_failed": 24,
+ "items": [
+  {
+   "title": "Japan vs. Brazil 2026 livestream: How to watch International Friendly for free",
+   "url": "https://mashable.com/entertainment/japan-brazil-international-friendly-2026-live-stream-for-free",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-22T04:07:16+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "What price hike? The Dell XPS 13 is on sale for only $600 at Best Buy — save $200",
+   "url": "https://mashable.com/tech/sept-9-dell-xps-13-512gb-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-22T10:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Creators' Choice 2026: The best creator-approved tools and gear",
+   "url": "https://mashable.com/life/creators-choice-awards-winners-best-gear-tools-2026",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-22T10:00:36+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Top Online Marketplaces in Europe: Amazon Remains With the Biggest Market Share",
+   "url": "https://tynmagazine.com/top-online-marketplaces-in-europe-amazon-remains-with-the-biggest-market-share/",
+   "source": "TyN Magazine",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-23",
+   "published": "2026-11-22T13:07:04+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "AirPods Pro 3 Drop to $169.99 in Amazon Black Friday Sale",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzS0xNVENBZlBVeHNITDVXR3JpS3Q2aG9STUxsYWY5alhtRUh4NlVhajR0R3pwTXF1SURCcVd2YkY5NDhvRVEta1p4V0tzWUxIQTlYelY1ZFpHNk85dlp1X3pBd2J2dw?oc=5",
+   "source": "MacRumors",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-22T20:52:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Kids Underwear Bundle Market To 2035: Premium Claims and Inclusive Sizing Drive Value Growth - News and Statistics",
+   "url": "https://www.indexbox.io/blog/kids-underwear-bundle-market-forecast-to-2035-value-growth-driven-by-premium-material-claims-and-inclusive-sizing/",
+   "source": "IndexBox",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-23",
+   "published": "2026-11-22T21:51:06+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Best Amazon Prime Day deals from Apple, Dyson and more",
+   "url": "https://abc7ny.com/post/best-prime-big-deal-days-deals-home-goods-tech-devices/17954859/",
+   "source": "ABC7 New York",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-22T23:15:30+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "prime day"
+   ]
+  },
+  {
+   "title": "Medicube Faces Backlash Over Racist TikTok Affiliate Marketing",
+   "url": "https://beautymatter.com/articles/medicubes-tiktok-reckoning",
+   "source": "BeautyMatter",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-22T23:49:10+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "affiliate"
+   ]
+  },
+  {
+   "title": "The best free deals ahead of Black Friday: Get Kindle+, Audible, Apple Music, and more for free",
+   "url": "https://mashable.com/tech/best-early-black-friday-free-live-deals-2026",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-23T02:03:18+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "The best early Black Friday trading card deals: Pokémon, Magic: The Gathering, and Yu-Gi-Oh! on sale",
+   "url": "https://mashable.com/life/best-early-black-friday-trading-card-live-deals-2026",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-23T03:34:47+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Meghan Markle thinks 'she's doing right by King Charles' with one major move",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTW9QRnBDS3RadGQxbVZZTmpaR1dna3VOdkd5LVUwQmVaRXJyTjV0RnRIamJYV2NZLWVvVFJOWFNqV2ZmM2htVlQtSjNwYnBEUjRDai1rOXBnWnRKNWZ1bVQ0Tl91NmJRMzZBSjI1aXRFLUxoUzVLZkRzSzJBV2NDRlZDTQ?oc=5",
+   "source": "AOL.co.uk",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-11-22T04:56:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "How to Keep Your Link-in-Bio Page From Getting Hacked",
+   "url": "https://www.cyberkendra.com/2026/11/how-to-keep-your-link-in-bio-page-from-getting-hacked.html",
+   "source": "Cyber Kendra",
+   "group": "Competitors",
+   "feed_id": "gnews-10",
+   "published": "2026-11-22T07:20:29+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "link-in-bio"
+   ]
+  },
+  {
+   "title": "Meghan pays respect to 'father-like' King Charles with latest UK move",
+   "url": "https://www.geo.tv/latest/692175-meghan-pays-respect-to-father-like-king-charles-with-latest-uk-move",
+   "source": "Geo News",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-11-22T10:40:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Red & Gold Christmas Planters | Three Pots, One Front Porch",
+   "url": "https://youtu.be/pFxFOSj7gUg",
+   "source": "YouTube",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-11-22T14:00:19+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "'Ted Lasso's latest cameo is proof of Season 4's identity crisis",
+   "url": "https://mashable.com/entertainment/ted-lasso-season-4-jamie-tartt-problem",
+   "source": "Mashable",
+   "group": "Competitors",
+   "feed_id": "gnews-12",
+   "published": "2026-11-22T16:53:07+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "lasso"
+   ]
+  },
+  {
+   "title": "Ted Lasso’s dating profile problem says a lot about the show itself",
+   "url": "https://mashable.com/entertainment/ted-lasso-season-4-dating-profile-episode-length",
+   "source": "Mashable",
+   "group": "Competitors",
+   "feed_id": "gnews-12",
+   "published": "2026-11-23T05:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "lasso"
+   ]
+  },
+  {
+   "title": "'Ted Lasso' bungled Nate Shelly's redemption arc",
+   "url": "https://mashable.com/article/ted-lasso-nate-quit-villain-redemption-arc",
+   "source": "Mashable",
+   "group": "Competitors",
+   "feed_id": "gnews-12",
+   "published": "2026-11-23T05:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "lasso"
+   ]
+  },
+  {
+   "title": "Why Platforms Are Betting on Mid-Tier Creators",
+   "url": "https://www.kentertechhub.com/creator-middle-class-en/",
+   "source": "K-EnterTech Hub",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-11-22T06:11:08+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Instagram expands affiliate links to Shein, Lowe’s, and Halara",
+   "url": "https://www.markhub24.com/post/instagram-expands-affiliate-links-to-shein-lowe-s-and-halara",
+   "source": "MarkHub24",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-11-22T09:07:54+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "affiliate",
+    "instagram"
+   ]
+  },
+  {
+   "title": "YouTube adds co-view counts to CTV metrics",
+   "url": "https://www.socialmediatoday.com/news/youtube-adds-co-view-counts-to-ctv-metrics/875425/",
+   "source": "Social Media Today",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-social-media-today",
+   "published": "2026-11-22T22:03:38+00:00",
+   "snippet": "The platform will now CTV view counts based on television industry standards, and apply those new view counts across formats moving forward.",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Instagram chief shares Muse tips for social media managers",
+   "url": "https://www.socialmediatoday.com/news/instagram-chief-shares-muse-tips-for-social-media-managers/875426/",
+   "source": "Social Media Today",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-social-media-today",
+   "published": "2026-11-22T22:13:38+00:00",
+   "snippet": "Adam Mosseri told Marina Mogilko, aka Silicon Valley Girl, that the artificial intelligence agent can help with ideation and trend discovery.",
+   "matched_keywords": [
+    "instagram"
+   ]
+  },
+  {
+   "title": "ShopeeVIP+ just got more perks. YouTube Premium Lite is the latest addition to the subscription, joining Netflix access and other shopping perks to bring entertainment and shopping together in one plan. To learn more, read the full article: https://tinyurl.com/6p",
+   "url": "https://www.facebook.com/abscbnNEWS/photos/shopeevip-just-got-more-perks-youtube-premium-lite-is-the-latest-addition-to-the/1777694737739108/",
+   "source": "Facebook",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-11-23T05:59:48+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Man, 20s, arrested after woman forced from car in Cork hijacking",
+   "url": "https://extra.ie/2026/11/22/news/irish-news/cork-hijacking",
+   "source": "Extra.ie",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-17",
+   "published": "2026-11-22T14:28:58+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "D+ Research: Brand’s holiday marketing tactics shift in 2026",
+   "url": "https://digiday.com/marketing/d-research-brands-holiday-marketing-tactics-shift-in-2026/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-11-23T05:01:00+00:00",
+   "snippet": "Holiday marketing is changing: CTV/streaming and TV ads are gaining traction in 2026.",
+   "matched_keywords": []
+  },
+  {
+   "title": "The Rundown: BADBOX 3.0, the CTV ad fraud scheme generating 40 billion bid requests a day",
+   "url": "https://digiday.com/media-buying/the-rundown-badbox-3-0-the-ctv-ad-fraud-scheme-generating-40-billion-bid-requests-a-day/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-11-23T05:01:00+00:00",
+   "snippet": "HUMAN Security's latest investigation queries the effectiveness of CTV verification safeguards.",
+   "matched_keywords": []
+  },
+  {
+   "title": "Gap Inc. is betting on ‘fashiontainment’ to fuel growth",
+   "url": "https://digiday.com/marketing/gap-inc-is-betting-on-fashiontainment-to-fuel-growth/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-11-23T05:01:00+00:00",
+   "snippet": "Gap Inc. has tapped boy band Just Your Type (JYT) for a multi-year partnership and launched “The Agency,” a scripted microseries made for Banana Republic.",
+   "matched_keywords": []
+  },
+  {
+   "title": "Brands boost Black Friday CTV, retail and search spending",
+   "url": "https://digiday.com/media-buying/brands-boost-black-friday-ctv-retail-and-search-spending/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-11-23T05:01:00+00:00",
+   "snippet": "Advertisers continue to increase investments on the retail weekend but AI, tariffs and discounting pressure present banana skins.",
+   "matched_keywords": []
+  },
+  {
+   "title": "Hybrid won the in-housing debate, at least among the largest advertisers",
+   "url": "https://digiday.com/media-buying/hybrid-won-the-in-housing-debate-at-least-among-the-largest-advertisers/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-11-23T05:01:00+00:00",
+   "snippet": "The shift has been playing for the best part of a decade. COMvergence’s first Global Advertiser Survey shows had far its got. T",
+   "matched_keywords": []
+  },
+  {
+   "title": "Media Buying Briefing: The midterm elections offer a window into media buying for ’28",
+   "url": "https://digiday.com/media-buying/media-buying-briefing-the-midterm-elections-offer-a-window-into-media-buying-for-28/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-11-23T05:01:00+00:00",
+   "snippet": "With more than $12 billion spent this year, expectations are that number will only rise in 2028, with lots more spent as early as Q2 2027. Where will it be spent?",
+   "matched_keywords": []
+  },
+  {
+   "title": "Why Mobile Apps Treasure Downtime; Terms Of Non-Endearment",
+   "url": "https://www.adexchanger.com/daily-news-roundup/monday-23112026/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-11-23T05:03:51+00:00",
+   "snippet": "Why don’t more apps double as mobile games?; OpenAI is already tweaking ChatGPT’s business hub; and Bending Spoons is building an army. The post Why Mobile Apps Treasure Downtime; Terms Of Non-Endearment appeared first on AdExchanger .",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "The Trade Desk Can Win Again By Embracing Objectivity And Letting Go Of The Open Web",
+   "url": "https://www.adexchanger.com/data-driven-thinking/the-trade-desk-can-win-again-by-embracing-objectivity-and-letting-go-of-the-open-web/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-11-23T05:35:30+00:00",
+   "snippet": "Wall Street loves to pile on ad tech. They’re all about you when you’re up and quick to dismiss you when you’re down. No company has felt the highs and lows of being public quite like The Trade Desk (TTD), which, outside of AppLovin and the Magnificent 7, is the best company to emerge from […] The p",
+   "matched_keywords": []
+  },
+  {
+   "title": "AI Needs To Cite Its Sources. This Consumer Intelligence Platform Ensures It Does",
+   "url": "https://www.adexchanger.com/ai/ai-needs-to-cite-its-sources-this-consumer-intelligence-platform-ensures-it-does/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-11-23T07:00:38+00:00",
+   "snippet": "Stravito uses a variety of data sources to build out AI personas for different audiences, and touts a “glass box” approach to AI. The post AI Needs To Cite Its Sources. This Consumer Intelligence Platform Ensures It Does appeared first on AdExchanger .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Turkey forces Google to let news sites exit AI Overviews but stay in search",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanZyeTBENVVNa05paGJ2TFFJWmhBU1VrSnhzZjVPbFJ1YkdUeXhCcHJzcExaNU9IbE42cVZ4Q2duX3hUY3ByckZnOUp4d2ltOGFwc2E0UW1kcU93VHdqOEZCcUpOY2ZMTzZGXzAwVkNyblNRaW9oWVhXVE85Q1ItQ1l3Q1prekF2MWFGY2pMM09IVFhEQ1hQbg?oc=5",
+   "source": "PPC Land",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-11-22T06:55:37+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "ai overviews"
+   ]
+  },
+  {
+   "title": "Bing Opens AI Overviews to Ads in Every Market Except China",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTUxibWFwSWZ1RDVZZG95cTNpOFo0UFpoclB3M3pJc1hVRkNjQnpOblZ1Q2hHYnk2Q2hpUDVnbW1LRmoxY3pfcUV4ZXk0Qks5NzFaNUc1UXVWcjFWMVZNTjFn?oc=5",
+   "source": "https://www.thekeyword.co/",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-11-22T15:37:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "ai overviews"
+   ]
+  },
+  {
+   "title": "Site exits Google AI Overviews and AI Mode, clicks barely move",
+   "url": "https://ppc.land/site-exits-google-ai-overviews-and-ai-mode-clicks-barely-move/",
+   "source": "PPC Land",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-11-22T18:05:38+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "ai mode",
+    "ai overviews"
+   ]
+  },
+  {
+   "title": "OpenAI Calls For Leading AI Firms to Agree on AI Development Limits",
+   "url": "https://www.theinformation.com/briefings/openai-calls-leading-ai-firms-agree-ai-development-limits",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-11-22T21:08:15+00:00",
+   "snippet": "OpenAI’s chief scientist called for leading AI model developers to agree on limits that they won’t cross “until our ability to understand and monitor AI behavior achieve a certain concrete milestone.” “I’d like an industry standard that specifies a first limit on development, measured by some ...",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
+   "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+   "source": "TechCrunch",
+   "group": "AI search & shopping",
+   "feed_id": "src-techcrunch",
+   "published": "2026-11-22T21:14:07+00:00",
+   "snippet": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "OpenAI's agents finish 46% of long tasks as Ireland logs 9 halted AI launches",
+   "url": "https://ppc.land/openais-agents-finish-46-of-long-tasks-as-ireland-logs-9-halted-ai-launches/",
+   "source": "PPC Land",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-11-23T06:10:39+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "No Cure Without Evidence? AI Overviews Cut Clicks 40% and Give Users Nothing",
+   "url": "https://www.digitalinformationworld.com/2026/11/no-cure-without-evidence-ai-overviews.html",
+   "source": "Digital Information World",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-11-23T07:49:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "ai overviews"
+   ]
+  },
+  {
+   "title": "CraveBooks Launches 10-Day Black Friday Author Promotion Sale Offering Up to 50% Off Book Marketing Campaigns",
+   "url": "https://www.einnews.com/pr_news/958241132/cravebooks-launches-10-day-black-friday-author-promotion-sale-offering-up-to-50-off-book-marketing-campaigns",
+   "source": "EIN News",
+   "group": "Books & publishing",
+   "feed_id": "gnews-21",
+   "published": "2026-11-22T13:20:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "author",
+    "book marketing"
+   ]
+  },
+  {
+   "title": "Nazo Box Review: Create Murder Mystery Nonogram Books for KDPYouTube description",
+   "url": "https://youtu.be/KG9v-jpfVa0",
+   "source": "YouTube",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-11-22T22:14:01+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Technical Analysis of KDP / Tether PERPETUAL FUTURES (MEXC:KDPUSDT.P)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yNWcwNkMyVXY5VXlRSUJkYW9TWlE4SjIzM1ktTlVIaEtZTFJFemJlQ1NEellaTkxRMlpfbVRGSzl3VnB0MWtZcUk0N04tcmp6SEZKNk5taF9pMl9iZFhUVloxZWhOc000?oc=5",
+   "source": "TradingView",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-11-22T22:56:07+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "kdp"
+   ]
+  },
+  {
+   "title": "What Japan doesn't tell you about its rules 🇯🇵 |S8, EP175",
+   "url": "https://t.co/EuDwOUoBuj",
+   "source": "Howl.Link",
+   "group": "Geniuslink/brand mentions",
+   "feed_id": "gnews-14",
+   "published": "2026-11-22T15:00:02+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  }
+ ]
+}

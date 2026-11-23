@@ -1,0 +1,37 @@
+{
+ "date": "2026-11-23",
+ "summary": [
+  "Very quiet: Lasso, URLgenius, Button/Posttap and Amazon's tools had nothing new.",
+  "A creator-safety guide on link-in-bio hijacks uses Beacons as its example: a takeover sends every follower click, and the commission, wherever the attacker wants.",
+  "Goodreads is pushing its year-end Reading Challenge."
+ ],
+ "competitors": [
+  {
+   "id": "beacons",
+   "name": "Beacons",
+   "items": [
+    {
+     "title": "How to Keep Your Link-in-Bio Page From Getting Hacked",
+     "url": "https://www.cyberkendra.com/2026/11/how-to-keep-your-link-in-bio-page-from-getting-hacked.html",
+     "source": "Cyber Kendra",
+     "published": "2026-11-22T07:20:29+00:00",
+     "type": "blog",
+     "why": "Link-in-bio pages are now a big enough revenue route to be worth hijacking, so security is becoming a selling point."
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "items": [
+    {
+     "title": "Home stretch! 🏁 How's your Reading Challenge going? https://t.co/CrKu6AKQwQ",
+     "url": "https://x.com/goodreads/status/2124503179253489814",
+     "source": "X @goodreads",
+     "published": "2026-11-22T14:00:03.000Z",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}
