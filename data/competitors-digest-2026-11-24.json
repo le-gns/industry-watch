@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-24",
+ "summary": [
+  "Quiet: Lasso, URLgenius and Button/Posttap had nothing new.",
+  "Amazon's tools: Inc. looks at Instagram's new direct Amazon affiliate links and what creators should check before relying on them for Cyber Week.",
+  "Sovrn, Pretty Links and YouTube Shopping are all in Black Friday mode: deal roundups, discounts and nudges to tag products.",
+  "Lnk.Bio signup forms now sync more subscriber details to 36 email and CRM tools."
+ ],
+ "competitors": [
+  {
+   "id": "amazon",
+   "name": "Amazon's own tools (OneLink, Associates, Influencer)",
+   "priority": true,
+   "items": [
+    {
+     "title": "Instagram now allows creators to link straight to Amazon. Here's what to check before going all-in on Cyber Week",
+     "url": "https://www.inc.com/temilola-agbede/instagram-creators-amazon-affiliate-links-cyber-week-margins/91440737",
+     "source": "Inc.com",
+     "published": "2026-11-23T16:04:53+00:00",
+     "type": "news",
+     "why": "Amazon's affiliate links now live inside Instagram itself, so more of the creator-to-Amazon path is controlled by the two platforms."
+    }
+   ]
+  },
+  {
+   "id": "sovrn",
+   "name": "Sovrn Compare / Sovrn Commerce",
+   "items": [
+    {
+     "title": "Commerce Cyber Week deals & trending merchants",
+     "url": "https://www.sovrn.com/blog/commerce-cyber-week-deals-trending-merchants/",
+     "source": "sovrn.com",
+     "published": "2026-11-23T19:11:32+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "items": [
+    {
+     "title": "your to-do ~before~ you hit publish this week: tag your products on YouTube Shopping",
+     "url": "https://x.com/YouTubeCreators/status/2124964457923178754",
+     "source": "X @YouTubeCreators",
+     "published": "2026-11-23T20:33:01.000Z",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "prettylinks",
+   "name": "Pretty Links Pro",
+   "items": [
+    {
+     "title": "The best WordPress Black Friday deals 2026: up to 70% off PrettyLinks + more",
+     "url": "https://prettylinks.com/blog/wordpress-black-friday-deals/",
+     "source": "prettylinks.com",
+     "published": "2026-11-23T15:00:00+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "lnkbio",
+   "name": "lnk.bio",
+   "items": [
+    {
+     "title": "LnkBio signup forms now sync names, phone numbers, company details & more to 36 email and CRM tools",
+     "url": "https://www.linkedin.com/posts/lnkbio_sync-more-subscriber-details-with-your-favorite-activity-7530596952833507328-J42V",
+     "source": "LinkedIn · Lnk.Bio",
+     "published": "2026-11-23T11:43:45+00:00",
+     "type": "product"
+    }
+   ]
+  }
+ ]
+}

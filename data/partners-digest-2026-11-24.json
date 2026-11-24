@@ -1,0 +1,56 @@
+{
+ "date": "2026-11-24",
+ "summary": [
+  "impact.com: Hello Partner says Instagram's affiliate expansion leans on networks such as impact.com, and new impact.com research says AI is reshaping how shoppers start product searches.",
+  "Partnerize warns that AI shopping could bring back a 'paid inclusion' problem, and asks who gets credit when AI shapes a sale without a click.",
+  "Rakuten Advertising shared a survey of ~1,000 shoppers in five markets suggesting creator programs convert better than last-click reports show."
+ ],
+ "partners": [
+  {
+   "id": "impact",
+   "name": "Impact (impact.com)",
+   "items": [
+    {
+     "title": "Instagram's affiliate expansion leans on networks such as impact.com",
+     "url": "https://hellopartner.com/instagrams-affiliate-expansion-leans-on-networks-such-as-impact-com/",
+     "source": "Hello Partner",
+     "published": "2026-11-23T10:27:45+00:00",
+     "type": "news"
+    },
+    {
+     "title": "Impact.com research shows AI reshaping product search behaviour",
+     "url": "https://mumbrella.com.au/impact-com-research-shows-ai-reshaping-product-search-behaviour-945648",
+     "source": "Mumbrella",
+     "published": "2026-11-24T00:48:59+00:00",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "partnerize",
+   "name": "Partnerize",
+   "items": [
+    {
+     "title": "We've seen this movie before. AI's paid inclusion problem is coming.",
+     "url": "https://partnerize.com/resources/blog/weve-seen-this-movie-before-ais-paid-inclusion-problem-is-coming",
+     "source": "partnerize.com",
+     "published": "2026-11-23T14:30:08+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "rakuten",
+   "name": "Rakuten Advertising",
+   "items": [
+    {
+     "title": "Your creator program is probably converting better than your last-click report says (survey of ~1,000 shoppers across five markets)",
+     "url": "https://www.linkedin.com/posts/rakutenadvertising_creators-are-the-shortlist-builders-activity-7530721905264254976-46By",
+     "source": "LinkedIn · Rakuten Advertising",
+     "published": "2026-11-23T20:00:16+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

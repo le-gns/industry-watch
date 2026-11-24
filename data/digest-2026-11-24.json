@@ -1,0 +1,155 @@
+{
+ "date": "2026-11-24",
+ "intro": "A fairly quiet start to Black Friday week. The themes: AI assistants becoming a real shopping route (and retailers setting terms for them), Meta and Whatnot chasing TikTok Shop, and Google saying AI search leaves less room for thin content. Reddit feeds were rate-limited today, so there are no Reddit items.",
+ "must_reads": [
+  {
+   "title": "Amazon is buying ChatGPT ads while blocking OpenAI crawlers",
+   "url": "https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/",
+   "source": "Digiday",
+   "published": "2026-11-24T05:01:00+00:00",
+   "why": "Why it matters for Geniuslink: Amazon is paying to reach shoppers inside ChatGPT while refusing to let it read Amazon's pages, and ChatGPT sends people to Amazon search results rather than product pages. Where a shopper lands after an AI answer is becoming messy and contested, which makes the final link more important."
+  },
+  {
+   "title": "Walmart is letting Meta's Muse shop its shelves — but on its own terms",
+   "url": "https://digiday.com/marketing/walmart-is-letting-metas-muse-shop-its-shelves-but-on-its-own-terms/",
+   "source": "Digiday",
+   "published": "2026-11-24T05:01:00+00:00",
+   "why": "Why it matters for Geniuslink: Walmart is giving Meta's AI agent access only through a gateway Walmart controls. Big retailers are starting to decide how AI agents reach their stores, a new layer between a recommendation and a sale."
+  },
+  {
+   "title": "AI will touch a fifth of Cyber Week sales. Who gets paid?",
+   "url": "https://hellopartner.com/ai-will-touch-a-fifth-of-cyber-week-sales-who-gets-paid/",
+   "source": "Hello Partner",
+   "published": "2026-11-23T19:03:00+00:00",
+   "why": "Why it matters for Geniuslink: Salesforce expects AI tools to influence about 21% of Cyber Week online sales. If more buying starts in a chatbot, the open question is who gets credit and commission, a live issue for every affiliate link."
+  },
+  {
+   "title": "Whatnot and Meta are taking aim at TikTok Shop's Black Friday crown",
+   "url": "https://www.tubefilter.com/2026/11/23/whatnot-and-meta-are-taking-aim-at-tiktok-shops-black-friday-crown/",
+   "source": "Tubefilter",
+   "published": "2026-11-23T22:39:00+00:00",
+   "why": "Why it matters for Geniuslink: More platforms want creators selling inside their own apps. Each one builds its own shopping system, so creators selling across several platforms have more separate links and rules to manage."
+  },
+  {
+   "title": "Google's Liz Reid: AI search has less room for commodity content",
+   "url": "https://searchengineland.com/google-liz-reid-ai-search-commodity-content-502839",
+   "source": "Search Engine Land",
+   "published": "2026-11-23T16:36:00+00:00",
+   "why": "Why it matters for Geniuslink: Google's head of Search says AI answers make shallow pages less valuable, but trusted opinions and recommendations still matter. That favours creators and review sites with a real point of view, the people who rely on affiliate links."
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI search & shopping",
+   "items": [
+    {
+     "title": "This Black Friday, more shoppers are asking AI what to buy instead of creators",
+     "url": "https://whatstrending.com/this-black-friday-more-shoppers-are-asking-ai-what-to-buy-instead-of-creators/",
+     "source": "What's Trending",
+     "published": "2026-11-23T22:32:00+00:00",
+     "summary": "Salesforce: AI traffic to retailer sites up 104% year on year; a Syracuse survey says shoppers still buy from creators."
+    },
+    {
+     "title": "Google AI cites social media 52% more, ChatGPT 44% less: study",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHlrLUl1b1hxSEFoV0hucGVfd3BMaEN3d19md2xMdllXbmVoR2hNMW9LbjRiQ1RFcjk2b1ltQ1JKRUl2VGtzaXN4VXVLUHNDdXZXWXpzalJYVFRCbHFSNXhVWW1IYnFHZEpzUXd3bnFXd055WGFyUFZMT0RhcExhcTJObG9VWUtLRnJDS3FULTNtZw?oc=5",
+     "source": "Search Engine Land",
+     "published": "2026-11-23T14:51:00+00:00"
+    },
+    {
+     "title": "Google Search's AI Mode can now tap into Drive and Wallet for more personalized responses",
+     "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+     "source": "TechCrunch",
+     "published": "2026-11-23T19:14:00+00:00"
+    },
+    {
+     "title": "Navigating AI search: how we're advocating and building for publishers",
+     "url": "https://www.mediavine.com/blog/mediavine-ai-scraping-search-update/",
+     "source": "Mediavine",
+     "published": "2026-11-23T20:08:00+00:00"
+    },
+    {
+     "title": "Even more AI Overviews replace brands in Google search results",
+     "url": "https://www.techjuice.pk/google-ai-overviews-brand-traffic-displacement/",
+     "source": "TechJuice",
+     "published": "2026-11-23T06:41:00+00:00"
+    },
+    {
+     "title": "OpenAI's new shopping strategy; what advertisers are thankful for",
+     "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-24112026/",
+     "source": "AdExchanger",
+     "published": "2026-11-24T05:03:00+00:00"
+    },
+    {
+     "title": "New agentic commerce guide launches as 22% report blocked purchases",
+     "url": "https://www.martechcube.com/new-agentic-commerce-guide-launches-as-22-report-blocked-purchases/",
+     "source": "MarTech Cube",
+     "published": "2026-11-23T08:37:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Creator economy & social platforms",
+   "items": [
+    {
+     "title": "Meta launches Achados in Brazil, a standalone app combining Facebook and Instagram listings",
+     "url": "https://www.netinfluencer.com/meta-launches-achados-in-brazil-a-standalone-app-combining-facebook-and-instagram-listings/",
+     "source": "Net Influencer",
+     "published": "2026-11-23T12:52:00+00:00"
+    },
+    {
+     "title": "Social Snowball turns its affiliate sales data into a marketplace for performance-based creator deals",
+     "url": "https://www.netinfluencer.com/social-snowball-turns-its-affiliate-sales-data-into-a-marketplace-for-performance-based-creator-deals/",
+     "source": "Net Influencer",
+     "published": "2026-11-23T13:31:00+00:00"
+    },
+    {
+     "title": "Why brands are writing no-AI clauses into creator deals",
+     "url": "https://digiday.com/future-of-tv/why-brands-are-writing-no-ai-clauses-into-creator-deals/",
+     "source": "Digiday",
+     "published": "2026-11-24T05:01:00+00:00"
+    },
+    {
+     "title": "Creator economy to hit $116 billion as brands hike spending — report",
+     "url": "https://www.mmm-online.com/news/creator-economy-to-hit-116-billion-as-brands-hike-spending-report/",
+     "source": "Medical Marketing and Media",
+     "published": "2026-11-23T16:00:00+00:00"
+    },
+    {
+     "title": "How creator agencies are taking on more of brands' marketing work",
+     "url": "https://adage.com/agencies/aa-independent-creator-marketing-holding-companies-full-service-influencer-linqia-billion-dollar-boy/",
+     "source": "Ad Age",
+     "published": "2026-11-23T10:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Affiliate industry",
+   "items": [
+    {
+     "title": "The affiliate channel has moved up the funnel",
+     "url": "https://www.thedrum.com/industry-insight/the-affiliate-channel-has-moved-up-the-funnel",
+     "source": "The Drum",
+     "published": "2026-11-23T10:02:00+00:00"
+    },
+    {
+     "title": "PwC forecasts £6.6bn Black Friday after last year fell short of its call",
+     "url": "https://hellopartner.com/pwc-forecasts-6-6bn-black-friday-after-last-year-fell-short-of-its-call/",
+     "source": "Hello Partner",
+     "published": "2026-11-23T08:55:00+00:00"
+    },
+    {
+     "title": "New Google back button hijacking FAQ",
+     "url": "https://searchengineland.com/new-google-back-button-hijacking-faq-502806",
+     "source": "Search Engine Land",
+     "published": "2026-11-23T15:21:00+00:00"
+    },
+    {
+     "title": "This Week in M&A Issue #264",
+     "url": "https://empireflippers.com/this-week-in-ma-issue-264/",
+     "source": "Empire Flippers",
+     "published": "2026-11-23T08:35:00+00:00"
+    }
+   ]
+  }
+ ]
+}
