@@ -1,0 +1,65 @@
+{
+ "date": "2026-11-25",
+ "summary": [
+  "Quiet: Lasso, URLgenius and Button/Posttap had nothing new.",
+  "Amazon's tools: Meta confirmed details of Instagram's Amazon affiliate links: up to 30 products per reel, links open the Amazon app, and Instagram takes no cut.",
+  "Goodreads Choice Awards final-round voting is open, which drives a lot of book discovery this week.",
+  "LTK and Bitly posted brand content only: creator trust (LTK) and a school using one short link for everything (Bitly)."
+ ],
+ "competitors": [
+  {
+   "id": "amazon",
+   "name": "Amazon's own tools (OneLink, Associates, Influencer)",
+   "priority": true,
+   "items": [
+    {
+     "title": "Instagram provides influencers direct links to Amazon accounts",
+     "url": "https://chainstoreage.com/instagram-provides-influencers-direct-links-amazon-accounts",
+     "source": "Chain Store Age",
+     "published": "2026-11-24T16:58:00+00:00",
+     "type": "news",
+     "why": "Creators connect Instagram and Amazon Influencer accounts and links go straight to the Amazon app, so the Instagram-to-Amazon path is now built by the two platforms themselves, for one store only."
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "items": [
+    {
+     "title": "Voting Begins for the Final Round of the 2026 Goodreads Choice Awards",
+     "url": "https://bookriot.com/2026-goodreads-choice-awards-final-round/",
+     "source": "Book Riot",
+     "published": "2026-11-24T14:42:00+00:00",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "ltk",
+   "name": "LTK",
+   "items": [
+    {
+     "title": "What do brands actually look for in creators? Trust.",
+     "url": "https://www.linkedin.com/posts/shopltk_what-do-brands-actually-look-for-in-creators-activity-7531080516796690433-bQHR",
+     "source": "LinkedIn · LTK",
+     "published": "2026-11-24T19:45:00+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "bitly",
+   "name": "Bitly",
+   "items": [
+    {
+     "title": "Bitly x Sequoia High School: one link every student knows",
+     "url": "https://www.linkedin.com/posts/bitly_bitly-x-sequoia-high-school-activity-7531026457909866498-Rgqk",
+     "source": "LinkedIn · Bitly",
+     "published": "2026-11-24T16:10:00+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

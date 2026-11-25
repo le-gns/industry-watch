@@ -1,0 +1,77 @@
+{
+ "date": "2026-11-25",
+ "summary": [
+  "Best Buy reported better-than-expected Q3 FY27 results ahead of Black Friday.",
+  "Partnerize and impact.com both pushed the same message: AI-led shopping hides the click, so judge partners on more than last click.",
+  "Rakuten Advertising shared measurement research with Ipsos, MMA and H&M.",
+  "Awin published a case study: Jolie Skin Co. grew affiliate transactions 44% and cut cost per acquisition 22%."
+ ],
+ "partners": [
+  {
+   "id": "bestbuy",
+   "name": "Best Buy",
+   "items": [
+    {
+     "title": "Best Buy Reports Q3 FY27 Results",
+     "url": "https://corporate.bestbuy.com/2026/best-buy-reports-q3-fy27-results/",
+     "source": "corporate.bestbuy.com",
+     "published": "2026-11-24T12:03:00+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "partnerize",
+   "name": "Partnerize",
+   "items": [
+    {
+     "title": "Closing the Zero-Click Blind Spot: How Brands and Publishers Capture Holiday Value in AI-Mediated Commerce",
+     "url": "https://partnerize.com/resources/blog/closing-the-zero-click-blind-spot-how-brands-and-publishers-capture-holiday-value-in-ai-mediated-commerce",
+     "source": "partnerize.com",
+     "published": "2026-11-24T22:14:01+00:00",
+     "type": "blog",
+     "why": "A big network saying the click is no longer the whole story. Worth watching as AI tools sit between the link and the sale."
+    }
+   ]
+  },
+  {
+   "id": "impact",
+   "name": "Impact (impact.com)",
+   "items": [
+    {
+     "title": "What to tell your CMO when the publishers AI cites don’t look like they’re converting",
+     "url": "https://impact.com/affiliate/how-to-quantify-revenue-impact-from-ai-attribution/",
+     "source": "impact.com",
+     "published": "2026-11-24T11:01:40+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "rakuten",
+   "name": "Rakuten Advertising",
+   "items": [
+    {
+     "title": "Measuring at a deeper level: research with Ipsos, MMA and H&M",
+     "url": "https://www.linkedin.com/posts/rakutenadvertising_advertisingthatoutperforms-rakutenadvertising-activity-7530993659555647488-9b8A",
+     "source": "LinkedIn · Rakuten Advertising",
+     "published": "2026-11-24T14:00:00+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "awin",
+   "name": "Awin",
+   "items": [
+    {
+     "title": "Jolie Skin Co. Grows Affiliate Transactions 44% and Reduces Cost Per Acquisition 22% with US-based Awin",
+     "url": "https://www.prnewswire.com/news-releases/jolie-skin-co-grows-affiliate-transactions-44-and-reduces-cost-per-acquisition-22-with-us-based-awin-302948825.html",
+     "source": "PR Newswire",
+     "published": "2026-11-24T14:03:00+00:00",
+     "type": "wire"
+    }
+   ]
+  }
+ ]
+}
