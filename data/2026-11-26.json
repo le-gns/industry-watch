@@ -1,0 +1,817 @@
+{
+ "date": "2026-11-26",
+ "generated_at": "2026-11-26T08:24:25.284856+00:00",
+ "lookback_hours": 30,
+ "item_count": 72,
+ "google_news_links": 64,
+ "google_news_resolved": 62,
+ "feeds_ok": 50,
+ "feeds_failed": 23,
+ "items": [
+  {
+   "title": "Best Black Friday noise-cancelling headphones deals 2026: 27 deals sourced by an expert",
+   "url": "https://mashable.com/tech/best-early-black-friday-noise-cancelling-headphones-deals-2026",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-25T10:04:45+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Amazon dominates European marketplace sales in 2026 as Russian giants Wildberries and Ozon surge into top three",
+   "url": "https://marketing4ecommerce.net/en/top-europe-marketplaces/",
+   "source": "Marketing4eCommerce",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-23",
+   "published": "2026-11-25T12:03:50+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Meta’s teen restrictions have a gap: TikTok, Snapchat and YouTube leave teens room to scroll",
+   "url": "https://www.geekwire.com/2026/metas-teen-restrictions-have-a-gap-tiktok-snapchat-and-youtube-leave-teens-room-to-scroll/",
+   "source": "GeekWire",
+   "group": "Amazon & retailer programs",
+   "feed_id": "src-geekwire",
+   "published": "2026-11-25T16:00:00+00:00",
+   "snippet": "A new study co-authored by a Seattle Children’s researcher suggests Meta’s teen scrolling limits will have limited reach unless TikTok, Snapchat and YouTube adopt similar rules. Read More",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Sony's retro MDR-3R headphones are back in stock after selling out twice",
+   "url": "https://mashable.com/tech/nov-25-sony-mdr-3r-headphones-stock",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-25T18:34:38+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Sam’s Club just dropped massive tech deals ahead of Prime Day: We found rare deals on TVs, laptops, and more",
+   "url": "https://mashable.com/tech/best-sams-club-tech-deals-october-prime-day-2026",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-25T23:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "prime day"
+   ]
+  },
+  {
+   "title": "Everything to know about Kindle+: A library of books at your fingertips for just $12 a month",
+   "url": "https://mashable.com/article/what-is-kindle-plus",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-26T02:05:19+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Nothing Headphone (a) deal: Save 45% on the wireless ANC headphones at Amazon",
+   "url": "https://mashable.com/tech/nov-17-nothing-headphone-a-early-black-friday-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-11-26T04:33:37+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "omg tomorrow is the last day to order ALEX MILL HAND-PAINTED MONOGRAM TOTES to get by 12/24🎁",
+   "url": "https://substack.com/@roseflorence/note/c-396585124",
+   "source": "Substack",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-11-25T16:05:03+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Apple TV hit comedy from Ted Lasso, Shrinking creator returns next week",
+   "url": "https://9to5mac.com/2026/11/25/apple-tv-hit-comedy-from-ted-lasso-shrinking-creator-returns-next-week/?extended-comments=1",
+   "source": "9to5Mac",
+   "group": "Competitors",
+   "feed_id": "gnews-12",
+   "published": "2026-11-25T17:45:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator",
+    "lasso"
+   ]
+  },
+  {
+   "title": "I’m Always Browsing Fashion Girls’ ShopMy Links—Here Are 35 of My Best Finds",
+   "url": "https://www.marieclaire.com/fashion/fall-fashion/shopmy-finds-november-2026/",
+   "source": "Marie Claire",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-11-25T20:56:07+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "shopmy"
+   ]
+  },
+  {
+   "title": "HA-LTK - Airbus A321-231 - Wizz Air",
+   "url": "https://www.flightradar24.com/data/aircraft/ha-ltk",
+   "source": "Flightradar24",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-11-26T00:58:02+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "ltk"
+   ]
+  },
+  {
+   "title": "Kalyan Krishnamurthy to leave Flipkart after more than 11 years",
+   "url": "https://retail.economictimes.indiatimes.com/amp/news/e-commerce/kalyan-krishnamurthy-to-leave-flipkart-after-more-than-11-years/136153398",
+   "source": "ET Retail",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-11-25T08:08:05+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Instagram Follower Drops Follow Routine Account Cleanup",
+   "url": "https://wisevoter.com/world/2026/11/25/instagram-follower-drops-meta-inactive-account-cleanup",
+   "source": "Wisevoter",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-25",
+   "published": "2026-11-25T08:23:03+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "instagram"
+   ]
+  },
+  {
+   "title": "Creator fees plateau, agency margins shrink as influencer marketing matures: Greenroom’s Lakshmi Balasubramanian",
+   "url": "https://www.storyboard18.com/influencer-marketing/creator-fees-plateau-agency-margins-shrink-as-influencer-marketing-matures-greenrooms-lakshmi-balasubramanian-115459.htm",
+   "source": "Storyboard18",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-25T09:46:01+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator",
+    "influencer"
+   ]
+  },
+  {
+   "title": "Amazon records $27 billion in cumulative ecommerce exports from India",
+   "url": "https://retail.economictimes.indiatimes.com/amp/news/e-commerce/amazon-records-27-billion-in-cumulative-ecommerce-exports-from-india/136156539",
+   "source": "ET Retail",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-11-25T09:59:23+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Nikon’s Creator Economy Play puts Creators, Not Cameras, in the Spotlight | Kshitij Arora, Nikon",
+   "url": "https://www.impactonnet.com/videos/nikons-creator-economy-play-puts-creators-not-cameras-in-the-spotlight-kshitij-arora-nikon-802.html",
+   "source": "IMPACT Magazine",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-25T10:27:56+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Instagram Denies Using Phone Microphones for Ads",
+   "url": "https://wisevoter.com/world/2026/11/25/instagram-denies-phone-microphone-ad-targeting",
+   "source": "Wisevoter",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-25",
+   "published": "2026-11-25T10:33:37+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "instagram"
+   ]
+  },
+  {
+   "title": "Creator Agency Influencer Hires Former McCann and SuperAwesome Executives as CMO and COO",
+   "url": "https://www.netinfluencer.com/creator-agency-influencer-hires-former-mccann-and-superawesome-executives-as-cmo-and-coo/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-25T12:07:17+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator",
+    "influencer"
+   ]
+  },
+  {
+   "title": "Celebrity Merchandise Platform TalkShopLive Expands to TikTok Shop Ahead of Black Friday",
+   "url": "https://www.netinfluencer.com/celebrity-merchandise-platform-talkshoplive-expands-to-tiktok-shop-ahead-of-black-friday/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-25T12:16:35+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "tiktok shop"
+   ]
+  },
+  {
+   "title": "Retirement Provider Empower Names Whalar Creator Marketing Agency Of Record",
+   "url": "https://www.netinfluencer.com/retirement-provider-empower-names-whalar-creator-marketing-agency-of-record/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-25T12:20:02+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Manychat CMO Argues That Creators Who Build Sales Systems Should Be Paid and Measured Like Businesses",
+   "url": "https://www.netinfluencer.com/manychat-cmo-argues-that-creators-who-build-sales-systems-should-be-paid-and-measured-like-businesses/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-11-25T12:35:52+00:00",
+   "snippet": "The U.S. Small Business Administration now counts 27 million creator-led businesses. Ido Mart, Chief Marketing Officer of Manychat, says the real number is higher because he draws the line earlier, at the moment a creator starts building a system to market and sell. That threshold, he argues, also c",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "B2B Influencer Marketing Fails When Judged by the Click, According to Directive’s Garrett Mehrguth",
+   "url": "https://www.netinfluencer.com/b2b-influencer-marketing-fails-when-judged-by-the-click-according-to-directive-garrett-mehrguth/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-11-25T12:39:41+00:00",
+   "snippet": "For roughly four years, Directive spent $270,000 a month on LinkedIn ads that traded gift cards for sales meetings, according to founder and CEO Garrett Mehrguth. The B2B agency formally retired that playbook in early 2026 as acquisition costs climbed, shifted its spending toward Meta and TikTok, an",
+   "matched_keywords": [
+    "influencer"
+   ]
+  },
+  {
+   "title": "The UGC Creator Who Earned Nothing From His First 100 Videos Now Picks Brands by How Fast They Spend",
+   "url": "https://www.netinfluencer.com/the-ugc-creator-who-earned-nothing-from-his-first-100-videos-now-picks-brands-by-how-fast-they-spend/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-11-25T12:42:23+00:00",
+   "snippet": "Tyler Shafer‘s first 100 videos on Trybe paid him nothing. Nine months after he started, the videos he films for brands on the creator marketplace have driven more than $1.5 million in sales, by his count, and on October 28, he left his corporate job to make them full time. He did it without an […]",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Instagram Lets Creators Add Amazon Affiliate Links",
+   "url": "https://www.pymnts.com/facebook-meta/2026/meta-lets-instagram-creators-add-amazon-affiliate-links-posts/",
+   "source": "PYMNTS.com",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-25",
+   "published": "2026-11-25T18:25:40+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "affiliate",
+    "amazon affiliate",
+    "instagram"
+   ]
+  },
+  {
+   "title": "X Adds Subscriber-Only Group Chats and an Upgraded Video Editor in New Creator Push",
+   "url": "https://www.netinfluencer.com/x-adds-subscriber-only-group-chats-and-an-upgraded-video-editor-in-new-creator-push/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-11-25T18:38:54+00:00",
+   "snippet": "X has announced a package of creator tools and earning programs centered on short-form vertical video, including an upgraded in-app Media Editor and a beta of subscriber-only group chats, according to an article posted by the company’s X Business account on November 25. “Our goal is simple: make X t",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Whatnot CEO Grant LaFontaine Says Sales Will Top $16 Billion in 2026",
+   "url": "https://www.netinfluencer.com/whatnot-ceo-grant-lafontaine-says-sales-will-top-16-billion-in-2026/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-11-25T18:47:19+00:00",
+   "snippet": "Whatnot will more than double its sales this year to well over $16 billion, co-founder and CEO Grant LaFontaine said in a conversation at Slush, the Helsinki startup conference, with Andreessen Horowitz general partner and Whatnot board member Connie Chan, posted to Slush’s YouTube channel on Novemb",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Gap Inc.’s Cory Weaver Says Every Brand Needs a ‘Flower Budget’ for Creators",
+   "url": "https://www.netinfluencer.com/gap-inc-s-cory-weaver-says-every-brand-needs-a-flower-budget-for-creators/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-11-25T18:47:19+00:00",
+   "snippet": "Cory Weaver, Head of Creator Marketing at Gap Inc., said gifts and personal gestures toward creators earn the company more than any other line in its creator spend, in an episode of LTK’s “More to Say” podcast recorded at LTK Con with LTK co-founder and president Amber Venz Box and posted on Novembe",
+   "matched_keywords": [
+    "creator",
+    "ltk"
+   ]
+  },
+  {
+   "title": "Want to Sell an Agency? Launch a Creator Marketing Firm",
+   "url": "https://www.adweek.com/agencies/creator-influencer-agency-mergers-acquisitions-2026/",
+   "source": "Adweek",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-adweek",
+   "published": "2026-11-25T19:00:00+00:00",
+   "snippet": "New buyers, new kinds of targets, and a fragmented market have made 2026 the busiest year on record for creator agency deals.",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Outdoor Streaming Device Market To 2035: Creator Economy and Live Outdoor Content Drive Forward Growth - News and Statistics",
+   "url": "https://www.indexbox.io/blog/outdoor-streaming-device-market-forecast-to-2035-demand-accelerates-on-creator-economy-and-live-outdoor-content/",
+   "source": "IndexBox",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-25T19:41:04+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Moving Past Dancing Viral Videos on TikTok: A Driving Force for Culture and Media in LATAM",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUEVsWWZiZk90WVZLNWxoM2RNeVYtUlBZWmhFSERpcWFzUUxHaHNhRHFzb3l2ZU5rcWlhOEh4NTFrbTFzTjNmMzlWUzQydnc5bkU2S3RXNXdaUllPTlVXbUNPY3BNb3FuOE1zTlRVdHhuM3VIcW5ZSmE4YXNISFI5eE1GcEVMZzV2WjlvcWk2Um16cGVHSGZ6cHN3eDMtUDlJZ0NQaDg4WDljeUJHNng4RDlhckFOSVlXX0hPek9NX0JlWXVnNFNJbkp3?oc=5",
+   "source": "LatinAmerican Post",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-25T21:53:43+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Caelith AI: Interview With Founder Steven Zhou About Autonomous Commerce And Creator-Owned Businesses",
+   "url": "https://pulse2.com/caelith-ai-profile-steven-zhou-interview/",
+   "source": "Pulse 2.0",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-26T04:14:25+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Storyboard18 Global GenZ Summit to bring Amitabh Kant, business leaders and creators together in Delhi",
+   "url": "https://www.storyboard18.com/amp/special-coverage/storyboard18-global-genz-summit-to-bring-amitabh-kant-business-leaders-and-creators-together-in-delhi-ws-l-115526.htm",
+   "source": "Storyboard18",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-11-26T05:31:02+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Rakuten Mobile and Mastercard sign MoU on Agent Pay eSIM",
+   "url": "https://thepaypers.com/payments/news/rakuten-mobile-and-mastercard-explore-travel-esims-via-agent-pay",
+   "source": "The Paypers",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-25T07:22:57+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "rakuten"
+   ]
+  },
+  {
+   "title": "Japan’s online securities giant data leak exposes assets in 1.68M accounts",
+   "url": "https://www.aa.com.tr/en/asia-pacific/japan-s-online-securities-giant-data-leak-exposes-assets-in-168m-accounts/4136972",
+   "source": "Anadolu Ajansı",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-25T09:00:54+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "UK Privacy Regulator Warns Agentic AI Developers Over Data Protection Responsibilities",
+   "url": "https://www.affiversemedia.com/uk-ico-agentic-ai-data-protection-warning/",
+   "source": "Affiverse Media",
+   "group": "Affiliate industry",
+   "feed_id": "src-affiverse-media",
+   "published": "2026-11-25T09:21:01+00:00",
+   "snippet": "The UK’s Information Commissioner’s Office (ICO) issued a warning on November 24, 2026, reminding organizations developing and deploying consumer-facing agentic AI services of their responsibilities under UK data protection law....",
+   "matched_keywords": [
+    "agentic"
+   ]
+  },
+  {
+   "title": "Meta's Muse starts shopping with UK retailers, but who gets the affiliate credit?",
+   "url": "https://hellopartner.com/metas-muse-starts-shopping-with-uk-retailers-but-who-gets-the-affiliate-credit/",
+   "source": "Hello Partner",
+   "group": "Affiliate industry",
+   "feed_id": "src-hello-partner",
+   "published": "2026-11-25T09:41:14+00:00",
+   "snippet": "Meta's new UK shopping agent can buy from major retailers including M&S, ASOS and Currys, but its launch leaves questions about how existing affiliate referrals are recognised.",
+   "matched_keywords": [
+    "affiliate",
+    "shopping agent"
+   ]
+  },
+  {
+   "title": "Tubi pays creators to make shows and lets them keep the rights",
+   "url": "https://hellopartner.com/tubi-pays-creators-to-make-shows-and-lets-them-keep-the-rights/",
+   "source": "Hello Partner",
+   "group": "Affiliate industry",
+   "feed_id": "src-hello-partner",
+   "published": "2026-11-25T10:11:06+00:00",
+   "snippet": "The free streamer, also available in the UK, offers guaranteed fees in return for several months of exclusivity, and the creator keeps ownership of the show.",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Google Preannounces December 2026 Core Update With Changes to Personalized Search",
+   "url": "https://www.affiversemedia.com/google-december-2026-core-update/",
+   "source": "Affiverse Media",
+   "group": "Affiliate industry",
+   "feed_id": "src-affiverse-media",
+   "published": "2026-11-25T11:32:46+00:00",
+   "snippet": "Google has preannounced its December 2026 core update, revealing plans to improve how its ranking systems evaluate relevant content, interpret complex search queries, and deliver personalized results. The announcement was...",
+   "matched_keywords": []
+  },
+  {
+   "title": "Takafumi Horie Blasts Rakuten Securities Over Data Leak as \"Extraordinary Blunder,\" Faults Hiroshi Mikitani's Stance",
+   "url": "https://finance.biggo.com/news/1a4ad3b9-2fae-4fdc-8e1e-7ec16965f5f0",
+   "source": "BigGo Finance",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-25T12:05:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "rakuten"
+   ]
+  },
+  {
+   "title": "Website Closers vs Empire Flippers: Which Broker Fits Your Online Business?",
+   "url": "https://empireflippers.com/website-closers-vs-empire-flippers/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-11-25T12:32:54+00:00",
+   "snippet": "Website Closers vs Empire Flippers compared on fees, vetting, buyer access, exclusivity and time to sale for online business owners. The post Website Closers vs Empire Flippers: Which Broker Fits Your Online Business? appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "BizBuySell Alternatives for Online Business Buyers",
+   "url": "https://empireflippers.com/buying-online-businesses/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-11-25T12:33:40+00:00",
+   "snippet": "Want to buy a small business online? Compare BizBuySell with vetted digital-only marketplaces on diligence, transfer and pricing. The post BizBuySell Alternatives for Online Business Buyers appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Sell Your Marketing Agency",
+   "url": "https://empireflippers.com/sell-your-marketing-agency/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-11-25T12:34:23+00:00",
+   "snippet": "Sell your agency with verified buyers, clear valuation guidance, and transition support. Book a call with Empire Flippers. The post Sell Your Marketing Agency appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Quiet Light vs Empire Flippers: Which Fits Your Exit?",
+   "url": "https://empireflippers.com/quiet-light-vs-empire-flippers/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-11-25T12:35:00+00:00",
+   "snippet": "Quiet Light vs Empire Flippers compared on fees, exclusivity, vetting, buyer screening and migration, plus a checklist to pick who sells your business. The post Quiet Light vs Empire Flippers: Which Fits Your Exit? appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Best Businesses to Buy for Passive Income (and How Passive They Really Are)",
+   "url": "https://empireflippers.com/best-businesses-to-buy/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-11-25T12:35:37+00:00",
+   "snippet": "Compare the best online businesses to buy for cash flow, risk, owner hours and scalability, and see which models fit your budget and skills. The post Best Businesses to Buy for Passive Income (and How Passive They Really Are) appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Rakuten Group needs Rakuten Bank's consent to convert non-voting shares, capped at 50% of votes",
+   "url": "https://tokyobrief.com/articles/rakuten-group-needs-rakuten-bank-consent-convert-non-voting-shares",
+   "source": "Tokyo Brief",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-25T12:49:16+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "rakuten"
+   ]
+  },
+  {
+   "title": "M&A Due Diligence Process",
+   "url": "https://empireflippers.com/m-and-a-due-diligence-process/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-11-25T13:04:41+00:00",
+   "snippet": "Learn the M&A due diligence process step by step, from first document review to LOI, close and the transfer of an online business. The post M&A Due Diligence Process appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Due Diligence Data Room Checklist",
+   "url": "https://empireflippers.com/due-diligence-data-room-checklist/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-11-25T13:21:29+00:00",
+   "snippet": "Build a clean due diligence data room with the exact documents buyers expect in an online business deal. The post Due Diligence Data Room Checklist appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Where to Buy an Online Business",
+   "url": "https://empireflippers.com/where-to-buy-an-online-business/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-11-25T13:37:53+00:00",
+   "snippet": "Compare where to buy an online business: open marketplaces, curated marketplaces and brokers, plus the fees, vetting and checks serious buyers rely on. The post Where to Buy an Online Business appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "AWIN’s Chuang honoured for community leadership",
+   "url": "https://canadianautodealer.ca/2026/11/awins-chuang-honoured-for-community-leadership/",
+   "source": "Canadian Auto Dealer",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-25T14:42:53+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "awin"
+   ]
+  },
+  {
+   "title": "Asia’s Largest Crypto, Fintech, & FX Gathering – Wiki Finance Expo Singapore 2027 Comes to Marina Bay Sands in March!",
+   "url": "https://www.cryptopolitan.com/asias-largest-crypto-fintech-fx-gathering-wiki-finance-expo-singapore-2027-comes-to-marina-bay-sands-in-march/",
+   "source": "Cryptopolitan",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-17",
+   "published": "2026-11-25T15:56:22+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Hearst Networks launched five FAST channels on TiVo - Señal News",
+   "url": "https://senalnews.com/en/content/hearst-networks-launched-five-fast-channels-on-tivo/amp",
+   "source": "Senal News",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-25T21:04:53+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "China-Based Xiaomi H50 Pro Robot Vacuum Launches in Japan November 27: Reviews Find It Drags Cables",
+   "url": "https://www.techtimes.com/articles/331519/20261125/china-based-xiaomi-h50-pro-robot-vacuum-launches-japan-november-27-reviews-find-it-drags-cables.htm",
+   "source": "Tech Times",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-25T21:43:15+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "eBay Offers Up To 10% Affiliate Commission On Live Sales As Whatnot Ends Affiliate Program",
+   "url": "https://www.valueaddedresource.net/ebay-live-whatnot-affiliate-updates/",
+   "source": "Value Added Resource",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-07",
+   "published": "2026-11-25T22:14:48+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "affiliate",
+    "commission"
+   ]
+  },
+  {
+   "title": "Meta just described the affiliate model. Why weren't we in the room?",
+   "url": "https://hellopartner.com/meta-just-described-the-affiliate-model-why-werent-we-in-the-room/",
+   "source": "Hello Partner",
+   "group": "Affiliate industry",
+   "feed_id": "src-hello-partner",
+   "published": "2026-11-26T00:23:35+00:00",
+   "snippet": "Meta wants to be paid when its AI agent makes a sale. Affiliate needs to get out of its bubble and help shape what comes next.",
+   "matched_keywords": [
+    "affiliate"
+   ]
+  },
+  {
+   "title": "Pearland expands industrial footprint with new developments",
+   "url": "https://communityimpact.com/pearland-friendswood-manvel/development/pearland-expands-industrial-footprint/",
+   "source": "Community Impact Newspaper",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-26T01:45:38+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Brands race to systematize how to know what makes creator content worth paying for",
+   "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-11-26T05:01:00+00:00",
+   "snippet": "As social trends accelerate, brands like General Mills are scoring creator posts for shareability to bridge the gap between organic buzz and paid media.",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Dick’s Sporting Goods is turning youth sports into a premium ad business",
+   "url": "https://digiday.com/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-11-26T05:01:00+00:00",
+   "snippet": "Dick’s is betting that youth sports can fuel its next phase of ad growth through GameChanger—if it can overcome limits on scale.",
+   "matched_keywords": []
+  },
+  {
+   "title": "Comic: Wishful Thinking",
+   "url": "https://www.adexchanger.com/comic-strip/comic-wishful-thinking/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-11-26T05:15:15+00:00",
+   "snippet": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … and happy Thanksgiving, everyone! The post Comic: Wishful Thinking appeared first on AdExchanger .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Uber Appoints Rakesh Ranjan As India And South Asia President",
+   "url": "https://retailnews.asia/uber-appoints-rakesh-ranjan-as-india-and-south-asia-president",
+   "source": "Retail News Asia",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-11-26T06:35:38+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google Warns Publishers That Fake Writers With ‘AI-Generated Headshots, Made-Up Names, or False Credentia",
+   "url": "https://www.benzinga.com/news/26/11/63616064/google-warns-publishers-that-fake-writers-with-ai-generated-headshots-made-up-names-or-false-credentials-signal-a-low-quality-page",
+   "source": "Benzinga",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-11-25T11:00:09+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Indian startup Intrinsic Foundries crowned winner of L'Oreal's 2026 Big Bang Beauty Tech Innovation Program; Hector earns Special Mention",
+   "url": "https://www.business-standard.com/amp/content/press-releases-ani/indian-startup-intrinsic-foundries-crowned-winner-of-l-oreal-s-2026-big-bang-beauty-tech-innovation-program-hector-earns-special-mention-126112501037_1.html",
+   "source": "Business Standard",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-15",
+   "published": "2026-11-25T13:00:07+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "AI Safety Advocates Sour on Anthropic",
+   "url": "https://www.theinformation.com/articles/ai-safety-advocates-sour-anthropic",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-11-25T15:00:51+00:00",
+   "snippet": "Anthropic has built its brand in significant part around AI safety, presenting itself as a cautious foil to OpenAI . But the Claude developer has been losing loyalty lately from some safety advocates who say its rapid technological progress—sure to be aided by the funds raised in its blockbuster ini",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "X’s latest update for creators focuses on vertical video",
+   "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
+   "source": "TechCrunch",
+   "group": "AI search & shopping",
+   "feed_id": "src-techcrunch",
+   "published": "2026-11-25T17:28:29+00:00",
+   "snippet": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
+   "matched_keywords": [
+    "instagram",
+    "youtube"
+   ]
+  },
+  {
+   "title": "Topic, country, traffic, authority: the best link building platforms to filter publishers on real data",
+   "url": "https://bmmagazine.co.uk/business/topic-country-traffic-authority-the-best-link-building-platforms-to-filter-publishers-on-real-data/",
+   "source": "Business Matters",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-11-25T19:53:32+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+   "source": "TechCrunch",
+   "group": "AI search & shopping",
+   "feed_id": "src-techcrunch",
+   "published": "2026-11-25T20:03:27+00:00",
+   "snippet": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "Debia and Mastercard Sign MoU to Advance Agentic Commerce",
+   "url": "https://www.manilatimes.net/2026/11/26/tmt-newswire/pr-newswire/debia-and-mastercard-sign-mou-to-advance-agentic-commerce/2478402/amp",
+   "source": "The Manila Times",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-15",
+   "published": "2026-11-26T02:24:53+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "agentic"
+   ]
+  },
+  {
+   "title": "Amazon loses its latest attempt to get out of handling more recall notices",
+   "url": "https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc",
+   "source": "The Verge",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-verge",
+   "published": "2026-11-26T02:53:40+00:00",
+   "snippet": "Amazon is on the hook to recall more than 400,000 hazardous products after losing its legal battle against the US Consumer Product Safety Commission (CPSC). The US District Court for the District of Maryland ruled in favor of the CPSC, which argued that Amazon is a distributor of goods, not a logist",
+   "matched_keywords": [
+    "commission"
+   ]
+  },
+  {
+   "title": "How a Skincare Brand Got 4.8x More Traffic From AI Search in Four Months",
+   "url": "https://hackernoon.com/how-a-skincare-brand-got-48x-more-traffic-from-ai-search-in-four-months",
+   "source": "HackerNoon",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-11-26T05:06:40+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Why Is Everyone Reading The Count of Monte Cristo in One Sitting?",
+   "url": "https://www.thecut.com/article/reading-the-count-of-monte-cristo-tiktok.html",
+   "source": "The Cut",
+   "group": "Books & publishing",
+   "feed_id": "gnews-21",
+   "published": "2026-11-25T13:00:03+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "KDP Dec 2026 38.000 put (KDP261218P00038000) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mXzVBb2tBaUs3VlV6RDdfY1JCdjV2aXkyOU9SWEVsdTZyelhybTdJeEljMVAxaUxPM19SSVU1MVJVTVhmNEJ2QWxmSG1hcHdSaTNrS1pBeFQ3TzdHVTlMSjgyMzg?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-11-25T18:02:05+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "kdp"
+   ]
+  },
+  {
+   "title": "The Best Budget Robot Vacuums We Tested",
+   "url": "https://youtu.be/WzMhn3uN6GQ",
+   "source": "YouTube",
+   "group": "Geniuslink/brand mentions",
+   "feed_id": "gnews-14",
+   "published": "2026-11-25T18:00:38+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Official Poster for Jim Towns’ New Thriller ‘Mercy’",
+   "url": "https://www.horrorsociety.com/2026/11/25/official-poster-for-jim-towns-new-thriller-mercy/",
+   "source": "Horror Society",
+   "group": "Geniuslink/brand mentions",
+   "feed_id": "gnews-14",
+   "published": "2026-11-25T21:37:13+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  }
+ ]
+}

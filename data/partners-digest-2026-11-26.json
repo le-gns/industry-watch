@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-26",
+ "summary": [
+  "eBay is paying affiliates up to 10% on eligible Live sales from 15 November to 12 December, while Whatnot shuts its affiliate program on Cyber Monday.",
+  "Rakuten Advertising opened nominations for its 2027 Golden Link Awards Europe.",
+  "Otherwise quiet: retailers and networks posted Thanksgiving and holiday content only."
+ ],
+ "partners": [
+  {
+   "id": "ebay",
+   "name": "eBay",
+   "priority": false,
+   "items": [
+    {
+     "title": "eBay Offers Up To 10% Affiliate Commission On Live Sales As Whatnot Ends Affiliate Program",
+     "url": "https://www.valueaddedresource.net/ebay-live-whatnot-affiliate-updates/",
+     "source": "Value Added Resource",
+     "published": "2026-11-25T22:14:48+00:00",
+     "type": "news",
+     "why": "Live shopping is becoming an affiliate channel at eBay just as Whatnot drops affiliates, so where creators can earn from live sales is shifting."
+    }
+   ]
+  },
+  {
+   "id": "rakuten",
+   "name": "Rakuten Advertising",
+   "priority": false,
+   "items": [
+    {
+     "title": "🇬🇧🇪🇺 | Ready to start the year with industry recognition? 🏆 The nominations for the 2027 Golden Link Awards Europe are now open: https://hubs.li/Q04GcbjM0 The G…",
+     "url": "https://www.linkedin.com/posts/rakutenadvertising_golden-link-awards-dealmaker-europe-2027-activity-7531313202404532225-ggMc",
+     "source": "LinkedIn · Rakuten Advertising",
+     "published": "2026-11-25T11:09:52.485000+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

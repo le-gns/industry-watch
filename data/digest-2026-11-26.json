@@ -1,0 +1,156 @@
+{
+ "date": "2026-11-26",
+ "intro": "A quiet Thanksgiving-eve day. The themes: Meta's AI shopping agent arriving in the UK with no clear answer on affiliate credit, X pushing harder for creators, and Google cracking down on fake authors. Reddit feeds were rate-limited today, so there are no Reddit items.",
+ "must_reads": [
+  {
+   "title": "Meta's Muse starts shopping with UK retailers, but who gets the affiliate credit?",
+   "url": "https://hellopartner.com/metas-muse-starts-shopping-with-uk-retailers-but-who-gets-the-affiliate-credit/",
+   "source": "Hello Partner",
+   "published": "2026-11-25T09:41:14+00:00",
+   "why": "Why it matters for Geniuslink: Meta's shopping agent can now buy from big UK stores like M&S, ASOS and Currys, but Meta hasn't said how an earlier affiliate click gets credit. If agents finish the sale, the link that started it can get lost."
+  },
+  {
+   "title": "X’s latest update for creators focuses on vertical video",
+   "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
+   "source": "TechCrunch",
+   "published": "2026-11-25T17:28:29+00:00",
+   "why": "Why it matters for Geniuslink: X is building its own video tools to keep creators posting there instead of on YouTube and Instagram. Platforms keep competing for creators, and creators keep spreading across more of them, each with its own link rules."
+  },
+  {
+   "title": "Google Warns Publishers That Fake Writers With ‘AI-Generated Headshots, Made-Up Names, or False Credentia",
+   "url": "https://www.benzinga.com/news/26/11/63616064/google-warns-publishers-that-fake-writers-with-ai-generated-headshots-made-up-names-or-false-credentials-signal-a-low-quality-page",
+   "source": "Benzinga",
+   "published": "2026-11-25T11:00:09+00:00",
+   "why": "Why it matters for Geniuslink: Google now says made-up authors and AI headshots mark a page as low quality. Review and gift-guide sites, where many affiliate links live, need real people behind them or they can lose traffic."
+  },
+  {
+   "title": "Amazon dominates European marketplace sales in 2026 as Russian giants Wildberries and Ozon surge into top three",
+   "url": "https://marketing4ecommerce.net/en/top-europe-marketplaces/",
+   "source": "Marketing4eCommerce",
+   "published": "2026-11-25T12:03:50+00:00",
+   "why": "Why it matters for Geniuslink: Amazon is the biggest marketplace in Europe, but local players are growing fast. Shoppers in different countries buy from different stores, which is why one link that routes by country still matters."
+  },
+  {
+   "title": "Brands race to systematize how to know what makes creator content worth paying for",
+   "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
+   "source": "Digiday",
+   "published": "2026-11-26T05:01:00+00:00",
+   "why": "Why it matters for Geniuslink: Brands want hard proof of which creator content drives sales. Clear click and sale data per link becomes more important as budgets get tighter and more measured."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Amazon & retailer programs",
+   "items": [
+    {
+     "title": "Amazon loses its latest attempt to get out of handling more recall notices",
+     "url": "https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc",
+     "source": "The Verge",
+     "published": "2026-11-26T02:53:40+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Affiliate industry",
+   "items": [
+    {
+     "title": "Meta just described the affiliate model. Why weren't we in the room?",
+     "url": "https://hellopartner.com/meta-just-described-the-affiliate-model-why-werent-we-in-the-room/",
+     "source": "Hello Partner",
+     "published": "2026-11-26T00:23:35+00:00",
+     "summary": "Opinion: Meta plans to take a fee on sales its Muse agent makes, which is the affiliate model in all but name, and the affiliate industry isn't part of the conversation."
+    },
+    {
+     "title": "UK Privacy Regulator Warns Agentic AI Developers Over Data Protection Responsibilities",
+     "url": "https://www.affiversemedia.com/uk-ico-agentic-ai-data-protection-warning/",
+     "source": "Affiverse Media",
+     "published": "2026-11-25T09:21:01+00:00",
+     "summary": "The UK privacy regulator warned builders of AI shopping agents that data protection duties still apply."
+    },
+    {
+     "title": "Tubi pays creators to make shows and lets them keep the rights",
+     "url": "https://hellopartner.com/tubi-pays-creators-to-make-shows-and-lets-them-keep-the-rights/",
+     "source": "Hello Partner",
+     "published": "2026-11-25T10:11:06+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Creator economy & social platforms",
+   "items": [
+    {
+     "title": "X Adds Subscriber-Only Group Chats and an Upgraded Video Editor in New Creator Push",
+     "url": "https://www.netinfluencer.com/x-adds-subscriber-only-group-chats-and-an-upgraded-video-editor-in-new-creator-push/",
+     "source": "Net Influencer",
+     "published": "2026-11-25T18:38:54+00:00"
+    },
+    {
+     "title": "Celebrity Merchandise Platform TalkShopLive Expands to TikTok Shop Ahead of Black Friday",
+     "url": "https://www.netinfluencer.com/celebrity-merchandise-platform-talkshoplive-expands-to-tiktok-shop-ahead-of-black-friday/",
+     "source": "Net Influencer",
+     "published": "2026-11-25T12:16:35+00:00"
+    },
+    {
+     "title": "Whatnot CEO Grant LaFontaine Says Sales Will Top $16 Billion in 2026",
+     "url": "https://www.netinfluencer.com/whatnot-ceo-grant-lafontaine-says-sales-will-top-16-billion-in-2026/",
+     "source": "Net Influencer",
+     "published": "2026-11-25T18:47:19+00:00"
+    },
+    {
+     "title": "Manychat CMO Argues That Creators Who Build Sales Systems Should Be Paid and Measured Like Businesses",
+     "url": "https://www.netinfluencer.com/manychat-cmo-argues-that-creators-who-build-sales-systems-should-be-paid-and-measured-like-businesses/",
+     "source": "Net Influencer",
+     "published": "2026-11-25T12:35:52+00:00"
+    },
+    {
+     "title": "B2B Influencer Marketing Fails When Judged by the Click, According to Directive’s Garrett Mehrguth",
+     "url": "https://www.netinfluencer.com/b2b-influencer-marketing-fails-when-judged-by-the-click-according-to-directive-garrett-mehrguth/",
+     "source": "Net Influencer",
+     "published": "2026-11-25T12:39:41+00:00"
+    },
+    {
+     "title": "Creator fees plateau, agency margins shrink as influencer marketing matures: Greenroom’s Lakshmi Balasubramanian",
+     "url": "https://www.storyboard18.com/influencer-marketing/creator-fees-plateau-agency-margins-shrink-as-influencer-marketing-matures-greenrooms-lakshmi-balasubramanian-115459.htm",
+     "source": "Storyboard18",
+     "published": "2026-11-25T09:46:01+00:00"
+    },
+    {
+     "title": "Want to Sell an Agency? Launch a Creator Marketing Firm",
+     "url": "https://www.adweek.com/agencies/creator-influencer-agency-mergers-acquisitions-2026/",
+     "source": "Adweek",
+     "published": "2026-11-25T19:00:00+00:00",
+     "paywall": false
+    },
+    {
+     "title": "Meta’s teen restrictions have a gap: TikTok, Snapchat and YouTube leave teens room to scroll",
+     "url": "https://www.geekwire.com/2026/metas-teen-restrictions-have-a-gap-tiktok-snapchat-and-youtube-leave-teens-room-to-scroll/",
+     "source": "GeekWire",
+     "published": "2026-11-25T16:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "AI search & shopping",
+   "items": [
+    {
+     "title": "How a Skincare Brand Got 4.8x More Traffic From AI Search in Four Months",
+     "url": "https://hackernoon.com/how-a-skincare-brand-got-48x-more-traffic-from-ai-search-in-four-months",
+     "source": "HackerNoon",
+     "published": "2026-11-26T05:06:40+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Books & publishing",
+   "items": [
+    {
+     "title": "Why Is Everyone Reading The Count of Monte Cristo in One Sitting?",
+     "url": "https://www.thecut.com/article/reading-the-count-of-monte-cristo-tiktok.html",
+     "source": "The Cut",
+     "published": "2026-11-25T13:00:03+00:00",
+     "summary": "BookTok is sending a 180-year-old novel back up the charts, a reminder of how much backlist sales social video can drive."
+    }
+   ]
+  }
+ ]
+}

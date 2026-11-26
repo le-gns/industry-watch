@@ -1,0 +1,125 @@
+{
+ "date": "2026-11-26",
+ "summary": [
+  "Quiet for the priority four: Lasso, URLgenius and Amazon's own tools had nothing new; Button posted about retailers building creator storefronts.",
+  "Dub.co announced Polymarket as a customer, and lnk.bio added a newsletter sync with Positive User.",
+  "YouTube is pushing creators to tag products with YouTube Shopping for Black Friday hauls.",
+  "Goodreads Choice Awards finalists are out, with voting until 29 November."
+ ],
+ "competitors": [
+  {
+   "id": "button",
+   "name": "Button / Posttap",
+   "priority": true,
+   "items": [
+    {
+     "title": "What happens when a storefront feels less like a catalog and more like the creator who built it? Retailers are starting to build creator storefronts into their …",
+     "url": "https://www.linkedin.com/posts/usebutton_what-happens-when-a-storefront-feels-less-activity-7531389314367229952-EvpR",
+     "source": "LinkedIn · Button",
+     "published": "2026-11-25T16:12:18.991000+00:00",
+     "type": "social",
+     "why": "Button is pitching retailer-run creator storefronts, another way stores try to own the creator link."
+    }
+   ]
+  },
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "priority": false,
+   "items": [
+    {
+     "title": "Black Friday hauls hit different when viewers can shop them right from your video 🛍️ tag your products with YouTube Shopping as you upload",
+     "url": "https://x.com/YouTubeCreators/status/2125680925354692943",
+     "source": "X @YouTubeCreators",
+     "published": "2026-11-25T20:00:00.000Z",
+     "type": "social",
+     "why": "YouTube wants product links inside the video, so viewers buy without leaving YouTube."
+    }
+   ]
+  },
+  {
+   "id": "dub",
+   "name": "Dub.co",
+   "priority": false,
+   "items": [
+    {
+     "title": "Polymarket 🤝 Dub.co",
+     "url": "https://www.linkedin.com/posts/dubinc_polymarket-dubco-activity-7531426501007925248-sfx6",
+     "source": "LinkedIn · Dub.co",
+     "published": "2026-11-25T18:40:04.977000+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "bitly",
+   "name": "Bitly",
+   "priority": false,
+   "items": [
+    {
+     "title": "Brand used to mean a logo and a tagline. Now it's every signal people (and LLMs) pick up on when you're not in the room. \n\nNew Click Worthy episode: Jenny Coppola on measuring brand without the click,",
+     "url": "https://x.com/Bitly/status/2125653260660875754",
+     "source": "X @Bitly",
+     "published": "2026-11-25T18:10:04.000Z",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "shopmy",
+   "name": "ShopMy",
+   "priority": false,
+   "items": [
+    {
+     "title": "I’m Always Browsing Fashion Girls’ ShopMy Links—Here Are 35 of My Best Finds",
+     "url": "https://www.marieclaire.com/fashion/fall-fashion/shopmy-finds-november-2026/",
+     "source": "Marie Claire",
+     "published": "2026-11-25T20:56:07+00:00",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "linktree",
+   "name": "Linktree",
+   "priority": false,
+   "items": [
+    {
+     "title": "Businesses are built on Linktree. This year, we’re bringing Superette to The Grove in Los Angeles to celebrate the thriving community of small businesses on Lin…",
+     "url": "https://www.linkedin.com/posts/linktree_businesses-are-built-on-linktree-this-year-activity-7531492242008588290-7Xmb",
+     "source": "LinkedIn · Linktree",
+     "published": "2026-11-25T23:01:18.853000+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "lnkbio",
+   "name": "lnk.bio",
+   "priority": false,
+   "items": [
+    {
+     "title": "Grow your audience without the manual work! 🚀 Positive User is now integrated with LnkBio. Automatically sync your newsletter subscribers and keep growing your …",
+     "url": "https://www.linkedin.com/posts/lnkbio_sync-your-lnkbio-newsletter-leads-to-positive-activity-7531502219997892608-voj6",
+     "source": "LinkedIn · Lnk.Bio",
+     "published": "2026-11-25T23:40:57.791000+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "priority": false,
+   "items": [
+    {
+     "title": "At a glance: the top 10 finalists in all 15 categories of the 2026 Goodreads Choice Awards! 🏆\n\nScreenshot + share your top picks across each category, then VOTE for the winner by Sunday, Nov. 29: http",
+     "url": "https://x.com/goodreads/status/2125636402901651658",
+     "source": "X @goodreads",
+     "published": "2026-11-25T17:03:05.000Z",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}
