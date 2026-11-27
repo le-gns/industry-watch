@@ -1,0 +1,40 @@
+{
+ "date": "2026-11-27",
+ "summary": [
+  "Quiet day for the priority four: Lasso, URLgenius, Button/Posttap and Amazon's own tools had nothing new.",
+  "Dub.co added multi-factor sign-in, a small security upgrade for its link users.",
+  "lnk.bio now lets creators embed Brevo email signup forms on their link-in-bio page."
+ ],
+ "competitors": [
+  {
+   "id": "dub",
+   "name": "Dub.co",
+   "priority": false,
+   "items": [
+    {
+     "title": "Today, we're adding Multi-Factor Authentication (MFA) support to Dub​.co. Here's how you can enable it in your account 👇 To enable MFA for your account: 1. Go t…",
+     "url": "https://www.linkedin.com/posts/dubinc_today-were-adding-multi-factor-authentication-activity-7531802603706490880-l8MJ",
+     "source": "LinkedIn · Dub.co",
+     "published": "2026-11-26T19:34:34.848000+00:00",
+     "type": "social",
+     "why": "Link tools keep adding account security, which bigger brand customers expect."
+    }
+   ]
+  },
+  {
+   "id": "lnkbio",
+   "name": "lnk.bio",
+   "priority": false,
+   "items": [
+    {
+     "title": "📧 Turn your link in bio into a subscriber magnet! You can now embed Brevo signup forms directly on your LnkBio page and grow your email list without sending vis…",
+     "url": "https://www.linkedin.com/posts/lnkbio_embed-brevo-signup-forms-on-your-lnkbio-activity-7531993358366584832-LZh7",
+     "source": "LinkedIn · Lnk.Bio",
+     "published": "2026-11-27T08:12:34.303000+00:00",
+     "type": "social",
+     "why": "Link-in-bio pages are turning into email list builders, not just a list of links."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-27",
+ "summary": [
+  "Best Buy is using football, TikTok creators and ChatGPT to win holiday shoppers.",
+  "Rakuten Advertising published research on what makes shoppers trust a creator: honest opinions versus follower counts.",
+  "impact.com case study: P.E Nation grew revenue 58% by moving beyond coupon partners.",
+  "Partnerize is making the case that affiliate marketing is undervalued, with Reward Gateway."
+ ],
+ "partners": [
+  {
+   "id": "bestbuy",
+   "name": "Best Buy (US)",
+   "priority": false,
+   "items": [
+    {
+     "title": "Best Buy is using football, TikTok creators and ChatGPT to get your holiday shopping dollars",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR2JRV3lPUGVQWmRSd0VfdGNDUmZ3YjRRbFR5d0U1RFc0S1NVVzZEUlk1Y3VpOXdzSG01UUFMbnFyRHNYcFdWc2FRWkthWlFKQ2ktaHRTRXhpemhlOUxfbmFOcDFZN3JMSDRNVFE2aURNV2JBZzZpeVFWZEVyTkRvT1NYNzJ5dnNVOFlzNE92bUd2WEcwRExXRFVtOE5CVGZKWGFRM0J5YWxqUTFwSXhqcWFiUG1ncllnWFRjYW9qaVVyd3NZdDVac1F3Sk92bk1mTlozbFNuZ3M?oc=5",
+     "source": "Cleveland.com",
+     "published": "2026-11-26T10:00:00+00:00",
+     "type": "news",
+     "why": "A big retailer is betting on creators and AI chat at the same time, two places where product links now get shared."
+    }
+   ]
+  },
+  {
+   "id": "rakuten",
+   "name": "Rakuten Advertising",
+   "priority": false,
+   "items": [
+    {
+     "title": "What matters more to shoppers: a creator’s follower count or an honest opinion? Our latest research explores what builds creator trust and which content consume…",
+     "url": "https://www.linkedin.com/posts/rakutenadvertising_creatormarketing-influencermarketing-brandtrust-activity-7531673219167092736-LnoV",
+     "source": "LinkedIn · Rakuten Advertising",
+     "published": "2026-11-26T11:00:27.170000+00:00",
+     "type": "social",
+     "why": "Networks are studying creator trust because creators now drive more affiliate sales."
+    }
+   ]
+  },
+  {
+   "id": "impact",
+   "name": "Impact (impact.com)",
+   "priority": false,
+   "items": [
+    {
+     "title": "P.E Nation moved beyond coupons and grew revenue 58% with a full-funnel partner mix",
+     "url": "https://impact.com/affiliate/pe-nation-case-study/",
+     "source": "impact.com",
+     "published": "2026-11-26T10:21:04+00:00",
+     "type": "blog",
+     "why": "Another sign brands are shifting affiliate budget from coupons to content partners."
+    }
+   ]
+  },
+  {
+   "id": "partnerize",
+   "name": "Partnerize",
+   "priority": false,
+   "items": [
+    {
+     "title": "Affiliate marketing is undervalued—and the data proves it. Joanna Hunt and James Holman of Reward Gateway discuss how they're changing that narrative. Through data partnerships, they're demonstrating ",
+     "url": "https://x.com/partnerize/status/2125983107899621515",
+     "source": "X @partnerize",
+     "published": "2026-11-26T16:00:46.000Z",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}
