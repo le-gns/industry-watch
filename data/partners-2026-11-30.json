@@ -1,0 +1,59 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T08:34:47.858758+00:00",
+ "item_count": 5,
+ "feeds_ok": 104,
+ "feeds_failed": 3,
+ "items": [
+  {
+   "title": "How CJ Affiliate (Formerly Commission Junction) Works (2026)",
+   "url": "https://www.shopify.com/au/blog/commission-junction",
+   "source": "Shopify",
+   "competitor": "cj",
+   "feed_id": "gn-cj",
+   "type": "news",
+   "published": "2026-11-29T17:12:53+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Some of the best stories are true 📚 Discover the lives, journeys, and stories behind the headlines with these nonfiction reads. https://t.co/tv3gRrM99W",
+   "url": "https://x.com/booksamillion/status/2127085225628905790",
+   "source": "X @booksamillion",
+   "competitor": "bam",
+   "feed_id": "x-booksamillion",
+   "type": "social",
+   "published": "2026-11-29T17:00:11.000Z",
+   "snippet": "Some of the best stories are true 📚 Discover the lives, journeys, and stories behind the headlines with these nonfiction reads. https://t.co/tv3gRrM99W"
+  },
+  {
+   "title": "Nearly 70% of jobs in our region require training beyond high school. Before Cyber Monday, consider a store that helps close that gap. Evergreen Goodwill of Nor…",
+   "url": "https://www.linkedin.com/posts/microsoft_nearly-70-of-jobs-in-our-region-require-activity-7532858422602575872-eyy6",
+   "source": "LinkedIn · Microsoft",
+   "competitor": "microsoft",
+   "feed_id": "li-microsoft",
+   "type": "social",
+   "published": "2026-11-29T17:30:01.689000+00:00",
+   "snippet": "Nearly 70% of jobs in our region require training beyond high school. Before Cyber Monday, consider a store that helps close that gap. Evergreen Goodwill of Northwest Washington uses the sale of donated goods to fund free job training and education, enrolling nearly 3,000 people a year and supportin"
+  },
+  {
+   "title": "Good places to work are shaped by great people. One thing that makes Team Target the best team in retail, is how they recognize and celebrate one another. As we…",
+   "url": "https://www.linkedin.com/posts/target_teamtarget-mystoremystory-retailcareers-activity-7532840861068480512-usHX",
+   "source": "LinkedIn · Target",
+   "competitor": "target",
+   "feed_id": "li-target",
+   "type": "social",
+   "published": "2026-11-29T16:20:14.692000+00:00",
+   "snippet": "Good places to work are shaped by great people. One thing that makes Team Target the best team in retail, is how they recognize and celebrate one another. As we enter our busiest time of year, we’re celebrating stores team members like Sharon S., and Yoon-Guan K. They earn their coworkers’ trust, we"
+  },
+  {
+   "title": "📚Don't miss out on our Black Friday Sale, get 10% off at checkout this weekend with code WorderyBF10 \n\n‘What You Didn't Miss: A Book of Literary Parodies as Featured in Private Eye’ features a hilario",
+   "url": "https://x.com/wordery/status/2126979491138621803",
+   "source": "X @wordery",
+   "competitor": "wordery",
+   "feed_id": "x-wordery",
+   "type": "social",
+   "published": "2026-11-29T10:00:02.000Z",
+   "snippet": "📚Don't miss out on our Black Friday Sale, get 10% off at checkout this weekend with code WorderyBF10 \n\n‘What You Didn't Miss: A Book of Literary Parodies as Featured in Private Eye’ features a hilarious collection of literary lampoons. Explore more today: https://t.co/9xqyyJBRsK https://t.co/eEjaQfg"
+  }
+ ]
+}

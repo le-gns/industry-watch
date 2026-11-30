@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-30",
+ "summary": [
+  "Very quiet day for partners, mostly Black Friday and Cyber Monday posts.",
+  "Wordery is running 10% off this weekend with code WorderyBF10.",
+  "Shopify published an explainer on how CJ Affiliate works."
+ ],
+ "partners": [
+  {
+   "id": "wordery",
+   "name": "Wordery",
+   "items": [
+    {
+     "title": "Don't miss out on our Black Friday Sale, get 10% off at checkout this weekend with code WorderyBF10",
+     "url": "https://x.com/wordery/status/2126979491138621803",
+     "source": "X @wordery",
+     "published": "2026-11-29T10:00:02+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "cj",
+   "name": "CJ Affiliate",
+   "items": [
+    {
+     "title": "How CJ Affiliate (Formerly Commission Junction) Works (2026)",
+     "url": "https://www.shopify.com/au/blog/commission-junction",
+     "source": "Shopify",
+     "published": "2026-11-29T17:12:00+00:00",
+     "type": "blog"
+    }
+   ]
+  }
+ ]
+}

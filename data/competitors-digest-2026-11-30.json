@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-30",
+ "summary": [
+  "Quiet day for the priority four: Lasso, URLgenius, Button/Posttap and Amazon's own tools had nothing new.",
+  "YouTube Shopping is adding Gmarket, Korea's open marketplace, to its affiliate program from 1 Dec, with creator commissions of up to 45%.",
+  "lnk.bio added 12 new platform icons, including Kit."
+ ],
+ "competitors": [
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "priority": false,
+   "items": [
+    {
+     "title": "YouTube Adds Gmarket to Shopping Affiliate Program",
+     "url": "https://en.sedaily.com/business/2026/11/30/youtube-adds-g-market-to-shopping-affiliate-program",
+     "source": "Seoul Economic Daily",
+     "published": "2026-11-30T01:25:00+00:00",
+     "type": "news",
+     "why": "YouTube keeps pulling more stores into its own tag-and-earn program, so creators can earn without leaving the video."
+    },
+    {
+     "title": "Gmarket joins YouTube Shopping as data and profitability concerns grow",
+     "url": "https://biz.chosun.com/en/en-retail/2026/11/30/3Y6ADPCSQFHLHH4ZEOAVLUTDAE/",
+     "source": "Chosunbiz",
+     "published": "2026-11-30T06:30:00+00:00",
+     "type": "news"
+    },
+    {
+     "title": "your to-do ~before~ you hit publish this week: tag your products on YouTube Shopping ✅",
+     "url": "https://x.com/YouTubeCreators/status/2127085179558588489",
+     "source": "X @YouTubeCreators",
+     "published": "2026-11-29T17:00:00+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "lnkbio",
+   "name": "lnk.bio",
+   "priority": false,
+   "items": [
+    {
+     "title": "✨ 12 new icons are live on Lnk.Bio! Featuring Rappi, OpenStreetMap, Kit, Pix, and more",
+     "url": "https://www.linkedin.com/posts/lnkbio_12-new-icons-for-your-linkinbio-rappi-openstreetmap-activity-7532952924184948736-GoPQ",
+     "source": "LinkedIn · Lnk.Bio",
+     "published": "2026-11-29T23:45:00+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

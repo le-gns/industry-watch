@@ -1,0 +1,106 @@
+{
+ "date": "2026-11-30",
+ "intro": "A quiet Cyber Monday morning, mostly deal lists. The real signals: Amazon is talking to Meta about letting its Muse AI agent shop on Amazon, regulators are starting to set rules for shopping agents, and AI chat ads are taking shape. Reddit feeds were rate-limited today, so there are no Reddit items.",
+ "must_reads": [
+  {
+   "title": "Amazon Muses On A New Agentic Shopping Policy; Google Offers Some Transparency (?!)",
+   "url": "https://www.adexchanger.com/daily-news-roundup/amazon-muses-a-new-agentic-shopping-policy-google-offers-some-transparency/",
+   "source": "AdExchanger",
+   "published": "2026-11-30T05:03:00+00:00",
+   "why": "Why it matters for Geniuslink: Amazon blocked Meta's Muse agent, and is now talking about letting it in, with the talks hinging on search results and ads. How big stores treat AI shoppers will decide whether a creator's link still gets the credit when a bot does the buying."
+  },
+  {
+   "title": "Meta Changes Muse Terms for UK Launch After CMA Talks",
+   "url": "https://www.thekeyword.co/news/meta-muse-uk-cma-terms",
+   "source": "The Keyword",
+   "published": "2026-11-29T10:45:00+00:00",
+   "why": "Why it matters for Geniuslink: The UK regulator is treating AI shopping agents under normal consumer law from day one. Rules for agents are arriving fast, and they will shape how links and referrals work inside them."
+  },
+  {
+   "title": "Lessons from AI Shopping Thus Far",
+   "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
+   "source": "Practical Ecommerce",
+   "published": "2026-11-29T11:09:00+00:00",
+   "why": "Why it matters for Geniuslink: AI shopping's share of orders roughly quadrupled in a year, and most of those orders were from first-time customers. AI is becoming a real new door into stores, alongside social and search."
+  },
+  {
+   "title": "How OpenAI Decides Which ChatGPT Ads To Show You",
+   "url": "https://www.adexchanger.com/ai/how-openai-decides-which-chatgpt-ads-to-show-you/",
+   "source": "AdExchanger",
+   "published": "2026-11-30T07:00:00+00:00",
+   "why": "Why it matters for Geniuslink: ChatGPT waits until it understands what a person wants before it shows an ad. Paid placements inside AI chats will compete with recommendations and links for the same buying moment."
+  },
+  {
+   "title": "Condé Nast strikes AI licensing deal with Meta",
+   "url": "https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/",
+   "source": "Digiday",
+   "published": "2026-11-30T05:01:00+00:00",
+   "why": "Why it matters for Geniuslink: Big publishers are being paid to feed AI models. Publisher content, including product reviews with affiliate links, is now a source of AI answers as well as clicks."
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI search & shopping",
+   "items": [
+    {
+     "title": "A guide to Google's AI licensing programs for publishers",
+     "url": "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/",
+     "source": "Digiday",
+     "published": "2026-11-30T05:01:00+00:00"
+    },
+    {
+     "title": "Daydream's shopping agent as a channel for US brands",
+     "url": "https://quasa.io/stories/will-daydream-s-shopping-agent-become-a-new-channel-for-us-brands",
+     "source": "Quasa.io",
+     "published": "2026-11-29T16:44:00+00:00"
+    },
+    {
+     "title": "The Web Is More Bots Than People: Why Niche Communities And Real-World Experiences Beat Reach",
+     "url": "https://www.adexchanger.com/data-driven-thinking/the-web-is-more-bots-than-people-why-niche-communities-and-real-world-experiences-beat-reach/",
+     "source": "AdExchanger",
+     "published": "2026-11-30T05:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Creator economy & social platforms",
+   "items": [
+    {
+     "title": "Estée Lauder CEO Says the Company Now Seeds New Launches to Tens of Thousands of Influencers",
+     "url": "https://www.netinfluencer.com/estee-lauder-ceo-says-the-company-now-seeds-new-launches-to-tens-of-thousands-of-influencers/",
+     "source": "Net Influencer",
+     "published": "2026-11-30T03:16:00+00:00"
+    },
+    {
+     "title": "YouTube enables simultaneous queries in Ask Studio",
+     "url": "https://www.socialmediatoday.com/news/youtube-enables-simultaneous-queries-in-ask-studio/875828/",
+     "source": "Social Media Today",
+     "published": "2026-11-29T23:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Affiliate & marketing industry",
+   "items": [
+    {
+     "title": "D+ Research: Brands' focus on owned channels wavers for the 2026 holiday season",
+     "url": "https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/",
+     "source": "Digiday",
+     "published": "2026-11-30T05:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Books & publishing",
+   "items": [
+    {
+     "title": "Amazon Terminates Rawhide Pictures' Kindle Account",
+     "url": "https://wisevoter.com/world/us/2026/11/29/amazon-terminates-rawhide-pictures-kindle-account",
+     "source": "Wisevoter",
+     "published": "2026-11-29T18:53:00+00:00",
+     "summary": "Amazon closed a publisher's KDP account and removed its book without naming the rule broken, and upheld it on appeal."
+    }
+   ]
+  }
+ ]
+}
