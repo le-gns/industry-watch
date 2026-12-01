@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-01",
+ "summary": [
+  "Awin bought a majority stake in Upfluence, the influencer platform with the AI agent Jaice, to grow creator commerce worldwide.",
+  "Partnerize's CEO said affiliate made itself easy to buy through but hard to judge, which is why it wasn't in the room for Meta's Muse.",
+  "TechCrunch tried leaving Kindle for Kobo and found it mostly works, a sign readers are open to non-Amazon book stores.",
+  "Rakuten Advertising shared data that beauty shoppers are browsing more but buying less."
+ ],
+ "partners": [
+  {
+   "id": "awin",
+   "name": "AWIN",
+   "items": [
+    {
+     "title": "Awin takes majority stake in Upfluence to build out creator commerce",
+     "url": "https://hellopartner.com/awin-takes-majority-stake-in-upfluence-to-build-out-creator-commerce/",
+     "source": "Hello Partner",
+     "published": "2026-11-30T15:49:51+00:00",
+     "type": "news",
+     "why": "A big affiliate network is buying an influencer platform. Affiliate and creator marketing are merging into one business."
+    },
+    {
+     "title": "Awin Acquires Upfluence As Affiliate Marketing Converges On The Creator Economy",
+     "url": "https://www.adexchanger.com/commerce/awin-acquires-upfluence-as-affiliate-marketing-converges-on-the-creator-economy/",
+     "source": "AdExchanger",
+     "published": "2026-11-30T17:05:03+00:00",
+     "type": "news"
+    },
+    {
+     "title": "Awin Acquires Majority Stake in Upfluence to Accelerate Global Creator Commerce Growth",
+     "url": "https://www.prnewswire.com/news-releases/awin-acquires-majority-stake-in-upfluence-to-accelerate-global-creator-commerce-growth-302952600.html",
+     "source": "PR Newswire",
+     "published": "2026-11-30T15:05:00+00:00",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "partnerize",
+   "name": "Partnerize",
+   "items": [
+    {
+     "title": "This Is Why We Weren't in the Room",
+     "url": "https://hellopartner.com/this-is-why-we-werent-in-the-room/",
+     "source": "Hello Partner",
+     "published": "2026-12-01T07:00:00+00:00",
+     "type": "news",
+     "why": "The affiliate industry admits it was left out of early AI shopping deals because its value is hard to measure. Clear proof of what a link drives is becoming the price of a seat at the table."
+    },
+    {
+     "title": "Traffic is falling. Search is evolving. AI is reshaping discovery. Ed Hutchinson, Head of Retail Media at The Independent, faces a challenge every publisher rec…",
+     "url": "https://www.linkedin.com/posts/partnerize_publisherstrategy-aiandsearch-retailmedia-activity-7533206060443299841-QXXi",
+     "source": "LinkedIn · Partnerize",
+     "published": "2026-11-30T16:31:25.009000+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "kobo",
+   "name": "Kobo",
+   "items": [
+    {
+     "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+     "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+     "source": "TechCrunch",
+     "published": "2026-11-30T16:05:58+00:00",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "rakuten",
+   "name": "Rakuten Advertising",
+   "items": [
+    {
+     "title": "🇺🇸 Beauty shoppers are browsing more, but buying less. Our VP of Consumer Insights, David Gill, shared his take on the market with Glossy: visits to the largest…",
+     "url": "https://www.linkedin.com/posts/rakutenadvertising_beauty-briefing-what-to-expect-this-black-activity-7533234936292618240-I_Qo",
+     "source": "LinkedIn · Rakuten Advertising",
+     "published": "2026-11-30T18:26:09.547000+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

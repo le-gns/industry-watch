@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-01",
+ "intro": "A day of follow-ups after Cyber Monday. The big signals: one AI shopping agent (Meta's Muse) now sends most of the AI traffic that stores see, Google must show UK publishers clicks from its AI answers by 3 December, and Shopee says affiliates now drive half its orders in the Philippines. Reddit feeds were rate-limited today, so there are no Reddit items.",
+ "must_reads": [
+  {
+   "title": "Meta’s Muse Drives 70% of AI Agent Traffic Into Cyber Week",
+   "url": "https://www.thekeyword.co/news/muse-agent-traffic-cyber-week",
+   "source": "https://www.thekeyword.co/",
+   "published": "2026-11-30T15:41:43+00:00",
+   "why": "Why it matters for Geniuslink: Meta's Muse now sends about 70% of AI agent traffic to stores, and agent traffic this Cyber Week was forecast at 150 times last year. One platform is quickly becoming the main way AI shoppers arrive, so whether stores let it in, and who gets credit for the sale, matters to every link that points at a store."
+  },
+  {
+   "title": "Google faces a December 3 UK deadline to share clicks from its AI answers",
+   "url": "https://ppc.land/google-faces-a-december-3-uk-deadline-to-share-clicks-from-its-ai-answers/",
+   "source": "PPC Land",
+   "published": "2026-11-30T21:05:47+00:00",
+   "why": "Why it matters for Geniuslink: Until now, sites could see that Google's AI answers showed them but not whether anyone clicked. A UK rule forces that data out by 3 December. For the first time publishers and creators will see how much traffic AI answers really pass on, and the numbers may be low.",
+   "also": {
+    "source": "Affiverse Media",
+    "url": "https://www.affiversemedia.com/google-search-console-ai-click-data/",
+    "paywall": false
+   }
+  },
+  {
+   "title": "Google's AI checkout terms now name the UK, with no word on affiliates",
+   "url": "https://hellopartner.com/googles-ai-checkout-terms-now-name-the-uk-with-no-word-on-affiliates/",
+   "source": "Hello Partner",
+   "published": "2026-11-30T10:36:20+00:00",
+   "why": "Why it matters for Geniuslink: Google's AI checkout is coming to the UK, but the terms still say nothing about who gets credit when someone buys without visiting the store. If AI buys on the shopper's behalf, the referral link can drop out of the chain."
+  },
+  {
+   "title": "Shopee Marks 6 Million Affiliate Milestone as Creator-Led Commerce Grows in the Philippines",
+   "url": "https://www.mindanaotimes.com.ph/shopee-marks-6-million-affiliate-milestone-as-creator-led-commerce-grows-in-the-philippines/",
+   "source": "Mindanao Times",
+   "published": "2026-11-30T07:18:32+00:00",
+   "why": "Why it matters for Geniuslink: On Shopee in the Philippines, affiliates now drive half of all orders and a quarter of traffic, with 6 million creators in the programme. A clear sign of how central creator links have become to shopping in fast-growing markets."
+  },
+  {
+   "title": "2026 was the year everyone wanted to buy a creator agency",
+   "url": "https://hellopartner.com/creator-ma-report-2026-agency-acquisitions/",
+   "source": "Hello Partner",
+   "published": "2026-11-30T09:09:48+00:00",
+   "why": "Why it matters for Geniuslink: 2026 was a big year for buying creator agencies, including a reported $500m-plus deal for Whalar. Money is pouring into the businesses that sit between brands and creators, so creator-led selling keeps getting more organised and more competitive."
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI search & shopping",
+   "items": [
+    {
+     "title": "Marketplace Universe News 30.11.2026 – Meta’s Muse: UK launch, Amazon talks – Temu bows to the EU",
+     "url": "https://marketplace-universe.com/marketplace-news-52/",
+     "source": "Marketplace Universe",
+     "published": "2026-11-30T10:00:00+00:00",
+     "summary": "Meta has launched Muse in the UK and is in talks with Amazon to lift its block on the agent."
+    },
+    {
+     "title": "Google asks publishers about AI Search traffic fears as deadline to disclose click data nears",
+     "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/google-asks-publishers-about-ai-search-traffic-fears-as-deadline-to-disclose-click-data-nears-12855202",
+     "source": "BMI",
+     "published": "2026-12-01T04:40:52+00:00",
+     "summary": "Google is surveying publishers about AI Search traffic worries ahead of the click-data deadline."
+    },
+    {
+     "title": "AI search traffic by industry: How does your site compare?",
+     "url": "https://searchengineland.com/ai-search-traffic-by-industry-502977",
+     "source": "Search Engine Land",
+     "published": "2026-11-30T16:00:00+00:00",
+     "summary": "Benchmarks for how much traffic AI search sends, broken down by industry."
+    },
+    {
+     "title": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers",
+     "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+     "source": "The Information",
+     "published": "2026-11-30T15:52:06+00:00",
+     "summary": "Apple will pay news publishers from a revenue pool when Siri AI uses their reporting.",
+     "paywall": true
+    },
+    {
+     "title": "The Outcomes Era’s Competing Incentives; Newsletter Growth Takes A Nosedive",
+     "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-01122026/",
+     "source": "AdExchanger",
+     "published": "2026-12-01T05:03:58+00:00",
+     "summary": "Includes a note that newsletter-based revenue growth is drying up, and why click data matters."
+    }
+   ]
+  },
+  {
+   "name": "Creator economy & social platforms",
+   "items": [
+    {
+     "title": "YouTube expands AI chatbot to livestreams",
+     "url": "https://www.socialmediatoday.com/news/youtube-expands-ai-chatbot-to-livestreams/875938/",
+     "source": "Social Media Today",
+     "published": "2026-11-30T22:51:31+00:00",
+     "summary": "YouTube's Ask chatbot can now answer viewer questions inside selected livestreams."
+    },
+    {
+     "title": "Instagram expands connected TV app to India",
+     "url": "https://www.socialmediatoday.com/news/instagram-expands-connected-tv-app-to-india/875939/",
+     "source": "Social Media Today",
+     "published": "2026-11-30T23:00:46+00:00",
+     "summary": "Instagram's TV app, built around Reels, arrives in India on Apple TV, Fire TV and Google TV.",
+     "also": {
+      "source": "Net Influencer",
+      "url": "https://www.netinfluencer.com/instagram-brings-its-tv-app-to-india-on-apple-tv-fire-tv-and-google-tv/",
+      "paywall": false
+     }
+    },
+    {
+     "title": "Snapdeal expands SlayClan creator ecosystem, targets onboarding 1 lakh creators in six months",
+     "url": "https://mediabrief.com/snapdeal-targets-onboarding-1-lakh-creators-via-slayclan/",
+     "source": "MediaBrief",
+     "published": "2026-12-01T04:23:40+00:00",
+     "summary": "Snapdeal plans to bring 100,000+ creators into its SlayClan affiliate programme within six months."
+    },
+    {
+     "title": "Top 1% of nano creators drive half their tier's sponsored engagement",
+     "url": "https://hellopartner.com/top-1-of-nano-creators-drive-half-their-tiers-sponsored-engagement/",
+     "source": "Hello Partner",
+     "published": "2026-11-30T10:09:43+00:00",
+     "summary": "Research: the top 1% of nano creators drive half their tier's sponsored engagement."
+    },
+    {
+     "title": "German live shoppers favour expert sellers over influencers as hosts",
+     "url": "https://hellopartner.com/german-live-shoppers-favour-expert-sellers-over-influencers-as-hosts/",
+     "source": "Hello Partner",
+     "published": "2026-11-30T09:43:56+00:00",
+     "summary": "eBay-backed research: German live shoppers trust expert sellers more than influencers as hosts."
+    },
+    {
+     "title": "Outshine Talent Builds Entertainment Arm Around Creator IP",
+     "url": "https://www.netinfluencer.com/outshine-talent-builds-entertainment-arm-around-creator-ip/",
+     "source": "Net Influencer",
+     "published": "2026-11-30T12:12:53+00:00",
+     "summary": "Creator management firm Outshine Talent launches an entertainment arm for creator-owned IP."
+    }
+   ]
+  },
+  {
+   "name": "Affiliate industry",
+   "items": [
+    {
+     "title": "Metro names Jo Mazenko and Oliver Wheatley to lead MetroWorks as UK newsbrands chase partnership budgets",
+     "url": "https://hellopartner.com/metro-hires-the-independents-oliver-wheatley-as-uk-newsbrands-push-harder-into-brand-partnerships/",
+     "source": "Hello Partner",
+     "published": "2026-11-30T11:50:38+00:00",
+     "summary": "Metro hires two leads for its in-house studio as UK newsbrands chase partnership budgets."
+    }
+   ]
+  },
+  {
+   "name": "Books & publishing",
+   "items": [
+    {
+     "title": "BookTok drives Gen Z reading boom as over half use TikTok to find new titles",
+     "url": "https://www.mirror.co.uk/lifestyle/booktok-drives-gen-z-reading-37928263",
+     "source": "The Mirror",
+     "published": "2026-11-30T10:14:00+00:00",
+     "summary": "Over half of Gen Z readers use TikTok to find new books."
+    },
+    {
+     "title": "Comment - Is BookTok's performative reading culture putting people off books?",
+     "url": "https://www.thebookseller.com/comment/is-booktoks-performative-reading-culture-putting-people-off-books",
+     "source": "The Bookseller",
+     "published": "2026-11-30T16:24:05+00:00",
+     "summary": "Comment piece on whether BookTok's 'performative reading' puts some people off books."
+    }
+   ]
+  }
+ ]
+}

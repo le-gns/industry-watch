@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T08:33:56.285944+00:00",
+ "item_count": 24,
+ "feeds_ok": 93,
+ "feeds_failed": 10,
+ "items": [
+  {
+   "title": "How Amazon is preparing for the energy needs of the future",
+   "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-11-30T13:34:00+00:00",
+   "snippet": "Learn how we're supporting the transition to carbon-free energy and powering our business with sustainability in mind."
+  },
+  {
+   "title": "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business",
+   "url": "https://www.aboutamazon.com/news/devices/eero-enterprise-wifi-business",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-11-30T14:00:01+00:00",
+   "snippet": "The same simple, reliable Wi-Fi that tens of millions of people use at home is now built for enterprise—and it’s already keeping thousands of robots connected inside Amazon fulfillment centers."
+  },
+  {
+   "title": "Amazon Connect Customer adds new AI capabilities to tackle complex support cases",
+   "url": "https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-11-30T16:50:06+00:00",
+   "snippet": "New features predict what customers need, connect data across an organization to resolve issues faster, and give businesses control over what AI handles and when a person steps in."
+  },
+  {
+   "title": "Kiro launches a shared, self-learning AI workspace to help teams ship software faster",
+   "url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T03:30:05+00:00",
+   "snippet": "Shared Kiro Crew gives development teams a central place to work with agents that continuously improve by learning from a team’s best practices, so they spend less time correcting agents and more time building."
+  },
+  {
+   "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+   "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T03:30:11+00:00",
+   "snippet": "New technique developed by AWS pairs AI with the logical precision of math to catch one-in-a-million bugs."
+  },
+  {
+   "title": "Launch in under a minute, scale to millions with AWS Amplify",
+   "url": "https://www.aboutamazon.com/news/aws/what-is-aws-amplify",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T03:30:12+00:00",
+   "snippet": "The new AWS Amplify puts everything an app needs in one place and runs on the same AWS infrastructure trusted by the largest enterprises, so there's no ceiling when an app takes off."
+  },
+  {
+   "title": "AWS re:Invent 2026: AI innovations, AWS news and launches",
+   "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T03:31:51+00:00",
+   "snippet": "Catch up on the biggest announcements from day 1 of AWS re:Invent 2026, including AWS Amplify, Project C2, AWS Quick updates, and Shared Kiro Crew."
+  },
+  {
+   "title": "The most-streamed artists, songs, and albums of 2026 on Amazon Music",
+   "url": "https://www.aboutamazon.com/news/entertainment/amazon-music-most-streamed-2026",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T05:00:07+00:00",
+   "snippet": "You can also see your top artists, songs, albums, podcasts, audiobooks, and more with your personalized 2026 Delivered recap."
+  },
+  {
+   "title": "Gmarket joins YouTube Shopping as data and profitability concerns grow",
+   "url": "https://biz.chosun.com/en/en-retail/2026/11/30/3Y6ADPCSQFHLHH4ZEOAVLUTDAE/?outputType=amp",
+   "source": "Chosunbiz",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-11-30T06:30:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "YouTube Partners with Gmarket to Enter South Korean Commerce; Tving Also Launches 'Live Shopping'",
+   "url": "https://finance.biggo.com/news/a3965545-98ff-4914-b385-18d5c33113da",
+   "source": "BigGo Finance",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-11-30T09:36:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "YouTube Adds Gmarket to South Korean Affiliate Program",
+   "url": "https://www.affiversemedia.com/youtube-shopping-gmarket-affiliate-program-south-korea/",
+   "source": "Affiverse",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-11-30T10:46:56+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "From AI-powered livestreams to Amazon affiliate expansion: YouTube's 10 major feature updates",
+   "url": "https://www.storyboard18.com/amp/digital/from-ai-powered-livestreams-to-amazon-affiliate-expansion-youtube-rolls-out-10-major-feature-updates-115835.htm",
+   "source": "Storyboard18",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-01T05:56:49+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "YouTube wants viewers to shop as they watch, bringing Gmarket on board",
+   "url": "https://www.koreajoongangdaily.com/business/youtube-wants-viewers-to-shop-as-they-watch-bringing-gmarket-on-board/13000019",
+   "source": "Korea JoongAng Daily",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-01T06:28:20+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "What was the best book you read in November?",
+   "url": "https://x.com/goodreads/status/2127397236464132232",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-11-30T13:40:00.000Z",
+   "snippet": "What was the best book you read in November?"
+  },
+  {
+   "title": "Offline marketing isn’t dead. It just needed better data. QR Codes on packaging, pop-ups, retail displays—the problem was never whether people scanned them, it …",
+   "url": "https://www.linkedin.com/posts/bitly_offline-marketing-isnt-dead-it-just-needed-activity-7533208308103462912-qwN9",
+   "source": "LinkedIn · Bitly",
+   "competitor": "bitly",
+   "feed_id": "li-bitly",
+   "type": "social",
+   "published": "2026-11-30T16:40:20.893000+00:00",
+   "snippet": "Offline marketing isn’t dead. It just needed better data. QR Codes on packaging, pop-ups, retail displays—the problem was never whether people scanned them, it was knowing what happened after. Brooke walks through how she’s tracking that with Bitly: where the scans are coming from, which code is act"
+  },
+  {
+   "title": "“It’s not always about the numbers.” - @manonmathews⁠",
+   "url": "https://www.youtube.com/shorts/BR9Nk5rQzYw",
+   "source": "YouTube",
+   "competitor": "later",
+   "feed_id": "yt-later",
+   "type": "social",
+   "published": "2026-11-30T19:30:35+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "‘Scrubs’ celebrates 200 episodes with a star-studded tribute. See more by clicking the link in bio.",
+   "url": "https://www.facebook.com/deadline/videos/scrubs-celebrates-200-episodes-with-a-star-studded-tribute-see-more-by-clicking/1705986487864108/",
+   "source": "Facebook",
+   "competitor": "later",
+   "feed_id": "gn-later",
+   "type": "news",
+   "published": "2026-11-30T21:10:50+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Running Meta Ads? Make every click count! 🎯 The upgraded Meta Conversion API on LnkBio brings you: 🔗 Custom conversion events per Lnk 📊 Richer click tracking 🚀 …",
+   "url": "https://www.linkedin.com/posts/lnkbio_track-more-conversions-with-the-upgraded-activity-7533304639744606208-nzNM",
+   "source": "LinkedIn · Lnk.Bio",
+   "competitor": "lnkbio",
+   "feed_id": "li-lnkbio",
+   "type": "social",
+   "published": "2026-11-30T23:03:08.146000+00:00",
+   "snippet": "Running Meta Ads? Make every click count! 🎯 The upgraded Meta Conversion API on LnkBio brings you: 🔗 Custom conversion events per Lnk 📊 Richer click tracking 🚀 Better ad attribution ✅ Event deduplication 👉 https://lnkd.in/gf9n3dMU #MetaAds #LinkInBio"
+  },
+  {
+   "title": "RT @amazon: https://t.co/XABuHrnwYZ",
+   "url": "https://x.com/amazonnews/status/2127402280777314745",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-11-30T14:00:03.000Z",
+   "snippet": "RT @amazon: https://t.co/XABuHrnwYZ"
+  },
+  {
+   "title": "https://t.co/LMI4afy0Sg",
+   "url": "https://x.com/amazonnews/status/2127404071933862115",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-11-30T14:07:10.000Z",
+   "snippet": "https://t.co/LMI4afy0Sg"
+  },
+  {
+   "title": "RT @amazon: https://t.co/hfUWASbYxt",
+   "url": "https://x.com/amazonnews/status/2127452796178104810",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-11-30T17:20:47.000Z",
+   "snippet": "RT @amazon: https://t.co/hfUWASbYxt"
+  },
+  {
+   "title": "https://t.co/eFgJT9t0As",
+   "url": "https://x.com/amazonnews/status/2127475513912389634",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-11-30T18:51:03.000Z",
+   "snippet": "https://t.co/eFgJT9t0As"
+  },
+  {
+   "title": "https://t.co/IpJqwNZm34",
+   "url": "https://x.com/amazonnews/status/2127608008779989070",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-01T03:37:32.000Z",
+   "snippet": "https://t.co/IpJqwNZm34"
+  },
+  {
+   "title": "https://t.co/RhgLpNa1oU",
+   "url": "https://x.com/amazonnews/status/2127609050808652108",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-01T03:41:41.000Z",
+   "snippet": "https://t.co/RhgLpNa1oU"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-01",
+ "summary": [
+  "Quiet day for the priority four: Lasso, URLgenius, Button/Posttap and Amazon's own tools had nothing new.",
+  "YouTube has expanded its Amazon affiliate partnership through YouTube Shopping to creators in more than 10 more countries.",
+  "YouTube Shopping also added Gmarket in South Korea, pulling another big marketplace into its own tag-and-earn programme.",
+  "lnk.bio upgraded its Meta Conversion API so link-in-bio clicks can be tracked as custom conversion events."
+ ],
+ "competitors": [
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "priority": false,
+   "items": [
+    {
+     "title": "From AI-powered livestreams to Amazon affiliate expansion: YouTube's 10 major feature updates",
+     "url": "https://www.storyboard18.com/amp/digital/from-ai-powered-livestreams-to-amazon-affiliate-expansion-youtube-rolls-out-10-major-feature-updates-115835.htm",
+     "source": "Storyboard18",
+     "published": "2026-12-01T05:56:49+00:00",
+     "type": "news",
+     "why": "YouTube is letting creators in more countries earn from Amazon products right inside YouTube, so more Amazon affiliate earning happens inside the platform rather than through outside links."
+    },
+    {
+     "title": "YouTube wants viewers to shop as they watch, bringing Gmarket on board",
+     "url": "https://www.koreajoongangdaily.com/business/youtube-wants-viewers-to-shop-as-they-watch-bringing-gmarket-on-board/13000019",
+     "source": "Korea JoongAng Daily",
+     "published": "2026-12-01T06:28:20+00:00",
+     "type": "news"
+    },
+    {
+     "title": "YouTube Adds Gmarket to South Korean Affiliate Program",
+     "url": "https://www.affiversemedia.com/youtube-shopping-gmarket-affiliate-program-south-korea/",
+     "source": "Affiverse",
+     "published": "2026-11-30T10:46:56+00:00",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "lnkbio",
+   "name": "lnk.bio",
+   "priority": false,
+   "items": [
+    {
+     "title": "Running Meta Ads? Make every click count! 🎯 The upgraded Meta Conversion API on LnkBio brings you: 🔗 Custom conversion events per Lnk 📊 Richer click tracking 🚀 …",
+     "url": "https://www.linkedin.com/posts/lnkbio_track-more-conversions-with-the-upgraded-activity-7533304639744606208-nzNM",
+     "source": "LinkedIn · Lnk.Bio",
+     "published": "2026-11-30T23:03:08.146000+00:00",
+     "type": "social",
+     "why": "Link-in-bio tools keep adding ad-tracking features, so a bio link becomes a measured step in paid campaigns, not just a list of links."
+    }
+   ]
+  },
+  {
+   "id": "bitly",
+   "name": "Bitly",
+   "priority": false,
+   "items": [
+    {
+     "title": "Offline marketing isn’t dead. It just needed better data. QR Codes on packaging, pop-ups, retail displays—the problem was never whether people scanned them, it …",
+     "url": "https://www.linkedin.com/posts/bitly_offline-marketing-isnt-dead-it-just-needed-activity-7533208308103462912-qwN9",
+     "source": "LinkedIn · Bitly",
+     "published": "2026-11-30T16:40:20.893000+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}
