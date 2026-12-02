@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-02",
+ "summary": [
+  "Quiet day for the priority four: Lasso, URLgenius, Button/Posttap and Amazon's own link tools had nothing new (Amazon's news was all AWS re:Invent).",
+  "Amazon laid off the entire Seattle-based Goodreads engineering team on 1 December, according to its engineering manager; Amazon hasn't said where Goodreads work goes next.",
+  "ShopMy passed LTK in US creator mentions in the eight weeks to Black Friday (about 11,000 creators against 7,800), per Traackr data, while Black Friday posts fell 18%.",
+  "Bitly published an AI prompt and skill library with 50+ ready-made prompts for its users."
+ ],
+ "competitors": [
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "priority": false,
+   "items": [
+    {
+     "title": "The entire Seattle-based Goodreads engineering team has been laid off",
+     "url": "https://goodereader.com/blog/amazon-news/the-entire-seattle-based-goodreads-engineering-team-has-been-laid-off",
+     "source": "Good e-Reader",
+     "published": "2026-12-02T06:52:36+00:00",
+     "type": "news",
+     "why": "Amazon is cutting back on Goodreads, one of the main places readers find books. It's a sign of where Amazon is (and isn't) investing in book discovery."
+    }
+   ]
+  },
+  {
+   "id": "ltk",
+   "name": "LTK (LIKEtoKNOW.it)",
+   "priority": false,
+   "items": [
+    {
+     "title": "ShopMy Passes LTK in Creator Mentions as Black Friday Posts Fall 18%, Traackr Data Shows",
+     "url": "https://www.netinfluencer.com/shopmy-passes-ltk-in-creator-mentions-as-black-friday-posts-fall-18-traackr-data-shows/",
+     "source": "Net Influencer",
+     "published": "2026-12-01T22:19:57+00:00",
+     "type": "news",
+     "why": "Creators are moving between shopping-link platforms quickly. Loyalty to any one creator storefront is thin."
+    }
+   ]
+  },
+  {
+   "id": "bitly",
+   "name": "Bitly",
+   "priority": false,
+   "items": [
+    {
+     "title": "Want to do more with Bitly and AI, but not sure where to start? We\u2019ve got you covered. \n\nWe put together our AI Prompt and Skill Library with 50+ ready-made prompts and 4 downloadable skills for analy",
+     "url": "https://x.com/Bitly/status/2127766188805529690",
+     "source": "X @Bitly",
+     "published": "2026-12-01T14:06:06.000Z",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

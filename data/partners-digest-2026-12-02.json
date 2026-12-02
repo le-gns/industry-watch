@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-02",
+ "summary": [
+  "Partnerize published zero-click data for storage and memory products: AI search influences more than twice the purchases that last-click tracking credits to publishers (a 2.27x 'HaloIndex').",
+  "More coverage of Awin's majority stake in Upfluence, announced yesterday; PPC Land notes the deal brings Upfluence's data on 14 million creators.",
+  "Otherwise quiet: retailer and network posts were holiday promotions with no affiliate or creator news."
+ ],
+ "partners": [
+  {
+   "id": "partnerize",
+   "name": "Partnerize",
+   "priority": false,
+   "items": [
+    {
+     "title": "AI-Powered Search Is Answering Storage Buyers\u2019 Questions. Publishers Aren\u2019t Getting Credit.",
+     "url": "https://partnerize.com/resources/blog/ai-powered-search-is-answering-storage-buyers-questions-publishers-arent-getting-credit",
+     "source": "partnerize.com",
+     "published": "2026-12-01T18:46:27+00:00",
+     "type": "blog",
+     "why": "AI answers are shaping buying decisions without a click, so link-based tracking under-counts what creators and publishers really drive."
+    }
+   ]
+  },
+  {
+   "id": "awin",
+   "name": "AWIN",
+   "priority": false,
+   "items": [
+    {
+     "title": "Awin acquires majority of Upfluence and its data on 14 million creators",
+     "url": "https://ppc.land/awin-acquires-majority-of-upfluence-and-its-data-on-14-million-creators/",
+     "source": "PPC Land",
+     "published": "2026-12-01T20:50:47+00:00",
+     "type": "news"
+    }
+   ]
+  }
+ ]
+}

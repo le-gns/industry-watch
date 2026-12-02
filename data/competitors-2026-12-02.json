@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T08:28:35.670788+00:00",
+ "item_count": 28,
+ "feeds_ok": 87,
+ "feeds_failed": 16,
+ "items": [
+  {
+   "title": "New cost controls and smart routing in Amazon Bedrock give companies even more confidence to scale AI in production",
+   "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T16:30:08+00:00",
+   "snippet": "Amazon Bedrock Gateway lets customers govern model requests in one place, while smart routing matches each request to a model suited to the task to reduce costs."
+  },
+  {
+   "title": "AWS Context now generally available with free graph creation",
+   "url": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T16:30:09+00:00",
+   "snippet": "AWS Context helps agents understand how a business works by connecting to data where it lives, mapping what it means, and improving as agents and experts use it."
+  },
+  {
+   "title": "AWS goes all in on DuckDB to power analytics for the agentic era",
+   "url": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T16:30:10+00:00",
+   "snippet": "As AI agents become the superusers of data, AWS is transforming its analytics services with DuckDB to make querying simpler, faster, and lower cost, starting with Amazon Athena and coming to Amazon EMR and Amazon Redshift."
+  },
+  {
+   "title": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed",
+   "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T16:30:16+00:00",
+   "snippet": "New Continuum capabilities continuously secure the software that businesses build, protect the systems and AI agents they run, and challenge their defenses to prove that they hold."
+  },
+  {
+   "title": "AWS Greenlight lets organizations trust AI agents with their most complex work",
+   "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T16:30:32+00:00",
+   "snippet": "First-of-its-kind service uses automated reasoning to control rogue or unpredictable behavior by agents, mathematically proving they keep within bounds so organizations can confidently run them autonomously."
+  },
+  {
+   "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
+   "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T16:39:10+00:00",
+   "snippet": "Collaboration between AWS and OpenAI will help customers move AI into production faster and more securely."
+  },
+  {
+   "title": "Introducing Amazon Ergo",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T17:45:05+00:00",
+   "snippet": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows."
+  },
+  {
+   "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T17:45:06+00:00",
+   "snippet": "New innovations build on more than a decade of chip design that powers everything from training AI models to running everyday cloud workloads."
+  },
+  {
+   "title": "Amazon launches Discovery Labs to find new materials faster",
+   "url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-01T22:29:41+00:00",
+   "snippet": "The new scientific initiative will help Amazon find better coolants, lower-emission fuels, and recyclable packaging, and give other companies a way to speed up their own research."
+  },
+  {
+   "title": "From AI-powered livestreams to Amazon affiliate expansion: YouTube's 10 major feature updates",
+   "url": "https://www.storyboard18.com/digital/from-ai-powered-livestreams-to-amazon-affiliate-expansion-youtube-rolls-out-10-major-feature-updates-115835.htm",
+   "source": "Storyboard18",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-01T05:56:49+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S.",
+   "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
+   "source": "blog.youtube",
+   "competitor": "ytshopping",
+   "feed_id": "rss-ytshopping-0",
+   "type": "blog",
+   "published": "2026-12-01T14:00:00+00:00",
+   "snippet": "See the creators, songs, Shorts audio, podcasts, and trending topics that defined YouTube in the U.S. in 2026, from Grand Theft Auto VI to the FIFA World Cup."
+  },
+  {
+   "title": "YouTube Recap 2026 is here",
+   "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+   "source": "blog.youtube",
+   "competitor": "ytshopping",
+   "feed_id": "rss-ytshopping-0",
+   "type": "blog",
+   "published": "2026-12-01T14:00:00+00:00",
+   "snippet": "Explore your 2026 YouTube Recap with new trivia cards and a six-year scrapbook. See your top fan status and compare stats. Check your personal recap now."
+  },
+  {
+   "title": "use Communities as a daily microblog to share updates and gather feedback from subscribers 📱",
+   "url": "https://x.com/YouTubeCreators/status/2127861798351069322",
+   "source": "X @YouTubeCreators",
+   "competitor": "ytshopping",
+   "feed_id": "x-YouTubeCreators",
+   "type": "social",
+   "published": "2026-12-01T20:26:01.000Z",
+   "snippet": "use Communities as a daily microblog to share updates and gather feedback from subscribers 📱"
+  },
+  {
+   "title": "YouTube says advent calendars now hold hot sauce, not just chocolate",
+   "url": "https://ppc.land/youtube-says-advent-calendars-now-hold-hot-sauce-not-just-chocolate/",
+   "source": "PPC Land",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-01T21:00:47+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "TikTok Shop Launches In Australia, Taking Social Commerce Fight To YouTube & eBay",
+   "url": "https://www.bandt.com.au/tiktok-shop-launches-in-australia-taking-social-commerce-fight-to-youtube-ebay/",
+   "source": "B&T",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-02T01:21:58+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "bothering our data team in hopes of finding out early who won the Goodreads Choice Awards 🤭",
+   "url": "https://x.com/goodreads/status/2127801400268554327",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-01T16:26:01.000Z",
+   "snippet": "bothering our data team in hopes of finding out early who won the Goodreads Choice Awards 🤭"
+  },
+  {
+   "title": "December is delivering so many good books to close out the year! 😍📖 Discover what Goodreads members can’t wait to read this month at the link: https://t.co/gsuXMakxdY\n\n#decemberbooks #newreleases",
+   "url": "https://x.com/goodreads/status/2127917760843796567",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-02T00:08:23.000Z",
+   "snippet": "December is delivering so many good books to close out the year! 😍📖 Discover what Goodreads members can’t wait to read this month at the link: https://t.co/gsuXMakxdY\n\n#decemberbooks #newreleases"
+  },
+  {
+   "title": "@SaxenaRShobhit Hey there! Thanks for reaching out to us. Here's a helpful link you can use to decide what's next: https://t.co/8X12HP9jFK. We hope this helps. -Ronda",
+   "url": "https://x.com/goodreads/status/2127978765439361402",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-02T04:10:48.000Z",
+   "snippet": "@SaxenaRShobhit Hey there! Thanks for reaching out to us. Here's a helpful link you can use to decide what's next: https://t.co/8X12HP9jFK. We hope this helps. -Ronda"
+  },
+  {
+   "title": "Goodreads Year in Books 2026: when it drops and how to access",
+   "url": "https://www.russh.com/goodreads-year-in-books-2026/",
+   "source": "RUSSH",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-02T06:16:09+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "The entire Seattle-based Goodreads engineering team has been laid off",
+   "url": "https://goodereader.com/blog/amazon-news/the-entire-seattle-based-goodreads-engineering-team-has-been-laid-off",
+   "source": "Good e-Reader",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-02T06:52:36+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Want to do more with Bitly and AI, but not sure where to start? We’ve got you covered. \n\nWe put together our AI Prompt and Skill Library with 50+ ready-made prompts and 4 downloadable skills for analy",
+   "url": "https://x.com/Bitly/status/2127766188805529690",
+   "source": "X @Bitly",
+   "competitor": "bitly",
+   "feed_id": "x-Bitly",
+   "type": "social",
+   "published": "2026-12-01T14:06:06.000Z",
+   "snippet": "Want to do more with Bitly and AI, but not sure where to start? We’ve got you covered. \n\nWe put together our AI Prompt and Skill Library with 50+ ready-made prompts and 4 downloadable skills for analytics, links, and QR Codes.\n\nGet started: https://t.co/NYgA2KUcsE https://t.co/EAxsh37hL4"
+  },
+  {
+   "title": "Want to do more with Bitly and AI, but not sure where to start? We’ve got you covered. We put together our AI Prompt and Skill Library with 50+ ready-made promp…",
+   "url": "https://www.linkedin.com/posts/bitly_want-to-do-more-with-bitly-and-ai-but-not-activity-7533565668697317376-jH24",
+   "source": "LinkedIn · Bitly",
+   "competitor": "bitly",
+   "feed_id": "li-bitly",
+   "type": "social",
+   "published": "2026-12-01T16:20:22.298000+00:00",
+   "snippet": "Want to do more with Bitly and AI, but not sure where to start? We’ve got you covered. We put together our AI Prompt and Skill Library with 50+ ready-made prompts and 4 downloadable skills for analytics, links, and QR Codes. Get started: 📎 Copy a prompt or download a skill in one click 🤖 Works in Bi"
+  },
+  {
+   "title": "ShopMy Passes LTK in Creator Mentions as Black Friday Posts Fall 18%, Traackr Data Shows",
+   "url": "https://www.netinfluencer.com/shopmy-passes-ltk-in-creator-mentions-as-black-friday-posts-fall-18-traackr-data-shows/",
+   "source": "Net Influencer",
+   "competitor": "ltk",
+   "feed_id": "gn-ltk",
+   "type": "news",
+   "published": "2026-12-01T22:19:57+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "https://t.co/rgPSTuzNBz",
+   "url": "https://x.com/amazonnews/status/2127767598544642120",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-01T14:11:42.000Z",
+   "snippet": "https://t.co/rgPSTuzNBz"
+  },
+  {
+   "title": "#AWSreInvent https://t.co/WJ5Eukmhq9",
+   "url": "https://x.com/amazonnews/status/2127810104552472692",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-01T17:00:36.000Z",
+   "snippet": "#AWSreInvent https://t.co/WJ5Eukmhq9"
+  },
+  {
+   "title": "#AWSreInvent https://t.co/6p1o71VY48",
+   "url": "https://x.com/amazonnews/status/2127817157996093852",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-01T17:28:38.000Z",
+   "snippet": "#AWSreInvent https://t.co/6p1o71VY48"
+  },
+  {
+   "title": "#AWSreInvent https://t.co/veE9F4KFty",
+   "url": "https://x.com/amazonnews/status/2127821459091337309",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-01T17:45:43.000Z",
+   "snippet": "#AWSreInvent https://t.co/veE9F4KFty"
+  },
+  {
+   "title": "Introducing Amazon Ergo, a fast, cost-effective open-weights model for software engineering and agentic coding. #AWSreInvent https://t.co/U8ukPaZsTm",
+   "url": "https://x.com/amazonnews/status/2127854258087448607",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-01T19:56:03.000Z",
+   "snippet": "Introducing Amazon Ergo, a fast, cost-effective open-weights model for software engineering and agentic coding. #AWSreInvent https://t.co/U8ukPaZsTm"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-02",
+ "intro": "A post-Cyber Monday day with a few real signals: Google opened up AI search click data to publishers worldwide just ahead of the UK deadline, Amazon is closing its Kindle store in India, and TikTok Shop had its biggest Black Friday yet with big retailers on board. Reddit feeds were rate-limited today, so there are no Reddit items.",
+ "must_reads": [
+  {
+   "title": "Google expands AI search click data to publishers globally",
+   "url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/",
+   "source": "Digiday",
+   "published": "2026-12-01T13:30:00+00:00",
+   "why": "Why it matters for Geniuslink: for the first time, sites can see how often people click through from AI Overviews and AI Mode. Creators and publishers will now know how much AI answers are costing them in clicks, and in the links those clicks would have hit."
+  },
+  {
+   "title": "Amazon Ends Kindle E-Book Sales In India From 2027, Users Directed To US Store",
+   "url": "https://news.abplive.com/technology/kindle-india-exit-amazon-to-end-e-book-sales-kindle-unlimited-and-upi-payments-from-2027-1878448/amp",
+   "source": "ABP Live",
+   "published": "2026-12-02T06:16:00+00:00",
+   "why": "Why it matters for Geniuslink: from 27 February 2027 Indian readers must buy Kindle books on Amazon.com, and Kindle Unlimited ends there. Amazon's storefronts are shifting, and book links that send each reader to the right store become more important when the stores move."
+  },
+  {
+   "title": "TikTok Shop shines during the Black Friday weekend",
+   "url": "https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/",
+   "source": "Digiday",
+   "published": "2026-12-02T05:01:00+00:00",
+   "why": "Why it matters for Geniuslink: Best Buy, Ulta and other big retailers opened TikTok Shop storefronts for the holidays. More creator selling is happening inside apps rather than through outside links, which pulls sales away from the open web."
+  },
+  {
+   "title": "Amazon curbs AI-generated book payouts through stablecoin fintechs",
+   "url": "https://www.gurufocus.com/news/9232533/amazon-amzn-curbs-aigenerated-book-payouts-through-stablecoin-fintechs",
+   "source": "GuruFocus",
+   "published": "2026-12-01T14:00:00+00:00",
+   "why": "Why it matters for Geniuslink: Amazon is cutting off KDP royalty payments through unapproved payment providers, with upload limits and AI-use disclosures, to fight AI 'slop' books. Self-publishing is getting stricter, which affects the authors who promote their books with links.",
+   "also": {
+    "source": "The Information",
+    "url": "https://www.theinformation.com/articles/amazons-ai-book-crackdown-hits-stripe-powered-startups",
+    "paywall": true
+   }
+  },
+  {
+   "title": "Google's CMA duties begin Thursday, with affiliate sites in scope",
+   "url": "https://hellopartner.com/googles-cma-duties-begin-thursday-with-affiliate-sites-in-scope/",
+   "source": "Hello Partner",
+   "published": "2026-12-01T09:36:00+00:00",
+   "why": "Why it matters for Geniuslink: from 3 December any site, affiliate and deal sites included, can keep its content out of Google's AI answers in the UK without being pushed down in search. It's a first real lever for content creators against AI answers taking their traffic."
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI search & shopping",
+   "items": [
+    {
+     "title": "Google expands its tools for publishers as search traffic dries up",
+     "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+     "source": "TechCrunch",
+     "published": "2026-12-01T16:01:24+00:00"
+    },
+    {
+     "title": "Google Adds AI Click Data and Query Insights to Search Console",
+     "url": "https://www.affiversemedia.com/google-search-console-ai-clicks-query-insights/",
+     "source": "Affiverse Media",
+     "published": "2026-12-01T15:21:17+00:00"
+    },
+    {
+     "title": "Google finally opens AI Search click data to publishers, two days ahead of deadline",
+     "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/google-finally-opens-ai-search-click-data-to-publishers-two-days-ahead-of-deadline-12858445",
+     "source": "BestMediaInfo",
+     "published": "2026-12-02T04:55:38+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Amazon & retailer programs",
+   "items": [
+    {
+     "title": "After 14 years, Amazon shuts India Kindle store, pulls the plug on e-book subscriptions",
+     "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/after-14-years-amazon-shuts-india-kindle-store-pulls-the-plug-on-e-book-subscriptions-12858519",
+     "source": "BestMediaInfo",
+     "published": "2026-12-02T05:16:14+00:00"
+    },
+    {
+     "title": "Choose Your Own Ad-venture, With Amazon Ads",
+     "url": "https://www.adexchanger.com/adexchanger-talks/choose-your-own-ad-venture-with-amazon-ads/",
+     "source": "AdExchanger",
+     "published": "2026-12-02T06:00:59+00:00",
+     "summary": "Amazon admits advertisers aren't always sure which of its many ad products to use."
+    },
+    {
+     "title": "EU proposes a 3% digital services tax targeting Google, Meta, Amazon, and Airbnb",
+     "url": "https://marketing4ecommerce.net/en/tax-in-europe-for-digital-companies/",
+     "source": "Marketing4eCommerce",
+     "published": "2026-12-01T12:45:13+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Creator economy & social platforms",
+   "items": [
+    {
+     "title": "TikTok Shop Launches In Australia, Taking Social Commerce Fight To YouTube & eBay",
+     "url": "https://www.bandt.com.au/tiktok-shop-launches-in-australia-taking-social-commerce-fight-to-youtube-ebay/",
+     "source": "B&T",
+     "published": "2026-12-02T01:21:58+00:00",
+     "also": {
+      "source": "The Australian",
+      "url": "https://www.theaustralian.com.au/business/growth-agenda/tiktok-shop-targets-australias-82bn-ecommerce-market-with-2027-platform-rollout/news-story/c8e461002b82cc4772ffbe46e984ff78",
+      "paywall": true
+     }
+    },
+    {
+     "title": "Future of TV Briefing: The creator economy isn't getting a measurement currency for brand deals anytime soon",
+     "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/",
+     "source": "Digiday",
+     "published": "2026-12-02T05:01:00+00:00",
+     "summary": "The IAB dropped plans for measurement guidelines on brand-creator deals."
+    },
+    {
+     "title": "Reels Edits, TikTok Conversion Features, and Industry News",
+     "url": "https://www.socialmediaexaminer.com/?p=281356",
+     "source": "Social Media Examiner",
+     "published": "2026-12-01T10:38:21+00:00"
+    },
+    {
+     "title": "Meta's GEM Now Teaches the Models That Rank Every Ad",
+     "url": "https://www.thekeyword.co/news/meta-gem-central-ads-model",
+     "source": "The Keyword",
+     "published": "2026-12-01T15:42:00+00:00"
+    },
+    {
+     "title": "Meta announces twelfth new app of 2026",
+     "url": "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/",
+     "source": "Social Media Today",
+     "published": "2026-12-01T23:38:06+00:00",
+     "summary": "A local events listings app drawing on Instagram and Facebook."
+    },
+    {
+     "title": "Acast Acquires Libsyn To Offer Greater Scale For US Podcast Advertisers",
+     "url": "https://www.adexchanger.com/audio/acast-acquires-libsyn-to-offer-greater-scale-for-us-podcast-advertisers/",
+     "source": "AdExchanger",
+     "published": "2026-12-01T22:11:45+00:00",
+     "summary": "A $106 million deal that consolidates US podcast hosting."
+    }
+   ]
+  },
+  {
+   "name": "Affiliate industry",
+   "items": [
+    {
+     "title": "The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers' spend should go",
+     "url": "https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/",
+     "source": "Digiday",
+     "published": "2026-12-01T14:00:00+00:00"
+    },
+    {
+     "title": "AvantLink: New Merchant Advertisers for November",
+     "url": "https://www.avantlink.com/new-merchant-advertisers-for-november-2026/",
+     "source": "AvantLink",
+     "published": "2026-12-01T09:00:00+00:00"
+    }
+   ]
+  }
+ ]
+}

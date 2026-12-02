@@ -1,0 +1,1142 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T08:26:13.477362+00:00",
+ "lookback_hours": 30,
+ "item_count": 102,
+ "google_news_links": 76,
+ "google_news_resolved": 72,
+ "feeds_ok": 50,
+ "feeds_failed": 23,
+ "items": [
+  {
+   "title": "A MacBook for under $500? These Cyber Monday refurb deals make it possible.",
+   "url": "https://mashable.com/tech/dec-1-apple-macbook-pro",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-01T09:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "EU proposes a 3% digital services tax targeting Google, Meta, Amazon, and Airbnb",
+   "url": "https://marketing4ecommerce.net/en/tax-in-europe-for-digital-companies/",
+   "source": "Marketing4eCommerce",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-23",
+   "published": "2026-12-01T12:45:13+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "The Amazon story the media gets paid to tell",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wUUpsWExRVVE3MU1vbVoyNkdHODhiUHNNT0VRZjctUUNGYVktSi1nV3hxTzN5LXRXekhxMUUxRGVhaHdUbWM1OHJnUFZYMUE2VXRXR0h1clczbVpBdVRhOWJ4TFlNc0RLcFlzOHpzMVlTX3ozd29ZdGUzS2V1UQ?oc=5",
+   "source": "Oligarch Watch",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-01T15:30:56+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "AWS goes all in on DuckDB to power analytics for the agentic era",
+   "url": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+   "source": "About Amazon",
+   "group": "Amazon & retailer programs",
+   "feed_id": "src-about-amazon",
+   "published": "2026-12-01T16:30:10+00:00",
+   "snippet": "As AI agents become the superusers of data, AWS is transforming its analytics services with DuckDB to make querying simpler, faster, and lower cost, starting with Amazon Athena and coming to Amazon EMR and Amazon Redshift.",
+   "matched_keywords": [
+    "agentic"
+   ]
+  },
+  {
+   "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
+   "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+   "source": "About Amazon",
+   "group": "Amazon & retailer programs",
+   "feed_id": "src-about-amazon",
+   "published": "2026-12-01T16:39:10+00:00",
+   "snippet": "Collaboration between AWS and OpenAI will help customers move AI into production faster and more securely.",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "The new Oura Ring 5 is still on sale for its lowest price ever post-Cyber Monday",
+   "url": "https://pagesix.com/2026/12/01/style/this-oura-ring-5-deal-is-its-lowest-price-ever-for-black-friday/",
+   "source": "Page Six",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-01T16:44:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Introducing Amazon Ergo",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "source": "About Amazon",
+   "group": "Amazon & retailer programs",
+   "feed_id": "src-about-amazon",
+   "published": "2026-12-01T17:45:05+00:00",
+   "snippet": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+   "matched_keywords": [
+    "agentic"
+   ]
+  },
+  {
+   "title": "These 67+ Amazon Cyber Monday deals are still available — but not for long",
+   "url": "https://www.nbcnews.com/select/shopping/amazon-cyber-monday-deals-2026-rcna611856",
+   "source": "NBC News",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-01T18:30:12+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Amazon Prime settlement checks are in the mail: Here's who could receive $200",
+   "url": "https://www.wcpo.com/money/consumer/dont-waste-your-money/amazon-prime-settlement-checks-are-in-the-mail-heres-who-could-receive-200",
+   "source": "WCPO 9 News",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-01T20:50:31+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Sam Altman makes AWS cameo as Amazon and OpenAI expand cybersecurity partnership",
+   "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
+   "source": "GeekWire",
+   "group": "Amazon & retailer programs",
+   "feed_id": "src-geekwire",
+   "published": "2026-12-01T21:03:35+00:00",
+   "snippet": "OpenAI and AWS expanded their partnership at re:Invent, bringing OpenAI's GPT-6 Cyber model to approved Amazon Bedrock customers and pairing their engineers to work with customers. Altman said OpenAI aims to release future cyber models on Bedrock the same day they launch. Read More",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "Putting “Keep Craft Alive” Into Action",
+   "url": "https://www.finehomebuilding.com/2026/12/01/putting-keep-craft-alive-into-action",
+   "source": "Fine Homebuilding",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-01",
+   "published": "2026-12-01T21:29:03+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Best October Prime Day home improvement deals: A $149 DeWalt kit and more, ending soon",
+   "url": "https://mashable.com/life/best-october-prime-day-home-improvement-deals-live-2026",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-01T21:50:44+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "prime day"
+   ]
+  },
+  {
+   "title": "The best Black Friday Kindle deal is the 2024 Paperwhite, now only $129.99",
+   "url": "https://mashable.com/tech/black-friday-deal-2026-kindle-paperwhite",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-01T23:21:45+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Apple’s MacBook Neo is $100 off at Amazon — its biggest-ever discount for Black Friday",
+   "url": "https://mashable.com/tech/nov-26-apple-macbook-neo-black-friday-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-02T00:16:47+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Sony WH-CH520 headphones are 60% off on Black Friday, but you have to act quickly",
+   "url": "https://mashable.com/tech/sony-wh-ch520-headphones-black-friday-deal-nov-27",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-02T01:21:48+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Rare Black Friday Switch deal: The Nintendo Switch 2 is $30 off, while supplies last",
+   "url": "https://mashable.com/tech/nov-25-nintendo-switch-2-black-friday-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-02T02:17:46+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "30+ best Black Friday outdoor deals: Yeti, Stanley, Coleman",
+   "url": "https://mashable.com/life/cyber-monday-best-outdoor-live-deals-2026",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-02T04:00:10+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Starbucks just restocked the Bearista Glass Cold Cup and added a passenger princess cupholder — how to buy",
+   "url": "https://mashable.com/life/starbucks-bearista-glass-cold-cup-restock-how-to-buy",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-02T06:49:40+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Reels Edits, TikTok Conversion Features, and Industry News",
+   "url": "https://www.socialmediaexaminer.com/?p=281356",
+   "source": "Social Media Examiner",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-12-01T10:38:21+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Borja Sanjuán, the Socialist spokesman for Valencia whom the networks point to as a possible successor to Pedro Sánchez",
+   "url": "https://www.democrata.es/en/politics/borja-sanjuan-the-socialist-spokesman-for-valencia-whom-the-networks-point-to-as-a-possible-successor-to-pedro-sanchez/amp/",
+   "source": "Demócrata",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-12-01T14:46:08+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Levanta, Citicore pick partners for 56-MW Philippine wind project",
+   "url": "https://renewablesnow.com/news/levanta-citicore-pick-partners-for-56-mw-philippine-wind-project-1305980/",
+   "source": "Renewables Now",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-12-02T08:19:59+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "levanta"
+   ]
+  },
+  {
+   "title": "Snapdeal to onboard 1 lakh creators under SlayClan in next six months",
+   "url": "https://www.storyboard18.com/brand-marketing/snapdeal-to-onboard-1-lakh-creators-under-slayclan-in-next-six-months-ws-l-115820.htm",
+   "source": "Storyboard18",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-12-01T04:31:01+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "From AI-powered livestreams to Amazon affiliate expansion: YouTube's 10 major feature updates",
+   "url": "https://www.storyboard18.com/digital/from-ai-powered-livestreams-to-amazon-affiliate-expansion-youtube-rolls-out-10-major-feature-updates-115835.htm",
+   "source": "Storyboard18",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-12-01T05:56:49+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "affiliate",
+    "amazon affiliate",
+    "youtube"
+   ]
+  },
+  {
+   "title": "YouTube wants viewers to shop as they watch, bringing Gmarket on board",
+   "url": "https://www.koreajoongangdaily.com/business/youtube-wants-viewers-to-shop-as-they-watch-bringing-gmarket-on-board/13000019",
+   "source": "Korea JoongAng Daily",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-12-01T06:28:20+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Snapdeal expands social commerce play, plans to onboard 1 lakh creators",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/digital/snapdeal-expands-social-commerce-play-plans-to-onboard-1-lakh-creators/136316691",
+   "source": "ET BrandEquity",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-12-01T06:50:39+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "social commerce"
+   ]
+  },
+  {
+   "title": "Creator Economy Job Radar – December 1, 2026 – TikTok USDS Joint Venture, Amazon, Expedia Group, and More",
+   "url": "https://www.netinfluencer.com/creator-economy-job-radar-december-1-2026-tiktok-usds-joint-venture-amazon-expedia-group-and-more/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-12-01T12:19:16+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "TikTok Shop launches in Australia in 2027: 10.5 million users can buy without leaving app",
+   "url": "https://www.theaustralian.com.au/business/growth-agenda/tiktok-shop-targets-australias-82bn-ecommerce-market-with-2027-platform-rollout/news-story/c8e461002b82cc4772ffbe46e984ff78",
+   "source": "The Australian",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-12-01T13:12:36+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "tiktok shop"
+   ]
+  },
+  {
+   "title": "YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S.",
+   "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
+   "source": "YouTube Official Blog",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-youtube-official-blog",
+   "published": "2026-12-01T14:00:00+00:00",
+   "snippet": "See the creators, songs, Shorts audio, podcasts, and trending topics that defined YouTube in the U.S. in 2026, from Grand Theft Auto VI to the FIFA World Cup.",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "YouTube Recap 2026 is here",
+   "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+   "source": "YouTube Official Blog",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-youtube-official-blog",
+   "published": "2026-12-01T14:00:00+00:00",
+   "snippet": "Explore your 2026 YouTube Recap with new trivia cards and a six-year scrapbook. See your top fan status and compare stats. Check your personal recap now.",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Henson Shaving Screens YouTube Creators on Whether Audiences Trust Their Reasoning",
+   "url": "https://www.netinfluencer.com/henson-shaving-screens-youtube-creators-on-whether-audiences-trust-their-reasoning/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-01T14:40:52+00:00",
+   "snippet": "Two YouTube channels Henson Shaving sponsored charged the same price, ran the same brief and offer, and drew roughly the same views from similar audiences. One sold 15 razors and the other sold 1,500. That hundredfold spread is why Ashly Knox, who runs the Canadian razor maker’s YouTube program with",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "How Josh Horowitz Turned A Self-Funded Dog Pilot Into A BARK Series That Puts The Show First",
+   "url": "https://www.netinfluencer.com/how-josh-horowitz-turned-a-self-funded-dog-pilot-into-a-bark-series-that-puts-the-show-first/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-01T14:43:08+00:00",
+   "snippet": "Josh Horowitz paid for the pilot episode of “Who’s A Good Guest?” himself, spending a couple of hours with Rachel Zegler and her dog in Central Park on a very cold winter day. He knew immediately that the format worked. The footage then sat on YouTube for about a year, until BARK signed on as […]",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "YouTube’s 2026 Culture Report: The World Cup, GTA VI and a Wave of New Creators",
+   "url": "https://www.netinfluencer.com/youtubes-2026-culture-report-the-world-cup-gta-vi-and-a-wave-of-new-creators/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-01T15:00:10+00:00",
+   "snippet": "YouTube published its annual Culture & Trends Report on December 1, ranking the year’s top topics, creators, podcasts and songs in 12 markets and naming four shifts among its fastest-growing creators: a wave of newcomers, channels that mix formats, local-language comedy and practical expertise. “The",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Testing Duux's improbable Mellow heated cushion",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTdDV4Si1Md1gxRWc0REJmTXFuYXU3UWd6Zi02RnlnWTR1WnE5aGdCb2ljYTEwa1JWMGw4Ml92ekJNZF9CbzlBX19BeUdfejRVMGM1OUJBS2tXbW5KTzVtbHo3RmZJQWpidGhTcGt3?oc=5",
+   "source": "Korben",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-25",
+   "published": "2026-12-01T15:32:52+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Meta’s GEM Now Teaches the Models That Rank Every Ad",
+   "url": "https://www.thekeyword.co/news/meta-gem-central-ads-model",
+   "source": "https://www.thekeyword.co/",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-25",
+   "published": "2026-12-01T15:42:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Engine Room Turns Creators’ Scattered Platform Data Into Instructions on What to Make and What to Show Brands",
+   "url": "https://www.netinfluencer.com/engine-room-turns-creators-scattered-platform-data-into-instructions-on-what-to-make-and-what-to-show-brands/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-01T20:56:22+00:00",
+   "snippet": "Keith Quinn and David Harleston built Engine Room around a complaint they kept hearing from creators. The numbers coming off YouTube, Patreon, and Spotify arrive in separate pieces, and creators often end up doing nothing with them. Engine Room pulls that data from 19 platforms into one account and ",
+   "matched_keywords": [
+    "creator",
+    "youtube"
+   ]
+  },
+  {
+   "title": "How Creators Actually Land Opportunities in 2027: Key Insights For Brands & Creators",
+   "url": "https://theinfluencermarketingfactory.com/how-creators-land-opportunities/",
+   "source": "The Influencer Marketing Factory",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-the-influencer-marketing-factory",
+   "published": "2026-12-01T20:58:16+00:00",
+   "snippet": "2027 Influencer Marketing Trends The Current State of Creator Partnerships In a recent LinkedIn Live session, industry leaders Alessandro Bogliari (CEO & Co-Founder, The Influencer Marketing Factory), Colin Rocker (Founder, For The Firsts), Gigi Robinson (Founder, Speaker, Author), and Morgan Young ",
+   "matched_keywords": [
+    "author",
+    "creator",
+    "influencer"
+   ]
+  },
+  {
+   "title": "Clipping Spreads a Video Everywhere but Cannot Fix Weak Content, Says French Clipping Agency Founder Léo Percy",
+   "url": "https://www.netinfluencer.com/clipping-spreads-a-video-everywhere-but-cannot-fix-weak-content-says-french-clipping-agency-founder-leo-percy/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-01T20:58:56+00:00",
+   "snippet": "Vector, a clipping agency in Toulouse, France, pays freelance clippers to cut a client’s long-form video into short clips and post them on their own TikTok, Instagram, and YouTube accounts. Co-founder Léo Percy argues that this distribution multiplies a video’s reach without improving it, so a campa",
+   "matched_keywords": [
+    "instagram",
+    "youtube"
+   ]
+  },
+  {
+   "title": "YouTube says advent calendars now hold hot sauce, not just chocolate",
+   "url": "https://ppc.land/youtube-says-advent-calendars-now-hold-hot-sauce-not-just-chocolate/",
+   "source": "PPC Land",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-12-01T21:00:47+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Wavey Agency’s Raven Wood on Why Creator Pay Is Won in the Negotiation Process",
+   "url": "https://www.netinfluencer.com/wavey-agency-raven-wood-on-why-creator-pay-is-won-in-the-negotiation-process/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-01T21:00:53+00:00",
+   "snippet": "When a brand emails Wavey Agency to ask what one of its creators charges, founder and CEO Raven Wood answers by asking what the brand has budgeted. For Raven, what a creator earns depends on how each deal is negotiated, priced, and scoped, and on the work it leads to next. That insistence on getting",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "YouTube reveals top trends of 2026",
+   "url": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/",
+   "source": "Social Media Today",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-social-media-today",
+   "published": "2026-12-01T21:48:48+00:00",
+   "snippet": "The platform shared the most-viewed topics, songs and podcasts of 2026 and also announced some new elements for users’ annual recaps.",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "ShopMy Passes LTK in Creator Mentions as Black Friday Posts Fall 18%, Traackr Data Shows",
+   "url": "https://www.netinfluencer.com/shopmy-passes-ltk-in-creator-mentions-as-black-friday-posts-fall-18-traackr-data-shows/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-01T22:19:57+00:00",
+   "snippet": "More U.S. creators mentioned ShopMy than LTK in their posts during the eight weeks through Black Friday, about 11,000 creators against 7,800, reversing the 2025 order, according to an analysis of about 230,000 U.S. creators that the creator marketing platform Traackr shared with Net Influencer. Post",
+   "matched_keywords": [
+    "creator",
+    "influencer",
+    "ltk",
+    "shopmy"
+   ]
+  },
+  {
+   "title": "Meta announces twelfth new app of 2026",
+   "url": "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/",
+   "source": "Social Media Today",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-social-media-today",
+   "published": "2026-12-01T23:38:06+00:00",
+   "snippet": "Meta's latest app experiment will provide listings of local events, sourced from places including Instagram and Facebook.",
+   "matched_keywords": [
+    "instagram"
+   ]
+  },
+  {
+   "title": "Unitcom Launches Workstations for Local AI, Featuring Dual GeForce RTX, Starting from ¥599,800!",
+   "url": "https://ascii.jp/en/elem/000/004/456/4456606/",
+   "source": "ASCII.jp",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T04:15:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "\"Desk Work Is Surprisingly Tiring, Isn't It?\" Rino Sashihara Stars in Elecom's New Recovery Wear Commercial",
+   "url": "https://ascii.jp/en/elem/000/004/456/4456644/",
+   "source": "ASCII.jp",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T04:30:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "[Today] Lawson Launches \"Otona-sama Plate\"! Supervised by a Famous Restaurant, Packed with Fried Shrimp and Hamburg Steak",
+   "url": "https://ascii.jp/en/elem/000/004/456/4456650/",
+   "source": "ASCII.jp",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T04:45:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Try a Trackball to See if It Suits You! Elecom 'IST PLUS' Launches 30-Day Return Guarantee Campaign",
+   "url": "https://ascii.jp/en/elem/000/004/456/4456648/",
+   "source": "ASCII.jp",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T05:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "How to Start and Buy a Newsletter Business",
+   "url": "https://empireflippers.com/how-to-buy-a-newsletter-business/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-12-01T05:25:55+00:00",
+   "snippet": "Learn how newsletter businesses work, how buyers value them, and what to check on subscribers and deliverability before you buy a newsletter. The post How to Start and Buy a Newsletter Business appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Non-Compete Agreement in a Business Sale",
+   "url": "https://empireflippers.com/non-compete-agreement-business-sale/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-12-01T05:43:09+00:00",
+   "snippet": "How non-competes work in an online business sale: typical scope, duration and geography, enforceability, and how they affect price and closing. The post Non-Compete Agreement in a Business Sale appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "HUGE PLUS Gains Onboard Functionality for Wired and Bluetooth! Elecom Releases Update",
+   "url": "https://ascii.jp/en/elem/000/004/456/4456649/",
+   "source": "ASCII.jp",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T06:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Yoshinoya's \"Sundubu Jjigae\" Offers Free Spiciness Boost! I Dumped in All the Chili Powder – Here's What Happened",
+   "url": "https://ascii.jp/en/elem/000/004/456/4456744/",
+   "source": "ASCII.jp",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T07:15:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Rakuten Mobile Boosts Free Overseas Roaming to 10GB (5x Increase) to Compete with ahamo/LINEMO",
+   "url": "https://ascii.jp/en/elem/000/004/456/4456818/",
+   "source": "ASCII.jp",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T07:20:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "rakuten"
+   ]
+  },
+  {
+   "title": "South Sudan’s non-membership in IAEA limits access to cancer treatment",
+   "url": "https://eyeradio.org/south-sudans-non-membership-in-iaea-limits-access-to-cancer-treatment/",
+   "source": "Eye Radio",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T08:15:33+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Awin acquires majority stake in Upfluence creator platform",
+   "url": "https://channellife.co.uk/story/awin-acquires-majority-stake-in-upfluence-creator-platform",
+   "source": "ChannelLife UK",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T08:30:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "awin",
+    "creator"
+   ]
+  },
+  {
+   "title": "Meta wants a cut. Affiliate wants a say.",
+   "url": "https://hellopartner.com/meta-wants-a-cut-affiliate-wants-a-say/",
+   "source": "Hello Partner",
+   "group": "Affiliate industry",
+   "feed_id": "src-hello-partner",
+   "published": "2026-12-01T08:42:07+00:00",
+   "snippet": "Partnerize's CEO answers our Meta question, Google's AI checkout names the UK and Awin buys into Upfluence.",
+   "matched_keywords": [
+    "affiliate",
+    "awin",
+    "partnerize"
+   ]
+  },
+  {
+   "title": "New Merchant Advertisers for November",
+   "url": "https://www.avantlink.com/new-merchant-advertisers-for-november-2026/",
+   "source": "AvantLink",
+   "group": "Affiliate industry",
+   "feed_id": "src-avantlink",
+   "published": "2026-12-01T09:00:00+00:00",
+   "snippet": "Every month, AvantLink highlights the new Merchant Advertisers that join the network. Sign in to your account to apply! BP The post New Merchant Advertisers for November appeared first on AvantLink | Affiliate Marketing Program .",
+   "matched_keywords": [
+    "affiliate"
+   ]
+  },
+  {
+   "title": "Google's CMA duties begin Thursday, with affiliate sites in scope",
+   "url": "https://hellopartner.com/googles-cma-duties-begin-thursday-with-affiliate-sites-in-scope/",
+   "source": "Hello Partner",
+   "group": "Affiliate industry",
+   "feed_id": "src-hello-partner",
+   "published": "2026-12-01T09:36:30+00:00",
+   "snippet": "From 3 December any site can keep its content out of Google's AI answers without a ranking penalty and must be given data on how that content performs, but clicks are still missing.",
+   "matched_keywords": [
+    "affiliate"
+   ]
+  },
+  {
+   "title": "Koddi Buys Subjective To Expand Into CTV – And Fix CTV’s Data Gap",
+   "url": "https://www.adexchanger.com/streamlined/koddi-buys-subjective-to-expand-into-ctv-and-fix-ctvs-data-gap/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-01T10:00:40+00:00",
+   "snippet": "Koddi announced plans to acquire Subjective, an AI-based advertising startup that specializes in connected TV. Koddi wants to capitalize on three of the fastest-growing trends in ad tech: CTV, commerce media and, of course, agentic AI. The post Koddi Buys Subjective To Expand Into CTV – And Fix CTV’",
+   "matched_keywords": [
+    "agentic"
+   ]
+  },
+  {
+   "title": "Google Recommends Daily Search Budgets at 4x Expected Spend for 2027",
+   "url": "https://www.affiversemedia.com/google-4x-search-budgets-2027/",
+   "source": "Affiverse Media",
+   "group": "Affiliate industry",
+   "feed_id": "src-affiverse-media",
+   "published": "2026-12-01T10:35:57+00:00",
+   "snippet": "Google is advising advertisers to set their daily campaign budgets at around 4x their estimated average daily spend as they look ahead to 2027 in order to provide more budget...",
+   "matched_keywords": []
+  },
+  {
+   "title": "Awin Acquires Majority Stake in Upfluence to Expand Creator Marketing",
+   "url": "https://www.affiversemedia.com/awin-upfluence-acquisition/",
+   "source": "Affiverse Media",
+   "group": "Affiliate industry",
+   "feed_id": "src-affiverse-media",
+   "published": "2026-12-01T10:41:15+00:00",
+   "snippet": "Awin is acquiring a majority stake in Upfluence, expanding its creator marketing business with additional technology for creator discovery and campaign management. The company announced the deal on November 30,...",
+   "matched_keywords": [
+    "awin",
+    "creator"
+   ]
+  },
+  {
+   "title": "Amazon Affiliate Program: How It Works, Payouts & Requirements",
+   "url": "https://empireflippers.com/amazon-affiliate-marketing-program/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-12-01T12:28:29+00:00",
+   "snippet": "Learn how Amazon Associates works, how much it pays, and what you need to qualify before you build around it. The post Amazon Affiliate Program: How It Works, Payouts & Requirements appeared first on Empire Flippers .",
+   "matched_keywords": [
+    "affiliate",
+    "amazon affiliate",
+    "amazon associates"
+   ]
+  },
+  {
+   "title": "What Is Due Diligence?",
+   "url": "https://empireflippers.com/what-is-due-diligence/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-12-01T12:50:13+00:00",
+   "snippet": "Learn what due diligence means, why it matters in M&A, and how to use it when buying or selling an online business. The post What Is Due Diligence? appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google expands AI search click data to publishers globally",
+   "url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-01T13:30:00+00:00",
+   "snippet": "Google is releasing Search Console data globally showing how often users click through to publishers’ sites from AI Overviews and AI Mode.",
+   "matched_keywords": [
+    "ai mode",
+    "ai overviews"
+   ]
+  },
+  {
+   "title": "Best Alternative Investments for Cash Flow",
+   "url": "https://empireflippers.com/alternative-investments/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-12-01T13:59:38+00:00",
+   "snippet": "Learn what alternative investments are, how they differ from traditional assets, and why online businesses can be a compelling cash-flow option. The post Best Alternative Investments for Cash Flow appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers’ spend should go",
+   "url": "https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-01T14:00:00+00:00",
+   "snippet": "Free attribution tools and purchase data give the DSP a new way to make its case to advertisers, but battling Amazon and Google will take more than a better read on sales.",
+   "matched_keywords": []
+  },
+  {
+   "title": "The Trade Desk Wants To Challenge Walled Gardens With An Easy Button For Attribution",
+   "url": "https://www.adexchanger.com/programmatic/the-trade-desk-wants-to-challenge-walled-gardens-with-an-easy-button-for-attribution/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-01T14:21:29+00:00",
+   "snippet": "Inside of Google, Meta and Amazon, attribution is a one-click setup. The Trade Desk is betting that advertisers want the same thing outside of the walled gardens. On Tuesday, The Trade Desk released Open Measurement, a new attribution initiative the company hopes will spur philosophical changes insi",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google Adds AI Click Data and Query Insights to Search Console",
+   "url": "https://www.affiversemedia.com/google-search-console-ai-clicks-query-insights/",
+   "source": "Affiverse Media",
+   "group": "Affiliate industry",
+   "feed_id": "src-affiverse-media",
+   "published": "2026-12-01T15:21:17+00:00",
+   "snippet": "Google is adding clicks and click-through rate (CTR) to Search Console’s generative AI performance reports, giving publishers more information about traffic from its AI search features. Google’s December 1 announcement...",
+   "matched_keywords": []
+  },
+  {
+   "title": "Why mobile’s biggest holiday opportunities come after the shopping rush",
+   "url": "https://digiday.com/sponsored/why-mobiles-biggest-holiday-opportunities-come-after-the-shopping-rush/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-01T18:58:00+00:00",
+   "snippet": "Partner insights from DT For advertisers, the holiday season is largely synonymous with shopping. Black Friday, Cyber Monday and the weeks leading up to Christmas dominate media plans as brands compete to capture consumer demand during one of the year’s most important periods commercially. Mobile ac",
+   "matched_keywords": []
+  },
+  {
+   "title": "The Case For Supply-Side Intelligence And Buying Upstream",
+   "url": "https://www.adexchanger.com/inside-the-stack/openx/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-01T19:08:55+00:00",
+   "snippet": "OpenX’s Tyler Romasco on why supply-side targeted spend doubled last year, how CTV is leading the way and why SSPs and DSPs are not at war, despite the headlines. Most of the ad opportunities that publishers send out never reach a buy-side platform. Buyers have noticed, and now they’re heading strai",
+   "matched_keywords": []
+  },
+  {
+   "title": "50 Cent Reacts to Lawsuit Accusing Floyd Mayweather of Ordering Beating of Ex-Manager: ‘Damn Champ’",
+   "url": "https://www.complex.com/sports/a/backwoodsaltar/50-cent-floyd-mayweather-rico-lawsuit-bat-attack",
+   "source": "Complex",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-17",
+   "published": "2026-12-01T19:55:54+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Awin acquires majority of Upfluence and its data on 14 million creators",
+   "url": "https://ppc.land/awin-acquires-majority-of-upfluence-and-its-data-on-14-million-creators/",
+   "source": "PPC Land",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-01T20:50:47+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "awin"
+   ]
+  },
+  {
+   "title": "Acast Acquires Libsyn To Offer Greater Scale For US Podcast Advertisers",
+   "url": "https://www.adexchanger.com/audio/acast-acquires-libsyn-to-offer-greater-scale-for-us-podcast-advertisers/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-01T22:11:45+00:00",
+   "snippet": "The US podcasting market just got a little bit less fragmented. Podcasting platform Acast acquired fellow podcasting platform Libsyn for $106 million, the companies announced on Tuesday. The deal placed Libsyn’s enterprise value at about $103 million. The acquisition is all about the scale play for ",
+   "matched_keywords": []
+  },
+  {
+   "title": "Iwate Launches Third \"Odense! Iwate Travel Discount Campaign\"",
+   "url": "https://en.traicy.com/posts/2026120242952/",
+   "source": "TRAICY Global",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-02T01:33:17+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "[Rakuten Eagles] Four foreign players to remain; club announcement: Voigt, McCusker, Ureña, and Marte to play next season as well | Pacific League.com | Professional baseball",
+   "url": "https://pacificleague.com/en/news/2026/12/10057607",
+   "source": "パ・リーグ.com",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-02T02:32:36+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "rakuten"
+   ]
+  },
+  {
+   "title": "Future of TV Briefing: The creator economy isn’t getting a measurement currency for brand deals anytime soon",
+   "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-02T05:01:00+00:00",
+   "snippet": "This week’s Future of TV Briefing looks at the IAB’s decision to drop plans to issue measurement currency guidelines for brand-creator deals and instead focusing on defining a view.",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "TikTok Shop shines during the Black Friday weekend",
+   "url": "https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-02T05:01:00+00:00",
+   "snippet": "After years of experimenting on the platform, major companies from Best Buy to Ulta officially invested in TikTok Shop storefronts ahead of the holiday season.",
+   "matched_keywords": [
+    "tiktok shop"
+   ]
+  },
+  {
+   "title": "Why ad exchanges are making room for bidders",
+   "url": "https://digiday.com/media-buying/why-ad-exchanges-are-making-room-for-bidders/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-02T05:01:00+00:00",
+   "snippet": "PubMatic preps a charm offensive on niche DSPs, touting Decision Fabric's ability to lower CPMs.",
+   "matched_keywords": []
+  },
+  {
+   "title": "New platform Brightstream aims to ensure research stays true through the marketing workflow",
+   "url": "https://digiday.com/media-buying/brightstream-aims-to-ensure-research-findings-stay-true-through-the-marketing-workflow/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-02T05:01:00+00:00",
+   "snippet": "The new platform aims to help brands, agencies, and publishers maintain consistency of concept in research’s intended findings from conception through to go-to market strategies and execution.",
+   "matched_keywords": []
+  },
+  {
+   "title": "M&A For The Holidays; Mars Is A Pet Care Brand Now",
+   "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-01122026/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-02T05:03:22+00:00",
+   "snippet": "Merry M&A M&A does not seem to be winding down for the winter holidays. The streaming and entertainment sector is rife with M&A. Latino-owned entertainment company Fuse Media announced on Tuesday that it acquired mitú, a digital and social media company that caters to English-first bilingual Latino ",
+   "matched_keywords": []
+  },
+  {
+   "title": "Choose Your Own Ad-venture, With Amazon Ads",
+   "url": "https://www.adexchanger.com/adexchanger-talks/choose-your-own-ad-venture-with-amazon-ads/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-02T06:00:59+00:00",
+   "snippet": "Amazon has so many different ad products that, by Amazon’s own admission, advertisers aren’t always sure which one to use. Its ads business grew in a lot of different directions over the years and, at a certain point, “it becomes confusing who should be using which tools when and why,” says Lauren B",
+   "matched_keywords": []
+  },
+  {
+   "title": "From selling to people to convincing AI agents: this is how marketing will change in 2027, according to Cyberclick",
+   "url": "https://www.democrata.es/en/democrata-pro/statements/from-selling-to-people-to-convincing-ai-agents-this-is-how-marketing-will-change-in-2027-according-to-cyberclick/amp/",
+   "source": "Demócrata",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-15",
+   "published": "2026-12-01T10:36:47+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "‘ADSN’ Host Daniel Druger: Agentic Commerce Is Still Early, So Brands Should Learn It by Using Agents Now",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVi1yVWJzT0RySHdFWTZxQlFfd0M0QTRqMzVkdDgySWNrRUJ0bHhtN0w5WGVnYXdNYXBKM2RiLTVJRG5vVHBsbmttT2VrTnF0OWhDcVExWUV2b0lITmwxRHhhN3ZINFFtaGtrTXpWZTRIc1lPN1F3Zkk5RVZlVk9QSHc3MGRQX2pPYWhYNmh5QUt5X1NoeW1ENzJYRE5WamdOY25HMGZkeUZVV0ppLWZfUjUtNEVOSEthNGhkamtaTEFtU3RuZjl1RXZCV1k?oc=5",
+   "source": "Net Influencer",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-15",
+   "published": "2026-12-01T13:42:02+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "agentic"
+   ]
+  },
+  {
+   "title": "Amazon’s AI Book Crackdown Hits Stripe-Powered Startups",
+   "url": "https://www.theinformation.com/articles/amazons-ai-book-crackdown-hits-stripe-powered-startups",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-01T14:00:35+00:00",
+   "snippet": "Amazon is clamping down on the AI slop that has increasingly dominated the self-published books it sells—including by cutting off a key form of payments to the entrepreneurs producing the material. Amazon recently restricted a wide range of payment processors that were handling royalty payments to s",
+   "matched_keywords": [
+    "kindle direct"
+   ]
+  },
+  {
+   "title": "Google reveals AI search click data worldwide ahead of UK regulator's deadline",
+   "url": "https://www.performancemarketingworld.com/article/1976582/google-reveals-ai-search-click-data-worldwide-ahead-uk-regulators-deadline",
+   "source": "Performance Marketing World",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-01T14:18:22+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google expands its tools for publishers as search traffic dries up",
+   "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "source": "TechCrunch",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-01T16:01:24+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google Rebrands Preferred Sources as Favorites, Adds AI Search Analytics for Publishers",
+   "url": "https://finance.biggo.com/news/586073db-7df6-47cd-a258-703ae6c81a8d",
+   "source": "BigGo Finance",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-01T16:25:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts",
+   "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-01T18:36:52+00:00",
+   "snippet": "OpenAI’s spending accelerated sharply in the second half of 2026, putting the AI company on track to burn $45 billion in cash this year and another $40 billion next year, according to people familiar with the company’s financials. This projected cash burn for 2026 is roughly 80% higher than what the",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "source": "TechCrunch",
+   "group": "AI search & shopping",
+   "feed_id": "src-techcrunch",
+   "published": "2026-12-01T18:59:25+00:00",
+   "snippet": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "Why Biotech and Banks Fear Handing Anthropic Their Data",
+   "url": "https://www.theinformation.com/articles/biotech-banks-fear-handing-anthropic-data",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-01T20:19:04+00:00",
+   "snippet": "To develop superhuman AI in various fields, Anthropic and OpenAI need more data from companies in industries such as financial services, biotech and energy. That’s proving to be a challenge because, as we have reported , many enterprises are wary of trusting the major AI model developers with their ",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "Amazon Launches Open-Weight AI Model",
+   "url": "https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-01T21:03:34+00:00",
+   "snippet": "Amazon is jumping into the open-source AI sector, it announced at Amazon Web Services’ annual Re:Invent conference in Las Vegas. Amazon is launching an open-weight agentic reasoning model called Ergo in an effort to compete with Chinese-developed open-source models that have drawn a following ...",
+   "matched_keywords": [
+    "agentic"
+   ]
+  },
+  {
+   "title": "Google expands publisher tools as AI search traffic declines",
+   "url": "https://news.lavx.hu/article/google-expands-publisher-tools-as-ai-search-traffic-declines",
+   "source": "news.lavx.hu",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-02T00:12:43+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center",
+   "url": "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-02T00:53:03+00:00",
+   "snippet": "OpenAI is in talks with SB Energy about putting some 300 megawatts of the AI company’s custom-designed Jalapeño chips in a data center that it will lease from the Softbank-backed company, according to people familiar with the conversations. SB Energy—which is majority owned by Softbank, a major Open",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "Google launches new data tools amid AI shift",
+   "url": "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092/",
+   "source": "Social Media Today",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-02T04:40:33+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google finally opens AI Search click data to publishers, two days ahead of deadline",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/google-finally-opens-ai-search-click-data-to-publishers-two-days-ahead-of-deadline-12858445",
+   "source": "BMI",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-02T04:55:38+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google Search Gets A Major Update: Publishers Can Now Track AI Overview And AI Mode Traffic",
+   "url": "https://www.news18.com/tech/google-search-gets-a-major-update-publishers-can-now-track-ai-overview-and-ai-mode-traffic-10449213.html",
+   "source": "News18",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-02T05:15:55+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "ai mode"
+   ]
+  },
+  {
+   "title": "KDP Apr 2027 26.000 put (KDP270416P00026000) Interactive Stock Chart - Yahoo Finance",
+   "url": "https://ca.finance.yahoo.com/quote/KDP270416P00026000/chart/",
+   "source": "Yahoo! Finance Canada",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-12-01T04:03:30+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "kdp"
+   ]
+  },
+  {
+   "title": "Amazon to Close India Kindle Store in 2027, Shifting E-Book Sales to U.S. Site",
+   "url": "https://finance.biggo.com/news/7187d2a2-a2f7-4c32-9ac9-3359ef44c51e",
+   "source": "BigGo Finance",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-12-01T14:05:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "After 14 years, Amazon shuts India Kindle store, pulls the plug on e-book subscriptions",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/after-14-years-amazon-shuts-india-kindle-store-pulls-the-plug-on-e-book-subscriptions-12858519",
+   "source": "BMI",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-12-02T05:16:14+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Amazon to wind down Kindle e-book store",
+   "url": "https://www.adgully.com/post/24579/amazon-to-wind-down-kindle-e-book-store",
+   "source": "Adgully",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-12-02T05:52:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Amazon To Shut Kindle E-Book Store In India From 2027, End Kindle Unlimited And UPI Payments",
+   "url": "https://news.abplive.com/technology/kindle-india-exit-amazon-to-end-e-book-sales-kindle-unlimited-and-upi-payments-from-2027-1878448/amp",
+   "source": "ABP Live English",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-12-02T06:16:46+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "US Google Searches for \"Amazon KDP\" Up an Estimated 83% in a Year, RankForged Finds",
+   "url": "https://www.openpr.com/news/4705374/us-google-searches-for-amazon-kdp-up-an-estimated-83-in-a-year",
+   "source": "openPR.com",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-12-02T07:04:03+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "kdp"
+   ]
+  },
+  {
+   "title": "Tarik Skubal's situation sums up why MLB owners are expected to lock out the players at 11:59 p.m. Tuesday, Dec. 1. See link below ⬇️ 📸 Junfu Han, Detroit Free Press",
+   "url": "https://www.facebook.com/detroitfreepress/photos/tarik-skubals-situation-sums-up-why-mlb-owners-are-expected-to-lock-out-the-play/1635883065250506/",
+   "source": "Facebook",
+   "group": "Geniuslink/brand mentions",
+   "feed_id": "gnews-14",
+   "published": "2026-12-01T14:40:04+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Missed an Amazon refund? File a claim by today's deadline for the $309.5M class action settlement.",
+   "url": "https://www.facebook.com/Boston25News/posts/missed-an-amazon-refund-file-a-claim-by-todays-deadline-for-the-3095m-class-acti/1656033453224981/",
+   "source": "Facebook",
+   "group": "Geniuslink/brand mentions",
+   "feed_id": "gnews-14",
+   "published": "2026-12-01T15:47:39+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  }
+ ]
+}
