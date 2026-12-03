@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-03",
+ "summary": [
+  "Quiet day for the priority rivals: nothing new from Lasso, URLgenius, Button/Posttap or Amazon's affiliate tools.",
+  "Readwise, a small bootstrapped startup, says it wants to take on Kindle and Goodreads as a one-stop shop for readers.",
+  "A new look at Amazon's official affiliate links inside Instagram (live in the US since 16 Nov) asks whether creators become sales channels.",
+  "Goodreads is warming up its Year in Books, and Amazon updated the Kindle Scribe."
+ ],
+ "competitors": [
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "priority": true,
+   "items": [
+    {
+     "title": "Is Instagram Turning Creators into Sales Channels?",
+     "url": "https://www.impactonnet.com/impact-stories/is-instagram-turning-creators-into-sales-channels-17891.html",
+     "source": "IMPACT Magazine",
+     "published": "2026-12-02T15:11:00+00:00",
+     "type": "news",
+     "why": "Amazon links now sit inside Instagram posts and open straight in the Amazon app. Amazon is building its own creator link paths inside the big platforms."
+    },
+    {
+     "title": "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades",
+     "url": "https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features",
+     "source": "aboutamazon.com",
+     "published": "2026-12-02T14:00:23+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "priority": false,
+   "items": [
+    {
+     "title": "This book app wants to knock Kindle and Goodreads off the shelf",
+     "url": "https://thehustle.co/news/this-book-app-wants-to-knock-kindle-and-goodreads-off-the-shelf",
+     "source": "The Hustle",
+     "published": "2026-12-03T00:27:45+00:00",
+     "type": "news",
+     "why": "Amazon has about 68% of ebook sales and owns Goodreads. A serious rival would give readers, and book links, somewhere else to go."
+    },
+    {
+     "title": "worry not, readers! your #GoodreadsYearInBooks is right around the corner  \ud83d\ude4f",
+     "url": "https://x.com/goodreads/status/2128241536509067516",
+     "source": "X @goodreads",
+     "published": "2026-12-02T21:34:57.000Z",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

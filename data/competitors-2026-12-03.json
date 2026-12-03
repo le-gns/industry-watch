@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T08:27:27.310555+00:00",
+ "item_count": 13,
+ "feeds_ok": 93,
+ "feeds_failed": 10,
+ "items": [
+  {
+   "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
+   "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-02T14:00:05+00:00",
+   "snippet": "Customers can now run Claude models inside their own data centers via AWS AI Factories and build agents with Claude Managed Agents for Amazon Bedrock, keeping sensitive AI workloads under their control."
+  },
+  {
+   "title": "Meet the small business sellers behind some of this season’s most unique stocking stuffers",
+   "url": "https://www.aboutamazon.com/news/retail/small-business-stocking-stuffers-amazon",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-02T14:00:13+00:00",
+   "snippet": "From hand-blended Ethiopian spices to bilingual baby books, these founders turned personal passions into thriving businesses."
+  },
+  {
+   "title": "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades",
+   "url": "https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-02T14:00:23+00:00",
+   "snippet": "Kindle Scribe just got even better, with all-new features including a redesigned navigation sidebar, voice transcription, and upgrades to note taking and PDF annotations."
+  },
+  {
+   "title": "Amazon Leo invests nearly $2 billion in satellite production and R&D facilities in Washington state",
+   "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-02T20:30:07+00:00",
+   "snippet": "The investment includes a two-story, 700,000-square-foot satellite production facility and a state-of-the-art research and development campus to support future generations of Amazon Leo."
+  },
+  {
+   "title": "What happens when creators, music, entertainment, and culture collide? You get the moments that define a year on YouTube—and our 2026 End of Year Trending Lists…",
+   "url": "https://www.linkedin.com/posts/youtube_what-happens-when-creators-music-entertainment-activity-7534015681928011777-n9HL",
+   "source": "LinkedIn · YouTube",
+   "competitor": "ytshopping",
+   "feed_id": "li-ytshopping",
+   "type": "social",
+   "published": "2026-12-02T22:08:33.813000+00:00",
+   "snippet": "What happens when creators, music, entertainment, and culture collide? You get the moments that define a year on YouTube—and our 2026 End of Year Trending Lists capture it all! From creator-led entertainment to the biggest releases in music and gaming, here’s a look at what shaped the year: 🎬 Creato"
+  },
+  {
+   "title": "The Great Indian Watch-Along: How Shared Contexts Ruled YouTube in 2026",
+   "url": "https://blog.google/intl/en-in/products/platforms/the-great-indian-watch-along-how-shared-contexts-ruled-youtube-in-2026/",
+   "source": "blog.google",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-03T05:26:26+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Friendly check-in: how's your Reading Challenge going? Four-ish weeks left in the year!",
+   "url": "https://x.com/goodreads/status/2128122009905201359",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-02T13:40:00.000Z",
+   "snippet": "Friendly check-in: how's your Reading Challenge going? Four-ish weeks left in the year!"
+  },
+  {
+   "title": "Read before you watch! 🍿 'In a Holidaze' and 'Pride and Prejudice' are hitting Netflix now, 'Dune Messiah' lands in theaters Dec. 18, and many more page-to-screen adaptations are on the way. Which one",
+   "url": "https://x.com/goodreads/status/2128157512650154211",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-02T16:01:04.000Z",
+   "snippet": "Read before you watch! 🍿 'In a Holidaze' and 'Pride and Prejudice' are hitting Netflix now, 'Dune Messiah' lands in theaters Dec. 18, and many more page-to-screen adaptations are on the way. Which ones are you looking forward to most? 🎬📚 https://t.co/6So8ASTmvm"
+  },
+  {
+   "title": "8 Best Romantasy Books of All Time, According to Goodreads",
+   "url": "https://collider.com/best-romantasy-books-all-time-goodreads/",
+   "source": "Collider",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-02T21:23:12+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "worry not, readers! your #GoodreadsYearInBooks is right around the corner  🙏",
+   "url": "https://x.com/goodreads/status/2128241536509067516",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-02T21:34:57.000Z",
+   "snippet": "worry not, readers! your #GoodreadsYearInBooks is right around the corner  🙏"
+  },
+  {
+   "title": "This book app wants to knock Kindle and Goodreads off the shelf",
+   "url": "https://thehustle.co/news/this-book-app-wants-to-knock-kindle-and-goodreads-off-the-shelf",
+   "source": "The Hustle",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-03T00:27:45+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Beginner campaigns sometimes wing it. Advanced campaigns always track it. Tease, unveil, launch, sustain. Every link, every QR Code, every click, one dashboard.…",
+   "url": "https://www.linkedin.com/posts/bitly_beginner-campaigns-sometimes-wing-it-advanced-activity-7533919819830571009-nwXV",
+   "source": "LinkedIn · Bitly",
+   "competitor": "bitly",
+   "feed_id": "li-bitly",
+   "type": "social",
+   "published": "2026-12-02T15:47:38.508000+00:00",
+   "snippet": "Beginner campaigns sometimes wing it. Advanced campaigns always track it. Tease, unveil, launch, sustain. Every link, every QR Code, every click, one dashboard. Watch how Oren John utilizes Bitly ⤵️"
+  },
+  {
+   "title": "https://t.co/7Lg8kB3ND5",
+   "url": "https://x.com/amazonnews/status/2128228969287664079",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-02T20:45:01.000Z",
+   "snippet": "https://t.co/7Lg8kB3ND5"
+  }
+ ]
+}

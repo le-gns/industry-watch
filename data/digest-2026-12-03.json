@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-03",
+ "intro": "A steady post-Cyber Monday day: Adobe says affiliates and creators drove a quarter of Cyber Monday sales, Apple quietly gave Safari a secret tracker blocklist, and ChatGPT's buying assistant reached the UK and EU. Reddit feeds were partly rate-limited today.",
+ "must_reads": [
+  {
+   "title": "Adobe: Affiliates and Partners Accounted for 25.1% of Cyber Monday Revenue",
+   "url": "https://www.affiversemedia.com/adobe-cyber-monday-affiliate-revenue-2026/",
+   "source": "Affiverse Media",
+   "published": "2026-12-02T13:14:43+00:00",
+   "why": "Why it matters for Geniuslink: affiliates and partners, creators included, drove about a quarter of US online sales on Cyber Monday, and their share grew 15% on last year. Links from creators and publishers are now a core sales channel, not a side one."
+  },
+  {
+   "title": "WebKit Is Switching To A Secret Vendor Blocklist In The Latest Version Of iOS 27",
+   "url": "https://www.adexchanger.com/platforms/webkit-is-switching-to-a-secret-vendor-blocklist-in-the-latest-version-of-ios-27/",
+   "source": "AdExchanger",
+   "published": "2026-12-02T17:31:13+00:00",
+   "why": "Why it matters for Geniuslink: Apple's browser engine now uses a secret, changeable list to block tracking companies in Safari and every iPhone browser. For now it blocks five ID firms, but anyone who tracks clicks across the web now works at Apple's discretion."
+  },
+  {
+   "title": "OpenAI hasn\u2019t ruled out ads in \u2018dots\u2019, its always-on AI assistant",
+   "url": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/",
+   "source": "Digiday",
+   "published": "2026-12-02T14:30:00+00:00",
+   "why": "Why it matters for Geniuslink: ChatGPT's always-on 'dots' assistant now suggests and buys things on its own for Plus users, including in the UK and EU. If an AI picks the product, the old 'search, click a link, buy' path gets shorter, and nobody yet knows where ads or affiliate links fit."
+  },
+  {
+   "title": "Google's AI click data reaches affiliates, with a UK-only tag attached",
+   "url": "https://hellopartner.com/googles-ai-click-data-reaches-affiliates-with-a-uk-only-tag-attached/",
+   "source": "Hello Partner",
+   "published": "2026-12-02T10:37:51+00:00",
+   "why": "Why it matters for Geniuslink: Search Console now shows clicks from Google's AI answers, and a new UK-only URL tag lets sites follow a visitor from an AI answer to a sale. Affiliates can finally measure what AI search sends them, at least in the UK."
+  },
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T16:00:00+00:00",
+   "why": "Why it matters for Geniuslink: Instagram will hold back realistic AI content that isn't labelled from recommendations. Platforms keep changing what gets seen, which is one more reason creators spread their links across several channels."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Affiliate industry",
+   "items": [
+    {
+     "title": "TikTok Shop Confirms Australian Launch for First Half of 2027",
+     "url": "https://www.affiversemedia.com/tiktok-shop-australia-launch-2027/",
+     "source": "Affiverse Media",
+     "published": "2026-12-02T12:54:37+00:00",
+     "summary": "TikTok Shop opens in Australia in the first half of 2027, with affiliate programs, shoppable videos and live shopping."
+    },
+    {
+     "title": "TikTok Shop brands lean on seeded creators and live selling",
+     "url": "https://hellopartner.com/tiktok-shop-brands-lean-on-seeded-creators-and-live-selling/",
+     "source": "Hello Partner",
+     "published": "2026-12-02T11:05:10+00:00"
+    },
+    {
+     "title": "The Attention Tax: Why Full-Funnel Affiliate Marketing Matters",
+     "url": "https://www.affiversemedia.com/full-funnel-affiliate-marketing-attention-tax/",
+     "source": "Affiverse Media",
+     "published": "2026-12-03T08:00:00+00:00"
+    },
+    {
+     "title": "Why SaaS Affiliate Programs Get Harder to Run as They Grow",
+     "url": "https://www.affiversemedia.com/firstpromoter-saas-affiliate-programs/",
+     "source": "Affiverse Media",
+     "published": "2026-12-02T12:35:10+00:00"
+    }
+   ]
+  },
+  {
+   "name": "AI search & shopping",
+   "items": [
+    {
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "source": "TechCrunch",
+     "published": "2026-12-02T14:35:00+00:00",
+     "summary": "Free write-up of the dots rollout to ChatGPT Plus."
+    },
+    {
+     "title": "Google rolls out new Search features for publishers, adds AI traffic data to Search Console",
+     "url": "https://www.storyboard18.com/digital/google-search-adds-ai-traffic-data-and-favorites-to-help-publishers-ws-l-115934.htm",
+     "source": "Storyboard18",
+     "published": "2026-12-02T09:46:02+00:00"
+    },
+    {
+     "title": "The case for and against brands blocking AI agents",
+     "url": "https://digiday.com/marketing/the-case-for-and-against-brands-blocking-ai-agents/",
+     "source": "Digiday",
+     "published": "2026-12-03T05:01:00+00:00"
+    },
+    {
+     "title": "Media Briefing: The anatomy of publishers\u2019 Google AI click-data dilemma",
+     "url": "https://digiday.com/media/media-briefing-the-anatomy-of-publishers-google-ai-click-data-dilemma/",
+     "source": "Digiday",
+     "published": "2026-12-03T05:01:00+00:00"
+    },
+    {
+     "title": "Conversational Commerce: How AI Assistants Change Buying",
+     "url": "https://agencyreporter.com/conversational-commerce-ai-assistants/",
+     "source": "Agency Reporter",
+     "published": "2026-12-03T06:04:01+00:00"
+    },
+    {
+     "title": "For Geico, the \u2018e\u2019 in GEO stands for entertainment",
+     "url": "https://digiday.com/marketing/for-geico-the-e-in-geo-stands-for-entertainment/",
+     "source": "Digiday",
+     "published": "2026-12-03T05:01:00+00:00"
+    },
+    {
+     "title": "10 Predictions For 2027, Knowing AI Could Upend Them All",
+     "url": "https://www.adexchanger.com/data-driven-thinking/10-predictions-for-2027-knowing-ai-could-upend-them-all/",
+     "source": "AdExchanger",
+     "published": "2026-12-03T05:35:53+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Creator economy & social platforms",
+   "items": [
+    {
+     "title": "Creator Economy Companies Raised $3.1 Billion in 2026, With 71% Going to Four of Them",
+     "url": "https://www.netinfluencer.com/creator-economy-funding-2026-3-1-billion-80-rounds/",
+     "source": "Net Influencer",
+     "published": "2026-12-02T17:40:22+00:00"
+    },
+    {
+     "title": "Instagram Bars Unlabeled Realistic AI Content From Recommendations",
+     "url": "https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/",
+     "source": "Net Influencer",
+     "published": "2026-12-02T19:55:07+00:00"
+    },
+    {
+     "title": "YouTube Extends AI Chatbot to Select Livestreams",
+     "url": "https://www.netinfluencer.com/youtube-extends-ai-chatbot-to-select-livestreams/",
+     "source": "Net Influencer",
+     "published": "2026-12-02T12:57:13+00:00"
+    },
+    {
+     "title": "Fashion Marketers Doubt Their Creator Content Stands Out, Survey Finds",
+     "url": "https://www.netinfluencer.com/fashion-marketers-doubt-their-creator-content-stands-out-survey-finds/",
+     "source": "Net Influencer",
+     "published": "2026-12-02T12:27:17+00:00"
+    },
+    {
+     "title": "Engagement Aligns With Brand Impact in About a Third of Sponsored Creator Content, Analysis Finds",
+     "url": "https://www.netinfluencer.com/engagement-aligns-with-brand-impact-in-about-a-third-of-sponsored-creator-content-analysis-finds/",
+     "source": "Net Influencer",
+     "published": "2026-12-02T12:50:53+00:00"
+    },
+    {
+     "title": "Creator Economy Tax Rules Face Congressional Review",
+     "url": "https://wisevoter.com/world/us/2026/12/02/creator-economy-tax-rules-congressional-review",
+     "source": "Wisevoter",
+     "published": "2026-12-02T03:50:16+00:00"
+    },
+    {
+     "title": "Brands and retailers are taking a full-funnel approach to Reddit holiday advertising this BFCM",
+     "url": "https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/",
+     "source": "Digiday",
+     "published": "2026-12-03T05:01:00+00:00"
+    },
+    {
+     "title": "GTA 6 is a creator-marketing juggernaut, but brand safety fears keep sponsors cautious",
+     "url": "https://digiday.com/media/gta-6-is-a-creator-marketing-juggernaut-but-brand-safety-fears-keep-sponsors-cautious/",
+     "source": "Digiday",
+     "published": "2026-12-03T05:01:00+00:00"
+    },
+    {
+     "title": "Cannes\u2019 March\u00e9 du Film to Launch Market for Creator-Led Films",
+     "url": "https://www.netinfluencer.com/cannes-marche-du-film-to-launch-market-for-creator-led-films/",
+     "source": "Net Influencer",
+     "published": "2026-12-02T13:06:20+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Books & publishing",
+   "items": [
+    {
+     "title": "Spotify Wrapped 2026 reveals top audiobooks and authors | Exclusive",
+     "url": "https://www.fresnobee.com/entertainment/article318355125.html",
+     "source": "Fresno Bee",
+     "published": "2026-12-02T13:01:00+00:00"
+    },
+    {
+     "title": "Gen Z turns to TikTok as reading makes a comeback",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZHRNODdwUDMyQlNlTlJXLTFaOHVwY2VJQUJ2d0gwVzluU0ltTDl0bWJFYndCdE9qRTA3N0VZd25mVkdBYWFhVC1xZGFxS2tHRnh2clpZcWpJcWlhb04zdFpKa2M3d2RFUHdLbVl4WDhBWmZoajRWVEFWSXNERVdfQkM2MzRKNTMtclE2T283aVJLUW9U?oc=5",
+     "source": "Female First",
+     "published": "2026-12-02T15:33:46+00:00"
+    }
+   ]
+  }
+ ]
+}
