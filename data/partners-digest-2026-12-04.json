@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-04",
+ "summary": [
+  "Rakuten Advertising clients can now buy performance-based ads inside AI chatbots through DRESSX's More Dash Ads.",
+  "Awin's majority stake in Upfluence is still the big network story; Hello Partner looks at what it means for creator commerce."
+ ],
+ "partners": [
+  {
+   "id": "rakuten",
+   "name": "Rakuten Advertising",
+   "priority": false,
+   "items": [
+    {
+     "title": "New tie up gives Rakuten Advertising clients access to DRESSX's More Dash Ads platform",
+     "url": "https://www.retailtechinnovationhub.com/home/2026/12/4/new-tie-up-gives-rakuten-advertising-clients-access-to-dressxs-more-dash-ads-platform",
+     "source": "Retail Technology Innovation Hub",
+     "published": "2026-12-04T05:27:30+00:00",
+     "type": "news",
+     "why": "Affiliate networks are starting to sell ads inside AI answers, paid on results. AI chat is becoming another place links and sales get tracked.",
+     "also": {
+      "source": "WWD",
+      "url": "https://wwd.com/sourcing-journal/industry-news/dressx-rakuten-brings-performance-based-ads-to-ai-search-1239478620/",
+      "paywall": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "awin",
+   "name": "AWIN",
+   "priority": false,
+   "items": [
+    {
+     "title": "Awin buys into Upfluence as creator commerce grows up",
+     "url": "https://hellopartner.com/awin-buys-into-upfluence-as-creator-commerce-grows-up/",
+     "source": "Hello Partner",
+     "published": "2026-12-03T11:13:01+00:00"
+    }
+   ]
+  }
+ ]
+}

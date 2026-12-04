@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-04",
+ "summary": [
+  "Amazon rewrote its Creator Connections rules as 'Affiliate+' campaigns: 10% minimum bonus commission, $5,000 minimum budget, 24-hour window.",
+  "URLgenius is moving beyond app-open links into product picks, bonus-offer alerts and Claude/ChatGPT plugins for creators.",
+  "YouTube Shopping is pushing retailer-creator holiday deals (Etsy, Best Buy, Lowe's) and launched its affiliate programme in Ukraine.",
+  "Skimlinks says Cyber 5 clicks rose 64% and publisher commission 47% year on year. No news from Lasso or Button/Posttap."
+ ],
+ "competitors": [
+  {
+   "id": "amazon",
+   "name": "Amazon's own tools (OneLink, Associates, Influencer)",
+   "priority": true,
+   "items": [
+    {
+     "title": "Amazon's creator bonus comes with a 10% floor and a 24-hour clock",
+     "url": "https://ppc.land/amazons-creator-bonus-comes-with-a-10-floor-and-a-24-hour-clock/",
+     "source": "PPC Land",
+     "published": "2026-12-03T21:29:43+00:00",
+     "why": "Amazon is making it easier for brands to pay its own creators extra. It pulls creators deeper into Amazon's own tools."
+    }
+   ]
+  },
+  {
+   "id": "urlgenius",
+   "name": "URLgenius",
+   "priority": true,
+   "items": [
+    {
+     "title": "URLgenius Turns Its Creator Link Data Into Product Picks as App Deep Linking Becomes Table Stakes",
+     "url": "https://www.netinfluencer.com/urlgenius-turns-its-creator-link-data-into-product-picks-as-app-deep-linking-becomes-table-stakes/",
+     "source": "Net Influencer",
+     "published": "2026-12-03T13:02:13+00:00",
+     "type": "news",
+     "why": "URLgenius says app-opening links are now table stakes and is selling data and AI plugins on top."
+    }
+   ]
+  },
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "priority": false,
+   "items": [
+    {
+     "title": "From Wishlists to Watchlists: How Retailers are teaming up with YouTube Creators this Holiday",
+     "url": "https://blog.youtube/creator-and-artist-stories/retail-holiday-creator-partnerships-2026/",
+     "source": "YouTube Official Blog",
+     "published": "2026-12-03T11:00:00+00:00"
+    },
+    {
+     "title": "YouTube Shopping affiliate program launches in Ukraine",
+     "url": "https://mediasat.info/en/2026/12/03/youtube-shopping-affiliate-program-launches-in-ukraine/",
+     "source": "mediasat.info",
+     "published": "2026-12-03T14:13:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "skimlinks",
+   "name": "Skimlinks",
+   "priority": false,
+   "items": [
+    {
+     "title": "Cyber 5 delivered BIG on the Skimlinks Network! And here's the plot twist: Order value grew faster than sales. \ud83d\udcc8 Here's how the numbers compare with last year: \u2026",
+     "url": "https://www.linkedin.com/posts/skimlinks_cyber-five-recap-activity-7534304147236597760-O9cJ",
+     "source": "LinkedIn \u00b7 Skimlinks",
+     "published": "2026-12-03T17:14:49.302000+00:00",
+     "type": "social",
+     "why": "Clicks +64.2%, sales +46.2%, order value +56.1%, publisher commission +47.2% vs last year."
+    }
+   ]
+  },
+  {
+   "id": "sovrn",
+   "name": "Sovrn Compare / Sovrn Commerce",
+   "priority": false,
+   "items": [
+    {
+     "title": "Commerce Holiday Deals & Trending Merchants",
+     "url": "https://www.sovrn.com/blog/commerce-holiday-deals-trending-merchants/",
+     "source": "sovrn.com",
+     "published": "2026-12-03T16:04:06+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "bitly",
+   "name": "Bitly",
+   "priority": false,
+   "items": [
+    {
+     "title": "Agent Bitly, reporting for duty. \ud83e\udee1 We\u2019re honored to join Superhuman\u2019s agent roster, helping marketers link their marketing wherever they work! https://t.co/JXHUf4Grk5",
+     "url": "https://x.com/Bitly/status/2128515281966559710",
+     "source": "X @Bitly",
+     "published": "2026-12-03T15:42:43.000Z",
+     "type": "social",
+     "why": "Bitly joins Superhuman's AI agent roster."
+    }
+   ]
+  },
+  {
+   "id": "ltk",
+   "name": "LTK (LIKEtoKNOW.it)",
+   "priority": false,
+   "items": [
+    {
+     "title": "A look at what\u2019s driving consumer interest this holiday season. LTK\u2019s December Most Loved highlights six standout products across the platform, offering a pulse\u2026",
+     "url": "https://www.linkedin.com/posts/shopltk_a-look-at-whats-driving-consumer-interest-activity-7534329440076632064-rD_9",
+     "source": "LinkedIn \u00b7 LTK",
+     "published": "2026-12-03T18:55:19.585000+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "shopmy",
+   "name": "ShopMy",
+   "priority": false,
+   "items": [
+    {
+     "title": "Brooklyn Beckham Pushes Sausage Rolls on ShopMy",
+     "url": "https://wisevoter.com/world/us/2026/12/03/brooklyn-beckham-shopmy-celebrity-storefront",
+     "source": "Wisevoter",
+     "published": "2026-12-03T13:50:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "priority": false,
+   "items": [
+    {
+     "title": "The Winners of the 2026 Goodreads Choice Awards",
+     "url": "https://bookriot.com/2026-goodreads-choice-awards-winners/",
+     "source": "Book Riot",
+     "published": "2026-12-03T15:40:14+00:00",
+     "type": "news"
+    }
+   ]
+  }
+ ]
+}
