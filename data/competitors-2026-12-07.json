@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T08:35:44.406714+00:00",
+ "item_count": 5,
+ "feeds_ok": 93,
+ "feeds_failed": 10,
+ "items": [
+  {
+   "title": "YouTube to cut subscription payouts for AI-generated music",
+   "url": "https://www.ajupress.com/view/20261206144908510",
+   "source": "Aju Press",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-06T06:00:58+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Can You Monetize AI Music on YouTube in 2026? Requirements and Policies",
+   "url": "https://techiexpert.com/monetize-ai-music-on-youtube/",
+   "source": "Techiexpert.com",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-06T11:11:10+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
+   "url": "https://www.polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score/",
+   "source": "Polygon.com",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-06T13:08:18+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "books",
+   "url": "https://x.com/goodreads/status/2129613339986702641",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-06T16:26:01.000Z",
+   "snippet": "books"
+  },
+  {
+   "title": "Scheduling your content should feel as easy as posting it. ✨ Meet the redesigned LnkBio Scheduler! 🎨 Cleaner, more intuitive interface 👆 One-tap account selecti…",
+   "url": "https://www.linkedin.com/posts/lnkbio_meet-the-redesigned-social-media-scheduler-activity-7535557985515913216-kqhg",
+   "source": "LinkedIn · Lnk.Bio",
+   "competitor": "lnkbio",
+   "feed_id": "li-lnkbio",
+   "type": "social",
+   "published": "2026-12-07T04:17:07.643000+00:00",
+   "snippet": "Scheduling your content should feel as easy as posting it. ✨ Meet the redesigned LnkBio Scheduler! 🎨 Cleaner, more intuitive interface 👆 One-tap account selection 🖼️ Easier uploads & drag-and-drop carousels Less managing. More creating. 👉 https://lnkd.in/gNNaUqmS"
+  }
+ ]
+}
