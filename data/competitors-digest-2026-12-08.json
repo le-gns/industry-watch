@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-08",
+ "summary": [
+  "Quiet for Lasso, URLgenius and Button/Posttap. Amazon launched Kindle \"Author Notes\" in beta, adding author commentary inside Kindle books.",
+  "Amazon's latest layoffs hit Goodreads and Amazon Books, and Amazon is reported to be reviewing its publishing business.",
+  "Dub says its MCP server lets an AI agent run a whole partner programme.",
+  "Sovrn and Bitly are both pushing holiday shopper data; Beacons added meeting tools to its Beam AI assistant for creators."
+ ],
+ "competitors": [
+  {
+   "id": "amazon",
+   "name": "Amazon's own tools (OneLink, Associates, Influencer)",
+   "priority": true,
+   "items": [
+    {
+     "title": "How to get a behind-the-scenes look at your favorite Kindle books",
+     "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+     "source": "aboutamazon.com",
+     "published": "2026-12-07T15:59:58+00:00",
+     "type": "blog",
+     "why": "Amazon keeps adding reasons for readers to stay inside Kindle and its own store."
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "priority": false,
+   "items": [
+    {
+     "title": "Goodreads Included in Latest Amazon Layoffs",
+     "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101966-goodreads-included-in-latest-amazon-layoffs.html",
+     "source": "Publishers Weekly",
+     "published": "2026-12-07T16:42:01+00:00",
+     "type": "news",
+     "why": "Goodreads is a big book discovery spot owned by Amazon. Cuts there may change how readers find books and where book links send them."
+    }
+   ]
+  },
+  {
+   "id": "dub",
+   "name": "Dub.co",
+   "priority": false,
+   "items": [
+    {
+     "title": "Dub: an AI agent runs viktor.com's partner programme through the Dub MCP server",
+     "url": "https://www.linkedin.com/posts/dubinc_viktor-uses-viktor-to-run-viktorcoms-partner-activity-7535821119140904960-QO-1",
+     "source": "LinkedIn · Dub.co",
+     "published": "2026-12-07T21:42:43.588000+00:00",
+     "type": "social",
+     "why": "Link and affiliate tools are being plugged straight into AI agents."
+    }
+   ]
+  },
+  {
+   "id": "sovrn",
+   "name": "Sovrn Compare / Sovrn Commerce",
+   "priority": false,
+   "items": [
+    {
+     "title": "Reach Consumers Who Are Actively Shopping for the Holidays",
+     "url": "https://www.sovrn.com/blog/reach-consumers-who-are-actively-shopping-for-the-holidays/",
+     "source": "sovrn.com",
+     "published": "2026-12-07T18:43:02+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "bitly",
+   "name": "Bitly",
+   "priority": false,
+   "items": [
+    {
+     "title": "Bitly: Cyber Monday set a record; survey of 1,000+ US shoppers and 500+ marketers",
+     "url": "https://www.linkedin.com/posts/bitly_holiday-shopping-trends-activity-7535725609964945408-s03c",
+     "source": "LinkedIn · Bitly",
+     "published": "2026-12-07T15:23:12.426000+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "beacons",
+   "name": "Beacons",
+   "priority": false,
+   "items": [
+    {
+     "title": "Beacons adds meeting briefs and notes to Beam, its AI teammate for creators",
+     "url": "https://x.com/beaconsai/status/2130083765187977527",
+     "source": "X @beaconsai",
+     "published": "2026-12-07T23:35:19.000Z",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-08",
+ "summary": [
+  "Rakuten's Cyber Week recap: US and Canadian shoppers started before Black Friday, and bigger baskets drove sales.",
+  "impact.com says creators drive retail sales that brands can't see, and explains how to measure it.",
+  "Otherwise quiet: no real news from other networks or retailers."
+ ],
+ "partners": [
+  {
+   "id": "rakuten",
+   "name": "Rakuten Advertising",
+   "items": [
+    {
+     "title": "Rakuten: Cyber Week shoppers didn't wait for Black Friday; bigger baskets drove US and Canada sales",
+     "url": "https://www.linkedin.com/posts/rakutenadvertising_cyberweek-performancemarketing-affiliatemarketing-activity-7535727783398817792-4kAZ",
+     "source": "LinkedIn · Rakuten Advertising",
+     "published": "2026-12-07T15:31:50.614000+00:00",
+     "type": "social",
+     "why": "The holiday buying window keeps getting longer, so links need to work well before the big days."
+    }
+   ]
+  },
+  {
+   "id": "impact",
+   "name": "Impact (impact.com)",
+   "items": [
+    {
+     "title": "Creators are driving retail sales. Here’s how to see which ones.",
+     "url": "https://impact.com/retail-media/influencer-marketing-retail/",
+     "source": "impact.com",
+     "published": "2026-12-07T13:02:24+00:00",
+     "type": "blog",
+     "why": "Networks are pushing better ways to credit creators for sales, the same gap link data helps fill."
+    }
+   ]
+  }
+ ]
+}

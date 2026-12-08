@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T08:35:35.050843+00:00",
+ "item_count": 20,
+ "feeds_ok": 90,
+ "feeds_failed": 13,
+ "items": [
+  {
+   "title": "How to get a behind-the-scenes look at your favorite Kindle books",
+   "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+   "source": "aboutamazon.com",
+   "competitor": "amazon",
+   "feed_id": "rss-amazon-0",
+   "type": "blog",
+   "published": "2026-12-07T15:59:58+00:00",
+   "snippet": "Author Notes, a new Kindle feature now in beta, lets U.S. readers discover behind-the-scenes commentary from their favorite authors directly within Kindle books."
+  },
+  {
+   "title": "Reach Consumers Who Are Actively Shopping for the Holidays",
+   "url": "https://www.sovrn.com/blog/reach-consumers-who-are-actively-shopping-for-the-holidays/",
+   "source": "sovrn.com",
+   "competitor": "sovrn",
+   "feed_id": "rss-sovrn-0",
+   "type": "blog",
+   "published": "2026-12-07T18:43:02+00:00",
+   "snippet": "Sovrn Commerce Audiences help advertisers reach in-market shoppers through curated deals built on real shopping behavior. The post Reach Consumers Who Are Actively Shopping for the Holidays appeared first on Sovrn, Inc. ."
+  },
+  {
+   "title": "Curation Conversations: Chris George on Turning Data and AI into Advertising Value",
+   "url": "https://www.sovrn.com/blog/curation-conversations-chris-george-on-turning-data-and-ai-into-advertising-value/",
+   "source": "sovrn.com",
+   "competitor": "sovrn",
+   "feed_id": "rss-sovrn-0",
+   "type": "blog",
+   "published": "2026-12-07T19:41:05+00:00",
+   "snippet": "Chris George joins the Multilocal podcast, Curation Conversations, to discuss how data, AI and curation are bringing greater value to advertising. The post Curation Conversations: Chris George on Turning Data and AI into Advertising Value appeared first on Sovrn, Inc. ."
+  },
+  {
+   "title": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm",
+   "url": "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+   "source": "blog.youtube",
+   "competitor": "ytshopping",
+   "feed_id": "rss-ytshopping-0",
+   "type": "blog",
+   "published": "2026-12-07T15:00:00+00:00",
+   "snippet": "MrBeast’s Chucky and YouTube’s Todd Beaupré explain how Dynamic Thumbnails and A/B testing optimize viewer engagement."
+  },
+  {
+   "title": "Turn Watch Hours Into Paydays With These YouTube Monetization Requirements",
+   "url": "https://www.backstage.com/magazine/article/youtube-monetization-requirements-80800/",
+   "source": "Backstage",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-07T19:04:29+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "select an eye-catching frame as your Shorts thumbnail to stand out in the feed",
+   "url": "https://x.com/YouTubeCreators/status/2130044681505431634",
+   "source": "X @YouTubeCreators",
+   "competitor": "ytshopping",
+   "feed_id": "x-YouTubeCreators",
+   "type": "social",
+   "published": "2026-12-07T21:00:01.000Z",
+   "snippet": "select an eye-catching frame as your Shorts thumbnail to stand out in the feed"
+  },
+  {
+   "title": "Amazon Confirms Goodreads Layoffs, Denies Entire Engineering Team Was Cut",
+   "url": "https://www.newsbreak.com/dmr-news-321522575/5052905293956-amazon-confirms-goodreads-layoffs-denies-entire-engineering-team-was-cut",
+   "source": "NewsBreak: Local News & Alerts",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-07T08:12:20+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "What's one book you really want to finish before the end of the year?",
+   "url": "https://x.com/goodreads/status/2129929925381525867",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-07T13:24:01.000Z",
+   "snippet": "What's one book you really want to finish before the end of the year?"
+  },
+  {
+   "title": "How many of the most-read books of the 2026 Reading Challenge have you read? 👀\n\nWe've crunched the numbers to reveal the most popular books Goodreads members read this year, from the Overall Top 10 to",
+   "url": "https://x.com/goodreads/status/2129965412053885327",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-07T15:45:01.000Z",
+   "snippet": "How many of the most-read books of the 2026 Reading Challenge have you read? 👀\n\nWe've crunched the numbers to reveal the most popular books Goodreads members read this year, from the Overall Top 10 to the top picks across genres. (Pssst: Did you guess the overall #1 most-read book?)\n\nFull list here:"
+  },
+  {
+   "title": "Goodreads Included in Latest Amazon Layoffs",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101966-goodreads-included-in-latest-amazon-layoffs.html",
+   "source": "Publishers Weekly",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-07T16:42:01+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Amazon cuts staff at Books and Goodreads and reviews its publishing business",
+   "url": "https://foro3d.com/en/2026/diciembre/amazon-recorta-plantilla-en-books-y-goodreads-y-revisa-su-negocio-edit.html",
+   "source": "Foro3D",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-07T22:31:39+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Cyber Monday just set a record. And the shoppers behind it told us a different story. We surveyed 1,000+ U.S. shoppers and 500+ marketers this season to see wha…",
+   "url": "https://www.linkedin.com/posts/bitly_holiday-shopping-trends-activity-7535725609964945408-s03c",
+   "source": "LinkedIn · Bitly",
+   "competitor": "bitly",
+   "feed_id": "li-bitly",
+   "type": "social",
+   "published": "2026-12-07T15:23:12.426000+00:00",
+   "snippet": "Cyber Monday just set a record. And the shoppers behind it told us a different story. We surveyed 1,000+ U.S. shoppers and 500+ marketers this season to see what's actually changed. Swipe for what changed, and what didn't. 👉"
+  },
+  {
+   "title": "Cyber Monday just set a record. And the shoppers behind it told us a different story.\n\nWe surveyed 500+ marketers this season to see what's actually changed. \n\nWhat's one thing you changed in your hol",
+   "url": "https://x.com/Bitly/status/2129960639720296555",
+   "source": "X @Bitly",
+   "competitor": "bitly",
+   "feed_id": "x-Bitly",
+   "type": "social",
+   "published": "2026-12-07T15:26:03.000Z",
+   "snippet": "Cyber Monday just set a record. And the shoppers behind it told us a different story.\n\nWe surveyed 500+ marketers this season to see what's actually changed. \n\nWhat's one thing you changed in your holiday marketing this year? https://t.co/4IqG8SJCHW"
+  },
+  {
+   "title": "Viktor uses Viktor to run viktor.com's partner program. Proudly powered by the Dub​.co MCP server 🚀",
+   "url": "https://www.linkedin.com/posts/dubinc_viktor-uses-viktor-to-run-viktorcoms-partner-activity-7535821119140904960-QO-1",
+   "source": "LinkedIn · Dub.co",
+   "competitor": "dub",
+   "feed_id": "li-dub",
+   "type": "social",
+   "published": "2026-12-07T21:42:43.588000+00:00",
+   "snippet": "Viktor uses Viktor to run viktor.com's partner program. Proudly powered by the Dub​.co MCP server 🚀"
+  },
+  {
+   "title": "What’s the ROI of a bouquet of flowers? According to Cory Weaver, Head of Creator Marketing at Gap, it’s bigger than you might think. In this episode of More to…",
+   "url": "https://www.linkedin.com/posts/shopltk_whats-the-roi-of-a-bouquet-of-flowers-activity-7535813155860684800-4xdL",
+   "source": "LinkedIn · LTK",
+   "competitor": "ltk",
+   "feed_id": "li-ltk",
+   "type": "social",
+   "published": "2026-12-07T21:11:04.994000+00:00",
+   "snippet": "What’s the ROI of a bouquet of flowers? According to Cory Weaver, Head of Creator Marketing at Gap, it’s bigger than you might think. In this episode of More to Say, Cory shares why brands need to invest in creator relationships beyond campaign deliverables and performance metrics. From celebrating "
+  },
+  {
+   "title": "Meet Beam, the AI teammate for creators, now with new meeting capabilities!\n\nGet briefs before you meet, stay focused while Beam takes notes, and come back to auto-drafted ideas, decisions, and next s",
+   "url": "https://x.com/beaconsai/status/2130083765187977527",
+   "source": "X @beaconsai",
+   "competitor": "beacons",
+   "feed_id": "x-beaconsai",
+   "type": "social",
+   "published": "2026-12-07T23:35:19.000Z",
+   "snippet": "Meet Beam, the AI teammate for creators, now with new meeting capabilities!\n\nGet briefs before you meet, stay focused while Beam takes notes, and come back to auto-drafted ideas, decisions, and next steps.￼ https://t.co/SP3pzqtNs2"
+  },
+  {
+   "title": "Get early access: https://t.co/RUJ62FbOmr",
+   "url": "https://x.com/beaconsai/status/2130083877263913035",
+   "source": "X @beaconsai",
+   "competitor": "beacons",
+   "feed_id": "x-beaconsai",
+   "type": "social",
+   "published": "2026-12-07T23:35:46.000Z",
+   "snippet": "Get early access: https://t.co/RUJ62FbOmr"
+  },
+  {
+   "title": "Deadline Hollywood. . Attorney Amanda Barkin reveals a lawyer’s guide to fighting AI joke theft | Watch the latest episode of Comedy Means Business at the link in bio.",
+   "url": "https://www.facebook.com/deadline/videos/attorney-amanda-barkin-reveals-a-lawyers-guide-to-fighting-ai-joke-theft-watch-t/1693535328980320/",
+   "source": "Facebook",
+   "competitor": "later",
+   "feed_id": "gn-later",
+   "type": "news",
+   "published": "2026-12-07T20:48:48+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "https://t.co/5U1qBXfMy8",
+   "url": "https://x.com/amazonnews/status/2129973906417078348",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-07T16:18:46.000Z",
+   "snippet": "https://t.co/5U1qBXfMy8"
+  },
+  {
+   "title": "Catch up on the biggest announcements from AWS re:Invent 2026, including Amazon Ergo, Trainium3SR, AWS Greenlight, Amazon Bedrock Gateway, and more. ⬇️https://t.co/A3GI3CuLPU",
+   "url": "https://x.com/amazonnews/status/2130004960863478199",
+   "source": "X @amazonnews",
+   "competitor": "amazonnews",
+   "feed_id": "x-amazonnews",
+   "type": "social",
+   "published": "2026-12-07T18:22:10.000Z",
+   "snippet": "Catch up on the biggest announcements from AWS re:Invent 2026, including Amazon Ergo, Trainium3SR, AWS Greenlight, Amazon Bedrock Gateway, and more. ⬇️https://t.co/A3GI3CuLPU"
+  }
+ ]
+}
