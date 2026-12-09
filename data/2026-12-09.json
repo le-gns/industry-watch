@@ -1,0 +1,886 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T08:23:38.200915+00:00",
+ "lookback_hours": 30,
+ "item_count": 79,
+ "google_news_links": 55,
+ "google_news_resolved": 45,
+ "feeds_ok": 50,
+ "feeds_failed": 23,
+ "items": [
+  {
+   "title": "How to watch Wes Anderson's 'Asteroid City': release date, streaming deals, and more",
+   "url": "https://mashable.com/article/how-to-watch-asteroid-city",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T04:58:04+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "How to watch Barcelona vs. Manchester City online for free",
+   "url": "https://mashable.com/entertainment/barcelona-manchester-city-champions-league-2026-live-stream-for-free",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T09:31:56+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "'Silo' showrunner Graham Yost teases what to expect from Season 4 — including one key character's fate",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HLUFwTHdjbmNTbHBMZ25GZGsxVnZXLWVQRm9zNnhnUkY2TlgzVzRpXzc3QTlRWWZraVJGSFBrWTRzbThSMnhnMmhSeklCTkVodGhmMFFTNzhOME92R2FZMDRQUkFmUVJ4V2l0ajdPR2dibHRQUE0zVnNR?oc=5",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T10:43:30+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+   "url": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery",
+   "source": "About Amazon",
+   "group": "Amazon & retailer programs",
+   "feed_id": "src-about-amazon",
+   "published": "2026-12-08T14:44:38+00:00",
+   "snippet": "The deal with the top streamer spans Twitch, Wondery, Prime Video, and Amazon MGM Studios, from livestreamed events to original series.",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Best Black Friday Lego deal: Lego Up-Scaled Santa Minifigure is $41,99",
+   "url": "https://mashable.com/life/nov-26-lego-up-scaled-santa-minifigure-black-friday-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T16:12:07+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon: Shop for $145",
+   "url": "https://mashable.com/life/dec-8-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T16:44:07+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "My skin loves the Shark CryoGlow red light mask — it's on sale for nearly $100 off during Black Friday",
+   "url": "https://mashable.com/life/black-friday-deal-2026-shark-cryoglow-red-light-mask",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T19:41:03+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Pokémon TCG Mega Forces Tins are under market price at Amazon — save nearly $15",
+   "url": "https://mashable.com/life/nov-29-pokemon-tcg-ascended-heroes-elite-trainer-box-black-friday-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T20:25:48+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "How to watch Cardinals vs. Chiefs in the NFL online for free",
+   "url": "https://mashable.com/entertainment/cardinals-chiefs-nfl-2026-live-stream-for-free",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T21:12:03+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "I found 7 Black Friday deals on Sonos speakers and soundbars: Score all-time low prices at Amazon",
+   "url": "https://mashable.com/tech/best-black-friday-sonos-speaker-deals-2026",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T21:14:08+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Your guide to the Disney+ and Hulu merger: When it's coming, what to expect, and how much it will cost",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNXJPTWU3QmxlTnc1MkpTckJqUjFfZ2t5Vkc3OTQxLWhwR1FPeHV5c0g1WndDNURjQ0lKV0YtNXFTUG1ialNqS2ZoUFlfRml3RWZpM1R6dkRveVdRQllXVVJvUWZKWldYOGtTcUp2aG56M016SUpEMTNxdlFaSTNUQ1JJMA?oc=5",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-08T21:36:46+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Stanley's iconic Quencher tumbler is 50% off on Amazon ahead of Christmas",
+   "url": "https://mashable.com/life/dec-8-stanley-quencher-h20-flowstate-tumbler-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-09T00:06:51+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "'Ocarina of Time' remake preorders are live — save $10 at Amazon and Walmart",
+   "url": "https://mashable.com/entertainment/the-legend-of-zelda-ocarina-of-time-remake-release-date-preorder-price",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-09T03:17:32+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Best Magic The Gathering deal: 30 packs of The Hobbit expansion at $25 off",
+   "url": "https://mashable.com/life/nov-29-magic-the-gathering-the-hobbit-play-booster-box-deal",
+   "source": "Mashable",
+   "group": "Amazon & retailer programs",
+   "feed_id": "gnews-22",
+   "published": "2026-12-09T07:11:57+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "My One Birthday Wish!",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jckZoeEZPSVhXTzVycjZ0LVZDZmdBWmpnVVZvc0l1MVlDUm1PWHdlNm5VazFpdDI0WmgxR2UyX21wMlZqR0g4QmYyWmx5Z0toemc2OW01RWx6X1hG?oc=5",
+   "source": "YouTube",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-12-08T15:08:03+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Katie Casper (@kkatieccasper): \"Colored tights, faux mink, and tightlining among my November notable faves \"",
+   "url": "https://substack.com/@kkatieccasper/note/c-407524564",
+   "source": "Substack",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-12-08T17:36:47+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Kate Hudson says this red light neck mask is part of her ‘daily routine’",
+   "url": "https://pagesix.com/2026/12/08/style/kate-hudson-solawave-red-light-neck-mask-is-part-of-her-daily-routine/",
+   "source": "Page Six",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-12-08T22:37:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Citicore Renewables and Levanta Renewables joint venture advances Philippines wind project with EPC and turbine supply arrangements",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNOGxpdHpINTBsa1RCTVhwcEkyRUFfSVRBRnBZS0lpTGVEc2NZOWRocXIyMmFHdkFTMkNncDBPYkRUNTRZeUVPejN3Ql8tUG5QYjFtT3YyZjk3MGN1LWhuRzk3aDAzN2VtaUJVcjMyc20tMDQ1SXRIWVl3eTFBcUQ1S1NsakR1Y3JGemhvdl9ZSGJrb2NMcnRVeXB6NVlkeU1MRXRfMlNERUp5Vzd6QzVjYWV4MkhKV3JvNzJUVl9qRzFBRFFYQUNsMUxVRHVSUEMwdERxV0JtT2lNa1REVzRTT2RoSzBrRTJNRzU2NWJfYmdmM3hPX0Z2anVaQXNCdmZjdlAxS3l1c0FpLVU?oc=5",
+   "source": "Malaya Business Insight",
+   "group": "Competitors",
+   "feed_id": "gnews-13",
+   "published": "2026-12-09T01:56:19+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "levanta"
+   ]
+  },
+  {
+   "title": "5 social media and influencer marketing trends for 2027",
+   "url": "https://www.marketingweek.com/social-media-influencer-marketing-2027/",
+   "source": "Marketing Week",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-12-08T07:08:53+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "influencer"
+   ]
+  },
+  {
+   "title": "Taco Bell’s CMO on turning customer obsessions into marketing gold",
+   "url": "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/",
+   "source": "Marketing Dive",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-25",
+   "published": "2026-12-08T13:04:38+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "How a Pop-Culture Creator Who Started in Hollywood Publicity Decides Which Studio Deals to Take",
+   "url": "https://www.netinfluencer.com/how-a-pop-culture-creator-who-started-in-hollywood-publicity-decides-which-studio-deals-to-take/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-08T13:21:35+00:00",
+   "snippet": "The deal came with money, premiere access and a spot on the red carpet, perks Bobbi Miller had never been offered before. The film in the deal belonged to a director she calls “very maligned.” She said no, and that refusal explains how a creator who started on the publicity side of Hollywood came to",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Inside SAMY’s European Creator Program for The North Face",
+   "url": "https://www.netinfluencer.com/inside-samy-european-creator-program-for-the-north-face/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-08T13:23:57+00:00",
+   "snippet": "The North Face has handed its European influencer work to SAMY, the agency that already runs its social channels, putting creator partnerships and organic social in the UK, Germany, France and Italy under one partner. For Paul Hickey, Managing Director of SAMY UK, the work starts with a question man",
+   "matched_keywords": [
+    "creator",
+    "influencer"
+   ]
+  },
+  {
+   "title": "Amazon Will Sell the Ads on Kai Cenat’s YouTube Videos Under Multi-Year Deal",
+   "url": "https://www.netinfluencer.com/amazon-kai-cenat-multi-year-deal-twitch-prime-video-youtube-ads/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-08T14:42:44+00:00",
+   "snippet": "Kai Cenat has signed a multi-year agreement with Amazon that makes Amazon and its Wondery studio the exclusive sellers of ads and sponsorships across Cenat’s content on Twitch, YouTube and Prime Video, according to a press release Amazon shared with Net Influencer on December 8. Under the deal, Cena",
+   "matched_keywords": [
+    "influencer",
+    "youtube"
+   ]
+  },
+  {
+   "title": "Smart policy decisions made now will drive the creator economy to new heights in the future",
+   "url": "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/",
+   "source": "YouTube Official Blog",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-youtube-official-blog",
+   "published": "2026-12-08T15:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Why ShopMy pared down its paid media strategy",
+   "url": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market",
+   "source": "Marketing Brew",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-marketing-brew",
+   "published": "2026-12-08T19:29:45+00:00",
+   "snippet": "The affiliate marketing platform is hosting a holiday market for the first time as it looks to make inroads with more shoppers, creators, and brands.",
+   "matched_keywords": [
+    "affiliate",
+    "shopmy"
+   ]
+  },
+  {
+   "title": "TikTok contributes P237B to Phl economy",
+   "url": "https://tribune.net.ph/2026/12/08/tiktok-contributes-p237b-to-phl-economy",
+   "source": "Daily Tribune",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-19",
+   "published": "2026-12-08T19:54:34+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google Analytics adds AI data tool",
+   "url": "https://www.socialmediatoday.com/news/google-analytics-adds-ai-data-tool/876758/",
+   "source": "Social Media Today",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-social-media-today",
+   "published": "2026-12-08T21:34:16+00:00",
+   "snippet": "The feature uses advanced Gemini models to create an agentic artificial intelligence conversation experience meant to accelerate data analysis.",
+   "matched_keywords": [
+    "agentic",
+    "gemini"
+   ]
+  },
+  {
+   "title": "YouTube CEO supports new TV and film production bill",
+   "url": "https://www.socialmediatoday.com/news/youtube-ceo-supports-new-tv-and-film-production-bill/876760/",
+   "source": "Social Media Today",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-social-media-today",
+   "published": "2026-12-08T21:55:01+00:00",
+   "snippet": "Neal Mohan said the Motion Picture, Television and Entertainment Revitalization Act would help online creators and reflect “modern production realities.”",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "YouTube CEO Neal Mohan Urges Congress to Add Creator Studios to Federal Film Tax Credit Bill",
+   "url": "https://www.netinfluencer.com/neal-mohan-creator-studios-federal-film-tax-credit/",
+   "source": "Net Influencer",
+   "group": "Creator economy & social platforms",
+   "feed_id": "src-net-influencer",
+   "published": "2026-12-09T00:30:24+00:00",
+   "snippet": "YouTube CEO Neal Mohan called on lawmakers to include creator-led studios in a proposed federal TV and film production incentive, writing in an op-ed that ran in Variety and on YouTube’s blog on December 8 that creators “must navigate an outdated system that leaves them largely ineligible for the ve",
+   "matched_keywords": [
+    "creator",
+    "youtube"
+   ]
+  },
+  {
+   "title": "Amazon puts up $40,000 grants to open creative doors",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1B5eENVTEllSTlaTnVIaGR2YnVEZ1FQb0hlUVVRajBXMHpTT3doMVctelk4QnFObFFvVEMzMnZXdnhxNkVLM3hIdk9CQnZ4aERBQXh3NUJ6UUJXVWc5N0hYaml1ODdaX3pLdkdTVU1ZdmNWMGhhc3hYbzR5anU2OTM4ZFJOWDg?oc=5",
+   "source": "Mediaweek",
+   "group": "Creator economy & social platforms",
+   "feed_id": "gnews-08",
+   "published": "2026-12-09T07:34:11+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Giving machines coming to 3 Greater Houston locations",
+   "url": "https://communityimpact.com/sugar-land-missouri-city/nonprofit/giving-machines-coming-to-3-greater-houston-locations/",
+   "source": "Community Impact Newspaper",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-08T03:30:11+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Hobbs buys the bookshop behind the buy button",
+   "url": "https://tomorrowspublisher.today/news/hobbs-bookswarm-direct-book-sales-manual-2026-12-08-hobbs-bookswarm/",
+   "source": "Tomorrow's Publisher",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-08T05:29:31+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Google Begins December 2026 Spam Update Rollout",
+   "url": "https://www.affiversemedia.com/google-december-2026-spam-update/",
+   "source": "Affiverse Media",
+   "group": "Affiliate industry",
+   "feed_id": "src-affiverse-media",
+   "published": "2026-12-08T09:47:43+00:00",
+   "snippet": "Google began rolling out its December 2026 spam update on December 8, with the release applying globally and across all languages. The Google Search Status Dashboard recorded the launch at...",
+   "matched_keywords": []
+  },
+  {
+   "title": "From awareness to action: rethinking the role of the influencer",
+   "url": "https://www.thedrum.com/industry-insight/from-awareness-to-action-rethinking-the-role-of-the-influencer-to-drive-creator-performan",
+   "source": "The Drum",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-08T10:04:32+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "influencer"
+   ]
+  },
+  {
+   "title": "AnyMind Adds TikTok Shop Affiliate Campaigns to AnyTag and AnyCreator",
+   "url": "https://www.affiversemedia.com/anymind-tiktok-shop-affiliate-campaigns/",
+   "source": "Affiverse Media",
+   "group": "Affiliate industry",
+   "feed_id": "src-affiverse-media",
+   "published": "2026-12-08T10:21:46+00:00",
+   "snippet": "AnyMind Group announced on December 8, 2026, that the company is enabling affiliate campaigns on TikTok Shop with its AnyTag marketing platform and AnyCreator creator app. In addition, AnyMind Group...",
+   "matched_keywords": [
+    "affiliate",
+    "creator",
+    "tiktok shop"
+   ]
+  },
+  {
+   "title": "Rakuten Mobile Runs Away With \"Bundled\" Smartphone, Banking and Brokerage Use, MM Research Survey Finds",
+   "url": "https://finance.biggo.com/news/99328ef2-2bd3-45c8-bad7-b114d7a46808",
+   "source": "BigGo Finance",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-08T10:55:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "rakuten"
+   ]
+  },
+  {
+   "title": "Google Plans New Shopping Ad Carousel Auctions for EEA CSS Partners",
+   "url": "https://www.affiversemedia.com/google-shopping-carousel-css-eea/",
+   "source": "Affiverse Media",
+   "group": "Affiliate industry",
+   "feed_id": "src-affiverse-media",
+   "published": "2026-12-08T11:09:32+00:00",
+   "snippet": "Google plans to change how comparison shopping services (CSSs) compete for its Shopping ad carousel in the European Economic Area (EEA), with providers competing to display an entire carousel rather...",
+   "matched_keywords": []
+  },
+  {
+   "title": "What Is Entrepreneurship Through Acquisition? Definition, Process, and Search Fund Paths",
+   "url": "https://empireflippers.com/entrepreneurship-through-acquisition/",
+   "source": "Empire Flippers",
+   "group": "Affiliate industry",
+   "feed_id": "src-empire-flippers",
+   "published": "2026-12-08T13:32:46+00:00",
+   "snippet": "Learn what ETA is, how it works, and how search funds and self-funded buyers use it to buy businesses. The post What Is Entrepreneurship Through Acquisition? Definition, Process, and Search Fund Paths appeared first on Empire Flippers .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Rakuten Kino Network and Streaming USD (RKNS-USD) latest stock news and headlines",
+   "url": "https://uk.finance.yahoo.com/quote/RKNS-USD/news/",
+   "source": "Yahoo Finance UK",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-08T15:38:30+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "rakuten"
+   ]
+  },
+  {
+   "title": "Local Doesn’t Mean Small: Premion’s Jay Donovan on Winning Streaming TV in 2027",
+   "url": "https://www.adexchanger.com/inside-the-stack/premions-jay-donovan-on-winning-streaming-tv-in-2027/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-08T15:51:59+00:00",
+   "snippet": "Premion’s VP of Digital Sales, Jay Donovan, on why 73% of advertisers are increasing streaming TV spend in 2027, why local targeting still depends on scale, and why AI optimization needs human strategy. If you hear “local TV” and picture small budgets, Premion’s Jay Donovan has a quick correction. O",
+   "matched_keywords": []
+  },
+  {
+   "title": "Inside Stagwell’s Evolving Owned Media Strategy As AI Reshapes Agency-Media Relations",
+   "url": "https://www.adexchanger.com/agencies/inside-stagwells-evolving-owned-media-strategy-as-ai-reshapes-agency-media-relations/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-08T16:02:55+00:00",
+   "snippet": "Following two major publisher-side acquisitions in the past three months, it’s safe to say Stagwell is getting serious about its owned media strategy. The ad agency holding company acquired the B2B portfolio of publishing conglomerate Future PLC last Thursday for $74 million. And in October, Stagwel",
+   "matched_keywords": []
+  },
+  {
+   "title": "Syncing Audiences, With Dentsu X’s Chief Experience Officer Maggie Summers",
+   "url": "https://www.adexchanger.com/adexchanger-talks/syncing-audiences-with-dentsu-xs-chief-experience-officer-maggie-summers/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-08T16:58:50+00:00",
+   "snippet": "Every time cookies sync, about 30% of the audience is lost. Agency teams face a similar loss when they translate a client’s vision to reality. The audiences envisioned by a strategy team can lose fidelity as they move to the planning team and then to the activation team. That’s the challenge Dentsu ",
+   "matched_keywords": []
+  },
+  {
+   "title": "YouTube now shows brands the creator videos they never paid for",
+   "url": "https://hellopartner.com/youtube-now-shows-uk-brands-the-creator-videos-they-never-paid-for/",
+   "source": "Hello Partner",
+   "group": "Affiliate industry",
+   "feed_id": "src-hello-partner",
+   "published": "2026-12-08T17:22:38+00:00",
+   "snippet": "Google's new dashboard splits a brand's presence into paid, owned, partnered and earned views.",
+   "matched_keywords": [
+    "creator",
+    "youtube"
+   ]
+  },
+  {
+   "title": "Magnite Buys Yospace To Bring Better Programmatic Ads To Live Sports",
+   "url": "https://www.adexchanger.com/tv/magnite-buys-yospace-to-bring-better-programmatic-ads-to-live-sports/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-08T21:15:18+00:00",
+   "snippet": "Sell-side ad platform Magnite announced on Tuesday it’s acquiring Yospace, a UK-based server-side ad insertion company. Magnite expects to close the deal in January. Yospace specializes in dynamic ad insertion technology for streaming TV environments, including live events, meaning that it fills a g",
+   "matched_keywords": []
+  },
+  {
+   "title": "Uncle Nearest Family Member Slams Fawn Weaver Amid $250M Fraud Case: 'Credit Where Credit Is Due'",
+   "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/uncle-nearest-descendant-business-dispute-fawn-weaver",
+   "source": "Complex",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-17",
+   "published": "2026-12-08T21:54:04+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Baylor Scott & White Wellness Park, Geico renovation: Check out 5 of the latest construction projects around DFW",
+   "url": "https://communityimpact.com/richardson/development/baylor-scott-white-wellness-park-geico-renovation-check-out-5-of-the-latest-construction-projects-around-dfw/",
+   "source": "Community Impact Newspaper",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-09T03:32:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Guide: Check out 12 senior living options in Keller, Roanoke, northeast Fort Worth",
+   "url": "https://communityimpact.com/keller-roanoke-northeast-fort-worth/business/guide-check-out-12-senior-living-options-in-keller-roanoke-northeast-fort-worth/",
+   "source": "Community Impact Newspaper",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-09T05:00:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
+   "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-09T05:01:00+00:00",
+   "snippet": "This week’s Future of TV Briefing looks at why platforms like Google and Meta have dogged performance marketers’ evaluations of CTV.",
+   "matched_keywords": []
+  },
+  {
+   "title": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
+   "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-09T05:01:00+00:00",
+   "snippet": "Agents should handle about 10% of the employee-owned agency’s media buying by January and twice that by December.",
+   "matched_keywords": []
+  },
+  {
+   "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+   "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-09T05:01:00+00:00",
+   "snippet": "The AI company wants marketers’ leftover Q4 budget and it’ll pay up to $300,000 in credits for it.",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "What Disney’s Marvel movie deal with Kai Cenat could mean for creator streaming",
+   "url": "https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/",
+   "source": "Digiday",
+   "group": "Affiliate industry",
+   "feed_id": "src-digiday",
+   "published": "2026-12-09T05:01:00+00:00",
+   "snippet": "Mega creator Kai Cenat will stream Marvel movies ahead of Avengers: Doomsday in deal that could change streaming, licensing, and more.",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Google Wants To Reinvent The Search Ad Wheel; Amazon Is Losing The AI Shopping Race",
+   "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-09T05:03:19+00:00",
+   "snippet": "Something New Under The Sun Bad news for advertisers with Privacy Sandbox PTSD: Google is experimenting with changes to its ad platform again. This time, it’s “reinventing the advertising experience” within Google Search, Nick Fox, Google’s SVP of knowledge and information, tells Fortune. Which make",
+   "matched_keywords": [
+    "ai shopping"
+   ]
+  },
+  {
+   "title": "Fort Bend Transit launches new system",
+   "url": "https://communityimpact.com/sugar-land-missouri-city/transportation/fort-bend-transit-launches-new-system/",
+   "source": "Community Impact Newspaper",
+   "group": "Affiliate industry",
+   "feed_id": "gnews-18",
+   "published": "2026-12-09T05:30:13+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "To Get The Most Out Of Agentic Shopping, Content Must Be Part Of Your Media Budget",
+   "url": "https://www.adexchanger.com/data-driven-thinking/to-get-the-most-out-of-agentic-shopping-content-must-be-part-of-your-media-budget/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-09T05:35:42+00:00",
+   "snippet": "Most agentic commerce coverage is about the platforms and protocols, whether retail media will survive or how to get recommended and chosen in LLM results. Less of it asks who inside a brand should own and fund the content that agents read. When an agent does the research and comparison, the decisio",
+   "matched_keywords": [
+    "agentic",
+    "llm"
+   ]
+  },
+  {
+   "title": "Expect The TV Industry To Keep Hitching Its Wagon To New Advertising Channels In 2027",
+   "url": "https://www.adexchanger.com/streamlined/expect-the-tv-industry-to-keep-hitching-its-wagon-to-new-advertising-channels-in-2027/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-09T06:00:12+00:00",
+   "snippet": "WPP Media’s latest end of year forecast, which the agency released earlier this week, has some interesting tidbits of information for the TV advertising industry. The post Expect The TV Industry To Keep Hitching Its Wagon To New Advertising Channels In 2027 appeared first on AdExchanger .",
+   "matched_keywords": []
+  },
+  {
+   "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
+   "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
+   "source": "AdExchanger",
+   "group": "Affiliate industry",
+   "feed_id": "src-adexchanger",
+   "published": "2026-12-09T07:00:11+00:00",
+   "snippet": "Based on brand context and historical performance, Bigged predicts how a video ad will perform on Meta before it runs. The post AI Startup Bigged Thinks Brands Need Better Creative On Meta appeared first on AdExchanger .",
+   "matched_keywords": []
+  },
+  {
+   "title": "Influencer Seeding vs Paid Partnerships: Beauty Guide",
+   "url": "https://everything-pr.com/seeding-vs-paid-beauty-influencers",
+   "source": "Everything-PR",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-15",
+   "published": "2026-12-08T06:30:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "influencer"
+   ]
+  },
+  {
+   "title": "NY Times Co. Sues SpaceX’s AI Unit for Copyright Infringement",
+   "url": "https://www.theinformation.com/briefings/ny-times-co-sues-spacexs-ai-unit-copyright-infringement",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-08T14:01:09+00:00",
+   "snippet": "The New York Times Co. sued SpaceX’s AI unit, SpaceXSI, for copyright infringement, alleging SpaceXSI illegally built its Grok AI chatbot by copying the Times’ copyrighted content. The lawsuit is similar to one the Times filed against OpenAI in late 2023. The Times said in its lawsuit, ...",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "What Is Google’s AI Mode, and Does It Send Sites Traffic?",
+   "url": "https://fourweekmba.com/ai-what-is-googles-ai-mode-and-does-it-send-sites-traffic/",
+   "source": "FourWeekMBA",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-08T14:21:49+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "ai mode"
+   ]
+  },
+  {
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source": "TechCrunch",
+   "group": "AI search & shopping",
+   "feed_id": "src-techcrunch",
+   "published": "2026-12-08T15:01:22+00:00",
+   "snippet": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "matched_keywords": [
+    "openai",
+    "perplexity"
+   ]
+  },
+  {
+   "title": "Why OpenAI Is Giving Away Millions Of Dollars Worth Of Credits To Early Cybersecurity Testers",
+   "url": "https://www.theinformation.com/articles/openai-giving-away-millions-dollars-worth-credits-early-cybersecurity-testers",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-08T15:01:29+00:00",
+   "snippet": "Before we get to today’s column, Microsoft on Tuesday became the latest AI developer to join the “AI pacing” party, a group of companies arguing we must slow down the pace of AI development so that research on AI safety can catch up. On Tuesday, the company published a blog post that includes sugges",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement",
+   "url": "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/",
+   "source": "Press Gazette",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-08T15:32:52+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+   "source": "CNBC",
+   "group": "AI search & shopping",
+   "feed_id": "src-cnbc",
+   "published": "2026-12-08T15:48:48+00:00",
+   "snippet": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+   "matched_keywords": [
+    "creator"
+   ]
+  },
+  {
+   "title": "Apify's Jan Čurn: 100,000 Tools, $80 Million ARR — and Almost No Agentic Payments",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PVUFrOF9QYXBkZmNzQlNteU9ZSGVfX1VocHVKanpOQzNaZEpUdkpmWnZKQzI0dDVIbWlVZC1MOHFCVEIyTU5ZUUNZSXdfazNrWXJLamRORy1CeHM?oc=5",
+   "source": "BigGo Finance",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-15",
+   "published": "2026-12-08T18:08:00+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "agentic"
+   ]
+  },
+  {
+   "title": "Pranas AI Study Reveals Brands Face a Growing \"AI Visibility Gap\" as AI Search Redefines Online Discovery",
+   "url": "https://www.bignewsnetwork.com/news/279491380/pranas-ai-study-reveals-brands-face-a-growing-ai-visibility-gap-as-ai-search-redefines-online-discovery",
+   "source": "Big News Network.com",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-08T18:13:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "How to Prioritize Your Product Roadmap with Google Gemini",
+   "url": "https://www.theinformation.com/articles/prioritize-product-roadmap-google-gemini",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-08T18:41:56+00:00",
+   "snippet": "A product roadmap is supposed to lay out the high-level “what” and “why” behind a product, both documenting its evolution and charting a path to future destinations. However, because product roadmaps are essentially meant to capture everything about a product, they sometimes become catch-all collect",
+   "matched_keywords": [
+    "gemini"
+   ]
+  },
+  {
+   "title": "A data center trade group set new standards for companies",
+   "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+   "source": "The Verge",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-verge",
+   "published": "2026-12-08T18:46:52+00:00",
+   "snippet": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenA",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "OpenAI, Anthropic Found Weaknesses in Common Encryption Standard, Reports Say",
+   "url": "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-08T18:55:03+00:00",
+   "snippet": "OpenAI and Anthropic discovered weaknesses in elliptic curve cryptography, one of the most common encryption standards used to secure private information, The New York Times reported Monday, citing people familiar with the matter. Elliptic curve cryptography underpins key parts of modern ...",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "Nick Fox: Google Is Reinventing Its Search Ads Experience",
+   "url": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html",
+   "source": "Search Engine Roundtable",
+   "group": "AI search & shopping",
+   "feed_id": "gnews-16",
+   "published": "2026-12-08T20:15:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Vevo is shutting down in 2027",
+   "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+   "source": "TechCrunch",
+   "group": "AI search & shopping",
+   "feed_id": "src-techcrunch",
+   "published": "2026-12-08T21:26:35+00:00",
+   "snippet": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+   "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+   "source": "The Verge",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-verge",
+   "published": "2026-12-08T22:37:20+00:00",
+   "snippet": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywoo",
+   "matched_keywords": [
+    "youtube"
+   ]
+  },
+  {
+   "title": "From Anduril to OpenAI: Our Funding Tip Sheet",
+   "url": "https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet",
+   "source": "The Information",
+   "group": "AI search & shopping",
+   "feed_id": "src-the-information",
+   "published": "2026-12-09T01:36:27+00:00",
+   "snippet": "We’re almost at year-end, a time to look at the deals that could have been—or still might be! Over the last 11 months, we and others have reported on dozens of funding rounds in the works. While many startups have announced new raises at increasingly high valuations, some remain in limbo or have run",
+   "matched_keywords": [
+    "openai"
+   ]
+  },
+  {
+   "title": "Publisher Universe Launches Fixed-Deliverable Book Publicity for Independent Authors",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUk1HdHlZdkxYYnhfalEzVkdoMkMwVlZ6S2VSWGluZUc4aE9rNUZLSG1XeFhaQ016b052RWZueXJSWXlnb3hiUE00QzQyX0cwcFo0UnhHSFpPa0JtcjQ4aUU4SGVZZWRnWnZMSF9WSFQyMUVSaE5FbzMxRWRMR1FPSk5XZTJFbzhmNXdMV1ZmbHpYRGpJYkxuNlN0VmxIZnVWcU9mbG11a18wS1ZOVl8xS3FPRTdOVXprc2hzWFJXRlRwSFll?oc=5",
+   "source": "EIN News",
+   "group": "Books & publishing",
+   "feed_id": "gnews-21",
+   "published": "2026-12-08T06:38:00+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Harry Potter publisher gets £7.2m payout from Anthropic in copyright settlement",
+   "url": "https://uk.finance.yahoo.com/news/bloomsbury-nets-initial-7-2m-091046354.html",
+   "source": "Yahoo Finance UK",
+   "group": "Books & publishing",
+   "feed_id": "gnews-21",
+   "published": "2026-12-08T09:43:02+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Smut, ethics and reading: the debate BookTok cannot resolve",
+   "url": "https://foro3d.com/en/2026/diciembre/smut-etica-y-lectura-el-debate-que-booktok-no-resuelve.html",
+   "source": "Foro3D",
+   "group": "Books & publishing",
+   "feed_id": "gnews-21",
+   "published": "2026-12-08T10:16:17+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "booktok"
+   ]
+  },
+  {
+   "title": "Northcutt’s Holiday Classic ‘The Legend of Chris Moose’ to be Featured in Times Square",
+   "url": "https://www.freep.com/press-release/story/280804/northcutts-holiday-classic-the-legend-of-chris-moose-to-be-featured-in-times-square/",
+   "source": "Detroit Free Press",
+   "group": "Books & publishing",
+   "feed_id": "gnews-21",
+   "published": "2026-12-08T13:59:46+00:00",
+   "snippet": "",
+   "matched_keywords": []
+  },
+  {
+   "title": "Multi-Award-Winning Suspense Author Roselyn Teukolsky Featured in Printed Word Reviews' Times Square Billboard Showcase",
+   "url": "https://www.floridatoday.com/press-release/story/197645/multi-award-winning-suspense-author-roselyn-teukolsky-featured-in-printed-word-reviews-times-square-billboard-showcase/",
+   "source": "Florida Today",
+   "group": "Books & publishing",
+   "feed_id": "gnews-21",
+   "published": "2026-12-08T14:20:33+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "author"
+   ]
+  },
+  {
+   "title": "KDP Apr 2027 27.000 put (KDP270416P00027000) interactive stock chart",
+   "url": "https://au.finance.yahoo.com/quote/KDP270416P00027000/chart/",
+   "source": "Yahoo Finance Australia",
+   "group": "Books & publishing",
+   "feed_id": "gnews-20",
+   "published": "2026-12-08T16:18:51+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "kdp"
+   ]
+  },
+  {
+   "title": "watchOS 27.3 RC is Out! - What's New? - YouTube",
+   "url": "https://t.co/4JPUW0PQt7",
+   "source": "Howl.Link",
+   "group": "Geniuslink/brand mentions",
+   "feed_id": "gnews-14",
+   "published": "2026-12-08T18:07:11+00:00",
+   "snippet": "",
+   "matched_keywords": [
+    "youtube"
+   ]
+  }
+ ]
+}

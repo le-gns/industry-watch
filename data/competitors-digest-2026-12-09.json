@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-09",
+ "summary": [
+  "Quiet for Lasso and URLgenius. Amazon signed streamer Kai Cenat to a multiyear deal across Twitch, Prime Video and Wondery, including ad sales.",
+  "Skimlinks says EMEA Cyber Weekend clicks rose 31.7% and sales 20.2% year on year.",
+  "Amazon confirmed the Goodreads layoffs; ShopMy is cutting paid media and hosting a holiday market.",
+  "Button's CRO led a panel on the power shift in commerce; Bitly is pushing an integrations playbook."
+ ],
+ "competitors": [
+  {
+   "id": "button",
+   "name": "Button / Posttap",
+   "priority": true,
+   "items": [
+    {
+     "title": "Thank you to IMPAKT for having us for a conversation on The New Commerce Power Players: Who's Shaping the Future? Our CRO Lauren Newman moderated the closing pa…",
+     "url": "https://www.linkedin.com/posts/usebutton_thank-you-to-impakt-for-having-us-for-a-conversation-activity-7536099395063418880--WB0",
+     "source": "LinkedIn · Button",
+     "published": "2026-12-08T16:08:29.738000+00:00",
+     "type": "social",
+     "why": "Button keeps framing itself around big shifts in how commerce works, not just links."
+    }
+   ]
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon's own tools (OneLink, Associates, Influencer)",
+   "priority": true,
+   "items": [
+    {
+     "title": "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+     "url": "https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery",
+     "source": "aboutamazon.com",
+     "published": "2026-12-08T14:44:38+00:00",
+     "type": "blog",
+     "why": "Amazon is paying to own a top creator's audience and ad deals across several platforms."
+    }
+   ]
+  },
+  {
+   "id": "skimlinks",
+   "name": "Skimlinks",
+   "priority": false,
+   "items": [
+    {
+     "title": "Skimlinks: EMEA Cyber Weekend clicks +31.7%, sales +20.2%, publisher commission +14.5%",
+     "url": "https://www.linkedin.com/posts/skimlinks_emea-cyber-weekend-recap-activity-7536006802107219968-hVXE",
+     "source": "LinkedIn · Skimlinks",
+     "published": "2026-12-08T10:00:33.857000+00:00",
+     "type": "social",
+     "why": "A useful benchmark: holiday affiliate clicks and sales grew in Europe this year."
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "priority": false,
+   "items": [
+    {
+     "title": "Amazon confirms Goodreads employees laid off",
+     "url": "https://www.booksandpublishing.com.au/articles/2026/12/09/348633/amazon-confirms-good-reads-employees-laid-off/",
+     "source": "Books+Publishing",
+     "published": "2026-12-09T01:47:48+00:00",
+     "type": "news",
+     "why": "Follow-up to yesterday's report: Amazon has now confirmed the cuts at a big book discovery site."
+    }
+   ]
+  },
+  {
+   "id": "shopmy",
+   "name": "ShopMy",
+   "priority": false,
+   "items": [
+    {
+     "title": "Why ShopMy pared down its paid media strategy",
+     "url": "https://finance.yahoo.com/media-advertising/articles/inside-shopmy-pared-down-paid-192945441.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-08T19:29:45+00:00",
+     "type": "news",
+     "also": {
+      "source": "Marketing Brew",
+      "url": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market",
+      "paywall": false
+     },
+     "why": "A big creator affiliate platform is moving spend from ads to in-person events."
+    }
+   ]
+  },
+  {
+   "id": "bitly",
+   "name": "Bitly",
+   "priority": false,
+   "items": [
+    {
+     "title": "Bitly: new integrations playbook for lean teams",
+     "url": "https://www.linkedin.com/posts/bitly_more-tools-more-tabs-less-idea-of-whats-activity-7536095806425075712-IZAz",
+     "source": "LinkedIn · Bitly",
+     "published": "2026-12-08T15:54:14.140000+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "priority": false,
+   "items": [
+    {
+     "title": "Smart policy decisions made now will drive the creator economy to new heights in the future",
+     "url": "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/",
+     "source": "blog.youtube",
+     "published": "2026-12-08T15:00:00+00:00",
+     "type": "blog",
+     "why": "YouTube is lobbying for creator studios to get the same tax credits as film and TV."
+    }
+   ]
+  }
+ ]
+}
