@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-10",
+ "summary": [
+  "impact.com reported 2026 growth and expects more than $345M in annual recurring revenue for fiscal 2027 (about 22% growth).",
+  "impact.com also published a 'Partnerize alternatives' guide, openly targeting Partnerize's customers at renewal time.",
+  "Partnerize is pushing measurement beyond last-click attribution.",
+  "Best Buy opened 'The Music Shop' (CDs and vinyl) in 14 US stores."
+ ],
+ "partners": [
+  {
+   "id": "impact",
+   "name": "Impact (impact.com)",
+   "priority": false,
+   "items": [
+    {
+     "title": "impact.com Reports 2026 Growth and Expands Infrastructure for Partnership Commerce",
+     "url": "https://www.businesswire.com/news/home/20261207696871/en/impact.com-Reports-2026-Growth-and-Expands-Infrastructure-for-Partnership-Commerce",
+     "source": "Business Wire",
+     "published": "2026-12-09T14:05:00+00:00",
+     "type": "wire",
+     "why": "The biggest affiliate network is still growing fast, a sign brands keep moving budget into partner and creator channels."
+    },
+    {
+     "title": "impact.com Expects More Than $345 Million in Annual Recurring Revenue for Fiscal 2027",
+     "url": "https://wisevoter.com/world/2026/12/09/impact-com-expects-345-million-recurring-revenue",
+     "source": "Wisevoter",
+     "published": "2026-12-09T14:46:00+00:00",
+     "type": "news"
+    },
+    {
+     "title": "6 Partnerize alternatives to evaluate before your next renewal",
+     "url": "https://impact.com/affiliate/partnerize-alternatives/",
+     "source": "impact.com",
+     "published": "2026-12-09T13:32:30+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "partnerize",
+   "name": "Partnerize",
+   "priority": false,
+   "items": [
+    {
+     "title": "The machine-mediated market is driving a shift in how brand growth is measured and funded: moving beyond last-click attribution",
+     "url": "https://www.linkedin.com/posts/partnerize_performancemarketing-marketingmeasurement-activity-7536471261586034688-v2T0",
+     "source": "LinkedIn · Partnerize",
+     "published": "2026-12-09T16:46:09+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "bestbuy",
+   "name": "Best Buy (US)",
+   "priority": false,
+   "items": [
+    {
+     "title": "Best Buy brings CDs and vinyl back to stores with The Music Shop, now open in 14 locations",
+     "url": "https://www.linkedin.com/posts/best-buy_the-thrill-of-finding-your-favorite-album-activity-7536473608160911360-dXl3",
+     "source": "LinkedIn · Best Buy",
+     "published": "2026-12-09T16:55:29+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

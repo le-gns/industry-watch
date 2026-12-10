@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-10",
+ "summary": [
+  "Quiet for Lasso, URLgenius, Button/Posttap and Amazon's own tools.",
+  "YouTube is promoting Universal Shopping Tags: viewers in other countries can shop a local version of a creator's product picks.",
+  "Dub launched a 'Partner Rewind 2026' recap for its affiliate partners; Bitly is pushing branded links over messy ones for more clicks.",
+  "Beacons teased something 'coming soon' on X."
+ ],
+ "competitors": [
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "priority": false,
+   "items": [
+    {
+     "title": "Subscribers watching from other countries can shop a local version of your picks with Universal Shopping Tags",
+     "url": "https://x.com/YouTubeCreators/status/2130795022857777632",
+     "source": "X @YouTubeCreators",
+     "published": "2026-12-09T22:41:36.000Z",
+     "type": "social",
+     "why": "YouTube is building link localization for international viewers into its own shopping tags. Platforms now see global audiences as money left on the table, but this only works inside YouTube."
+    }
+   ]
+  },
+  {
+   "id": "dub",
+   "name": "Dub.co",
+   "priority": false,
+   "items": [
+    {
+     "title": "Dub Partner Rewind 2026: celebrate the partnerships you've built, the clicks and sales you drove, and the commissions you earned",
+     "url": "https://www.linkedin.com/posts/dubinc_dub-partner-rewind-2026-celebrate-the-partnerships-activity-7536491033841410048-aC2D",
+     "source": "LinkedIn · Dub.co",
+     "published": "2026-12-09T18:04:43+00:00",
+     "type": "social",
+     "why": "Dub keeps moving from short links into affiliate partner programs."
+    }
+   ]
+  },
+  {
+   "id": "bitly",
+   "name": "Bitly",
+   "priority": false,
+   "items": [
+    {
+     "title": "Your CTA shouldn't be a guess: test a clean branded link against a messy link to see which gets more clicks",
+     "url": "https://www.linkedin.com/posts/bitly_your-cta-shouldnt-be-a-guess-harry-breaks-activity-7536488923322228736-W5xy",
+     "source": "LinkedIn · Bitly",
+     "published": "2026-12-09T17:56:20+00:00",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "beacons",
+   "name": "Beacons",
+   "priority": false,
+   "items": [
+    {
+     "title": "Coming soon 🩷💙👀",
+     "url": "https://x.com/beaconsai/status/2130812822649274445",
+     "source": "X @beaconsai",
+     "published": "2026-12-09T23:52:20.000Z",
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "priority": false,
+   "items": [
+    {
+     "title": "Goodreads readers name their 10 favorite novels of 2026",
+     "url": "https://www.turkiyetoday.com/lifestyle/goodreads-readers-name-their-10-favorite-novels-of-2026-3234149",
+     "source": "Türkiye Today",
+     "published": "2026-12-09T08:52:04+00:00",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "later",
+   "name": "Later (Link in Bio)",
+   "priority": false,
+   "items": [
+    {
+     "title": "Gifting creators’ products and hoping they post is not a winning strategy.",
+     "url": "https://www.youtube.com/shorts/_6d3geZumEc",
+     "source": "YouTube",
+     "published": "2026-12-09T20:32:33+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}
