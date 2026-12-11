@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-11",
+ "intro": "Fairly quiet Friday. Google's push to put checkout inside YouTube ads leads, plus a UK probe into Meta keeping rival AI shopping agents off WhatsApp. The biggest books story (YouTube's new books hub with shopping links) is under Competitor Watch. Reddit feeds were rate-limited, so no Reddit section.",
+ "must_reads": [
+  {
+   "title": "Google adds UCP support for purchases through YouTube Ads",
+   "url": "https://www.digitalcommerce360.com/2026/12/10/google-adds-ucp-support-for-purchases-through-youtube-ads/",
+   "source": "Digital Commerce 360",
+   "published": "2026-12-11T00:42:55+00:00",
+   "why": "Why it matters for Geniuslink: Google now lets people buy straight from a YouTube ad, on phone or TV, without visiting the store's site. Platforms keep pulling the purchase inside their own walls, which squeezes the classic 'click a link, buy at the store' path that creators and affiliates rely on.",
+   "also": {
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+    "paywall": false
+   }
+  },
+  {
+   "title": "CMA investigates Meta for keeping rival AI agents off WhatsApp",
+   "url": "https://hellopartner.com/cma-investigates-meta-for-keeping-rival-ai-agents-off-whatsapp/",
+   "source": "Hello Partner",
+   "published": "2026-12-10T10:08:06+00:00",
+   "why": "Why it matters for Geniuslink: The UK regulator thinks Meta may be blocking rival AI agents from WhatsApp while its own agent, Muse, picks which shops people buy from. It's another sign of platforms fencing in shoppers, and a reminder that AI agents choosing stores is becoming a real gatekeeper."
+  },
+  {
+   "title": "Google puts its AI search clicks on tap, back to May 18",
+   "url": "https://ppc.land/google-puts-its-ai-search-clicks-on-tap-back-to-may-18/",
+   "source": "PPC Land",
+   "published": "2026-12-10T22:01:26+00:00",
+   "why": "Why it matters for Geniuslink: Google now hands out data on clicks from AI Overviews and AI Mode, plus Instagram, TikTok, X and YouTube accounts. Publishers can finally measure AI search traffic, which will shape how much they invest in content full of product links."
+  },
+  {
+   "title": "Walmart Extends Shopper Data to Spotify, CTV, and Live TV",
+   "url": "https://www.affiversemedia.com/walmart-shopper-data-spotify-ctv-live-tv/",
+   "source": "Affiverse Media",
+   "published": "2026-12-10T10:16:53+00:00",
+   "why": "Why it matters for Geniuslink: Walmart is taking its shopper data and sales tracking onto Spotify and TV. More systems are claiming credit for the same sale, so who gets paid for a purchase (affiliate, creator or retail media) is getting harder to untangle."
+  },
+  {
+   "title": "Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings",
+   "url": "https://www.adexchanger.com/daily-news-roundup/friday-11122026/",
+   "source": "AdExchanger",
+   "published": "2026-12-11T05:03:39+00:00",
+   "why": "Why it matters for Geniuslink: Comscore says creator content was undervalued by about $50 billion this year, mainly because it's hard to measure. Better proof of what creator links actually sell is what unlocks bigger creator budgets."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Affiliate industry",
+   "items": [
+    {
+     "title": "Advertising Has Evolved: What That Means For Partnerships Today",
+     "url": "https://www.affiversemedia.com/ai-in-advertising-affiliate-partnerships-renz-gonzales/",
+     "source": "Affiverse Media",
+     "published": "2026-12-10T09:00:00+00:00",
+     "summary": "How AI-driven advertising is changing what brands expect from affiliate partners."
+    },
+    {
+     "title": "Creator brands Tala and Nala's Baby pass £19m, CORQ report finds",
+     "url": "https://hellopartner.com/creator-brands-tala-and-nalas-baby-pass-19m-corq-report-finds/",
+     "source": "Hello Partner",
+     "published": "2026-12-10T09:39:39+00:00",
+     "summary": "CORQ report: creator-founded brands Tala and Nala's Baby pass £19m."
+    },
+    {
+     "title": "The UK's under-16 social media ban is imminent, so what's next?",
+     "url": "https://hellopartner.com/the-uks-under-16-social-media-ban-is-imminent-2/",
+     "source": "Hello Partner",
+     "published": "2026-12-10T14:59:49+00:00",
+     "summary": "The UK's under-16 social media ban is close; what it means for creator and partner marketing."
+    },
+    {
+     "title": "2027 Will Be Full Of Curveballs",
+     "url": "https://www.adexchanger.com/the-big-story/2027-will-be-full-of-curveballs/",
+     "source": "AdExchanger",
+     "published": "2026-12-10T10:00:28+00:00",
+     "summary": "AdExchanger's look at the shake-ups expected in 2027."
+    }
+   ]
+  },
+  {
+   "name": "Creator economy & platform changes",
+   "items": [
+    {
+     "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
+     "url": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+     "source": "Adweek",
+     "published": "2026-12-10T12:33:38+00:00",
+     "summary": "Meta on its ad overhaul, Muse growth and why it's bullish on agentic commerce."
+    },
+    {
+     "title": "YouTube bets on creator-led shows, CTV and commerce as it sharpens its pitch to advertisers",
+     "url": "https://www.storyboard18.com/amp/advertising/youtube-bets-on-creator-led-shows-ctv-and-commerce-as-it-sharpens-its-pitch-to-advertisers-116523.htm",
+     "source": "Storyboard18",
+     "published": "2026-12-10T13:22:56+00:00",
+     "summary": "YouTube pitches creator-led shows, TV viewing and commerce to advertisers."
+    },
+    {
+     "title": "Social Agency Tommy’s Ryan Martin Wants Creator Content Tied to the Places Where Shoppers Actually Buy",
+     "url": "https://www.netinfluencer.com/social-agency-tommy-ryan-martin-wants-creator-content-tied-to-the-places-where-shoppers-actually-buy/",
+     "source": "Net Influencer",
+     "published": "2026-12-10T12:52:38+00:00",
+     "summary": "An agency argues creator content should link to where shoppers actually buy."
+    },
+    {
+     "title": "Retail Media FC Founder Makes the Case for Testing Creator Content on In-Store Screens",
+     "url": "https://www.netinfluencer.com/retail-media-fc-founder-makes-the-case-for-testing-creator-content-on-in-store-screens/",
+     "source": "Net Influencer",
+     "published": "2026-12-10T12:39:30+00:00",
+     "summary": "Testing creator content on in-store retail media screens."
+    },
+    {
+     "title": "RockWater’s Chris Erwin on What Buyers Pay for Creator Businesses Now",
+     "url": "https://www.netinfluencer.com/rockwater-chris-erwin-on-what-buyers-pay-for-creator-businesses-now/",
+     "source": "Net Influencer",
+     "published": "2026-12-10T12:51:42+00:00",
+     "summary": "What buyers now pay for creator businesses."
+    },
+    {
+     "title": "Instagram makes it easier for creators to save video projects, offers 10GB free cloud storage",
+     "url": "https://www.storyboard18.com/amp/digital/instagram-launches-edits-cloud-with-free-storage-for-creators-ws-l-116577.htm",
+     "source": "Storyboard18",
+     "published": "2026-12-11T07:06:41+00:00",
+     "summary": "Instagram Edits adds 10GB of free cloud storage for creators' video projects."
+    },
+    {
+     "title": "YouTube launches dynamic thumbnails",
+     "url": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
+     "source": "Social Media Today",
+     "published": "2026-12-10T18:53:29+00:00",
+     "summary": "YouTube launches dynamic thumbnails."
+    },
+    {
+     "title": "YouTube tests conversational AI editing tools",
+     "url": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/",
+     "source": "Social Media Today",
+     "published": "2026-12-10T21:38:11+00:00",
+     "summary": "YouTube tests conversational AI editing tools for creators."
+    },
+    {
+     "title": "CreatorIQ Wrapped 2026: Takeaways and Predictions",
+     "url": "https://www.creatoriq.com/blog/creatoriq-wrapped-2026",
+     "source": "CreatorIQ",
+     "published": "2026-12-10T15:34:23+00:00",
+     "summary": "CreatorIQ's 2026 takeaways and 2027 predictions."
+    },
+    {
+     "title": "Creator economy: Brands need to balance audience scale, relevance & results: WPP Media-e4m report",
+     "url": "https://www.exchange4media.com/marketing-news/creator-economy-brands-need-to-balance-audience-scale-relevance-results-wpp-media-e4m-report-161193.html",
+     "source": "Exchange4Media",
+     "published": "2026-12-10T12:13:53+00:00",
+     "summary": "WPP Media report: brands must balance scale, relevance and results with creators."
+    }
+   ]
+  },
+  {
+   "name": "AI search & shopping",
+   "items": [
+    {
+     "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
+     "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
+     "source": "Digiday",
+     "published": "2026-12-11T05:01:00+00:00",
+     "summary": "WPP's CTO: AI agents buying on people's behalf now works; the hard part is commercial."
+    },
+    {
+     "title": "AI Shapes UK Shoppers’ Choices Before Brands See the Sale",
+     "url": "https://www.exchangewire.com/blog/2026/12/10/ai-shapes-uk-shoppers-choices-before-brands-see-the-sale/",
+     "source": "ExchangeWire",
+     "published": "2026-12-10T15:19:19+00:00",
+     "summary": "AI tools are shaping UK shoppers' choices before brands ever see the sale."
+    },
+    {
+     "title": "Gemini in Chrome can now automatically apply saved AI skills",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+     "source": "TechCrunch",
+     "published": "2026-12-10T18:49:39+00:00",
+     "summary": "Gemini in Chrome can now apply saved AI 'skills' automatically."
+    },
+    {
+     "title": "The rise of AI scam marketing",
+     "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/",
+     "source": "Digiday",
+     "published": "2026-12-11T05:01:00+00:00",
+     "summary": "The rise of AI-generated scam marketing."
+    },
+    {
+     "title": "IAMAI seeks common ground between AI companies and publishers over content payments",
+     "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/iamai-seeks-common-ground-between-ai-companies-and-publishers-over-content-payments-12897851",
+     "source": "BMI",
+     "published": "2026-12-11T05:36:14+00:00",
+     "summary": "India's internet body seeks middle ground on AI firms paying publishers for content."
+    },
+    {
+     "title": "Growth Intelligence Brief #28",
+     "url": "https://www.growth-memo.com/p/growth-intelligence-brief-28",
+     "source": "Growth Memo (Kevin Indig)",
+     "published": "2026-12-10T13:40:31+00:00",
+     "summary": "Kevin Indig's weekly growth and AI search brief."
+    },
+    {
+     "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
+     "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+     "source": "Adweek",
+     "published": "2026-12-10T18:18:00+00:00",
+     "summary": "OpenAI hires Uber's Georgie Jeffreys as CMO."
+    }
+   ]
+  }
+ ]
+}

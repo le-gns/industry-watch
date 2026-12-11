@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-11",
+ "summary": [
+  "Quiet for Lasso, URLgenius and Button/Posttap; Amazon shared 2027 reading predictions from Kindle and Audible data.",
+  "YouTube launched youtube.com/books in the US: a books hub with BookTube videos, free audiobooks and YouTube Shopping links to book sales.",
+  "LTK hosted top UK creators in London; Sovrn posted its holiday trending-merchants list; Goodreads' Year in Books is live."
+ ],
+ "competitors": [
+  {
+   "id": "amazon",
+   "name": "Amazon's own tools (OneLink, Associates, Influencer)",
+   "priority": true,
+   "items": [
+    {
+     "title": "Amazon’s 2027 reading predictions: 6 trends that may shape the year in books",
+     "url": "https://www.aboutamazon.com/news/books-and-authors/amazon-2027-book-trends",
+     "source": "aboutamazon.com",
+     "published": "2026-12-10T15:59:00+00:00",
+     "type": "blog",
+     "why": "Amazon is using Kindle and Audible data to set the agenda for 2027 reading. Pages read on Kindle hit a record in 2026, so book demand is healthy going into the new year."
+    }
+   ]
+  },
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "priority": false,
+   "items": [
+    {
+     "title": "Starting a new chapter for books on YouTube",
+     "url": "https://blog.youtube/news-and-events/new-chapter-books-youtube/",
+     "source": "blog.youtube",
+     "published": "2026-12-10T16:00:00+00:00",
+     "type": "blog",
+     "why": "YouTube now has a home for books, and creators can link fans straight to book sales with YouTube Shopping. A big platform wants a slice of book discovery and buying that Amazon, Goodreads and retailer links have owned.",
+     "also": {
+      "source": "Tubefilter",
+      "url": "https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/",
+      "paywall": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "ltk",
+   "name": "LTK (LIKEtoKNOW.it)",
+   "priority": false,
+   "items": [
+    {
+     "title": "LTK hosts leading UK creators at Claridge's for a festive gathering",
+     "url": "https://www.linkedin.com/posts/shopltk_we-brought-together-some-of-the-uks-leading-activity-7536950081074229248-cD1p",
+     "source": "LinkedIn · LTK",
+     "published": "2026-12-11T00:28:49.089000+00:00",
+     "type": "social",
+     "why": "LTK keeps investing in UK creator relationships."
+    }
+   ]
+  },
+  {
+   "id": "sovrn",
+   "name": "Sovrn Compare / Sovrn Commerce",
+   "priority": false,
+   "items": [
+    {
+     "title": "Holiday Commerce Deals & Trending Merchants",
+     "url": "https://www.sovrn.com/blog/christmas-commerce-deals-trending-merchants/",
+     "source": "sovrn.com",
+     "published": "2026-12-10T17:23:26+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "priority": false,
+   "items": [
+    {
+     "title": "Goodreads: Your 2026 Year in Books is live",
+     "url": "https://x.com/goodreads/status/2131120044033847390",
+     "source": "X @goodreads",
+     "published": "2026-12-10T20:13:07.000Z",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

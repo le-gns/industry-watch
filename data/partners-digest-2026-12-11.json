@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-11",
+ "summary": [
+  "impact.com published 2026 growth figures and 14 expert predictions for performance-driven influencer marketing in 2027.",
+  "Chewy said AI-agent (agentic) traffic is showing promise as Q3 sales rose 8.3%."
+ ],
+ "partners": [
+  {
+   "id": "impact",
+   "name": "Impact (impact.com)",
+   "items": [
+    {
+     "title": "impact.com Reports 2026 Growth and Expands Infrastructure for Partnership Commerce",
+     "url": "https://marcommnews.com/impact-com-reports-2026-growth-and-expands-infrastructure-for-partnership-commerce/",
+     "source": "Marketing Communication News",
+     "published": "2026-12-10T08:56:18+00:00",
+     "type": "news",
+     "why": "impact.com is pitching itself as the infrastructure for all partnership sales, creators included."
+    },
+    {
+     "title": "Influencer marketing trends 2027: 14 experts weigh in on the future of performance-driven growth",
+     "url": "https://impact.com/influencer/influencer-marketing-trends-performance-driven-growth/",
+     "source": "impact.com",
+     "published": "2026-12-10T09:16:58+00:00",
+     "type": "blog"
+    }
+   ]
+  },
+  {
+   "id": "chewy",
+   "name": "Chewy",
+   "items": [
+    {
+     "title": "Chewy sees promise in vet clinics, agentic traffic as Q3 sales rise 8.3%",
+     "url": "https://www.digitalcommerce360.com/2026/12/10/chewy-sees-promise-in-vet-clinics-agentic-traffic-as-q3-sales-rise-8-3/",
+     "source": "Digital Commerce 360",
+     "published": "2026-12-10T23:16:53+00:00",
+     "type": "news",
+     "why": "A big retailer is already seeing shoppers arrive via AI agents, not just links and search."
+    }
+   ]
+  }
+ ]
+}
