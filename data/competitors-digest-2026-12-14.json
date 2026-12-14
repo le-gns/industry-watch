@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-14",
+ "summary": [
+  "Quiet for Lasso, URLgenius, Button/Posttap and Amazon's own tools.",
+  "Thailand ordered ISPs to block specific Linktree URLs used to promote gambling; wider access problems hit regular users.",
+  "Landing Cube published a long guide to Amazon Creator Connections (campaigns, commission and tracking)."
+ ],
+ "competitors": [
+  {
+   "id": "linktree",
+   "name": "Linktree",
+   "priority": false,
+   "items": [
+    {
+     "title": "Thailand clarifies Linktree block over online gambling",
+     "url": "https://thethaiger.com/news/national/thailand-clarifies-linktree-gambling-block",
+     "source": "Thaiger",
+     "published": "2026-12-13T06:49:26+00:00",
+     "type": "news",
+     "why": "Thailand meant to block 3 gambling-linked Linktree pages, but users saw wider outages. When one shared link domain gets flagged, everyone on it can suffer, so link reputation is an industry risk."
+    }
+   ]
+  },
+  {
+   "id": "landingcube",
+   "name": "Landing Cube",
+   "priority": false,
+   "items": [
+    {
+     "title": "Amazon Creator Connections for Sellers: Campaigns, Commission and Tracking",
+     "url": "https://landingcube.com/amazon-creator-connections/",
+     "source": "landingcube.com",
+     "published": "2026-12-14T04:06:37+00:00",
+     "type": "blog",
+     "why": "Amazon's program that pays creators extra commission to promote sellers' products keeps getting attention from seller tools."
+    }
+   ]
+  }
+ ]
+}

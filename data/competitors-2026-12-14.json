@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T08:27:39.255468+00:00",
+ "item_count": 8,
+ "feeds_ok": 93,
+ "feeds_failed": 10,
+ "items": [
+  {
+   "title": "YouTube now has a hub for books, too.",
+   "url": "https://tech.yahoo.com/streaming/articles/youtube-now-hub-books-too-212447931.html",
+   "source": "Yahoo Tech",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-13T21:24:47+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "YouTube Launches Dedicated Books Page",
+   "url": "https://manilashaker.com/youtube-launches-dedicated-books-page/",
+   "source": "ManilaShaker",
+   "competitor": "ytshopping",
+   "feed_id": "gn-ytshopping",
+   "type": "news",
+   "published": "2026-12-14T06:12:30+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Amazon Creator Connections for Sellers: Campaigns, Commission and Tracking",
+   "url": "https://landingcube.com/amazon-creator-connections/",
+   "source": "landingcube.com",
+   "competitor": "landingcube",
+   "feed_id": "rss-landingcube-0",
+   "type": "blog",
+   "published": "2026-12-14T04:06:37+00:00",
+   "snippet": "13 min read By Rick Wong Updated Dec 13, 2026 Amazon Creator Connections is how you get Amazon Creators promoting your products for a bonus. You set up an Affiliate+ campaign at 10% commission or more. You pay only on qualifying sales, which mostly means someone clicked a creator’s link and bought w"
+  },
+  {
+   "title": "the best part about winter is having a ready-made excuse to stay in and read",
+   "url": "https://x.com/goodreads/status/2132119854643593593",
+   "source": "X @goodreads",
+   "competitor": "goodreads",
+   "feed_id": "x-goodreads",
+   "type": "social",
+   "published": "2026-12-13T14:26:00.000Z",
+   "snippet": "the best part about winter is having a ready-made excuse to stay in and read"
+  },
+  {
+   "title": "Best New Sci-Fi Books Of 2026, According To Goodreads",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNGh0czZwQkhSSzNvZDZFZzJaQ0JlWUJKaE50NXV4dmRrX1NqcDN1cGhHY3NWZmFNLU5aSGhaYjVMMVhNMW1VUE04MHpqM0pFeXBMUFkwSEhfcFl6VXFvS21jemRHMXZvUDV5LQ?oc=5",
+   "source": "ScreenRant",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-13T20:05:17+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "The Calamity Club wins the Goodreads Choice Award for best audiobook of 2026",
+   "url": "https://foro3d.com/en/2026/diciembre/the-calamity-club-gana-el-goodreads-choice-award-al-mejor-audiolibro-d.html",
+   "source": "Foro3D",
+   "competitor": "goodreads",
+   "feed_id": "gn-goodreads",
+   "type": "news",
+   "published": "2026-12-14T01:57:55+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Pretty Links – URL Shortener, Branded Links, Link Tracking, Affiliate Links & AI Link Management: new version 4.0.19 (was 4.0.18)",
+   "url": "https://wordpress.org/plugins/pretty-link/",
+   "source": "WordPress.org",
+   "published": "2026-12-14T08:27:39.255468+00:00",
+   "snippet": "Last updated 2026-12-11 2:41pm GMT",
+   "competitor": "prettylinks",
+   "feed_id": "wp-pretty-link",
+   "type": "product"
+  },
+  {
+   "title": "Thailand clarifies Linktree block over online gambling",
+   "url": "https://thethaiger.com/news/national/thailand-clarifies-linktree-gambling-block",
+   "source": "Thaiger",
+   "competitor": "linktree",
+   "feed_id": "gn-linktree",
+   "type": "news",
+   "published": "2026-12-13T06:49:26+00:00",
+   "snippet": ""
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-14",
+ "intro": "Quiet Monday after a weekend with little news. The main thread is AI changing how search and shopping pay out: Google charging more for fewer ad clicks, AI agents planning to take a cut of purchases, and brands turning to creators to show up in AI answers. Most retailer feed items were old Prime Day deal posts, so they were dropped. Reddit feeds were rate-limited today, so there is no Reddit section.",
+ "must_reads": [
+  {
+   "title": "Search shrinkflation is setting in, and Google is still the one cashing in",
+   "url": "https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/",
+   "source": "Digiday",
+   "published": "2026-12-14T05:01:00+00:00",
+   "why": "Why it matters for Geniuslink: Google searches are growing fast, but paid-click growth slowed to 8% while each click costs more, as AI answers take over more queries. Fewer clicks leave search, so each click that does reach a store is worth more, and sending it to the right store matters more."
+  },
+  {
+   "title": "AI Agent Startups Face The Muse-ic; Can AI Finally Make Meta's Message-Based Marketing Dreams Reality?",
+   "url": "https://www.adexchanger.com/daily-news-roundup/monday-14122026/",
+   "source": "AdExchanger",
+   "published": "2026-12-14T05:03:00+00:00",
+   "why": "Why it matters for Geniuslink: the AI agent startup Instinct says it could take a 20–30% fee on purchases its agent books, and Meta is pushing its own agent in messaging apps. AI agents want to be the middleman that earns on a sale, which is the job affiliate links do today."
+  },
+  {
+   "title": "Agencies race to stay ahead of demand for AI visibility creator marketing fixes",
+   "url": "https://digiday.com/marketing/agencies-race-to-stay-ahead-of-demand-for-ai-visibility-creator-marketing-fixes/",
+   "source": "Digiday",
+   "published": "2026-12-14T05:01:00+00:00",
+   "why": "Why it matters for Geniuslink: brands are spending more on creators and retail sites like Walmart to get mentioned in AI answers, and Publicis set up a 60-person unit just for this. Creators are becoming a route into AI search, so their links and content carry more weight with brands."
+  },
+  {
+   "title": "The 231 Creator Economy Acquisitions of 2026",
+   "url": "https://www.netinfluencer.com/creator-economy-acquisitions-2026/",
+   "source": "Net Influencer",
+   "published": "2026-12-13T19:46:00+00:00",
+   "why": "Why it matters for Geniuslink: 209 buyers, including Apple, Adobe, OpenAI and Canva, bought creator economy companies this year. Big platforms are buying creator tools, so the tools creators use to link and earn may consolidate quickly."
+  },
+  {
+   "title": "70% of Americans get news from search, but only 12% prefer it, Pew finds",
+   "url": "https://ppc.land/70-of-americans-get-news-from-search-but-only-12-prefer-it-pew-finds/",
+   "source": "PPC Land",
+   "published": "2026-12-13T20:42:00+00:00",
+   "why": "Why it matters for Geniuslink: most people still find things through search even though few prefer it. Search is a habit rather than a love, which leaves room for AI tools and social feeds to take over discovery."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Creator economy & social platforms",
+   "items": [
+    {
+     "title": "Algorithmic feeds fuel regret among US social media users",
+     "url": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/",
+     "source": "Social Media Today",
+     "published": "2026-12-13T23:20:00+00:00"
+    },
+    {
+     "title": "YouTube adds GIFs in comments on mobile",
+     "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
+     "source": "Social Media Today",
+     "published": "2026-12-14T00:33:00+00:00"
+    },
+    {
+     "title": "231 creator economy acquisitions: what brands should check",
+     "url": "https://www.contentgrip.com/creator-economy-acquisitions/",
+     "source": "ContentGrip",
+     "published": "2026-12-14T04:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Affiliate industry & marketing",
+   "items": [
+    {
+     "title": "Media Buying Briefing: Q4 ad activity is ending on a soft note, which doesn't bode well for 2027",
+     "url": "https://digiday.com/media-buying/media-buying-briefing-q4-ad-activity-is-ending-on-a-soft-note-which-doesnt-bode-well-for-2027/",
+     "source": "Digiday",
+     "published": "2026-12-14T05:01:00+00:00"
+    },
+    {
+     "title": "AI is giving in-house marketing teams a bigger role – and agency fees are paying the price",
+     "url": "https://digiday.com/marketing/ai-is-giving-in-house-marketing-teams-a-bigger-role-and-agency-fees-are-paying-the-price/",
+     "source": "Digiday",
+     "published": "2026-12-14T05:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Books & publishing",
+   "items": [
+    {
+     "title": "Amazon Kindle Will Stop Working In India After Feb 2027",
+     "url": "https://trak.in/stories/amazon-kindle-india-exit-2027-readers-authors-impact/",
+     "source": "Trak.in",
+     "published": "2026-12-13T03:40:00+00:00",
+     "summary": "Follow-up to the 2 Dec news: from 27 Feb 2027 Indian readers buy on Amazon.com in dollars, and self-published Indian authors lose a local discovery and Kindle Unlimited income channel."
+    }
+   ]
+  }
+ ]
+}
