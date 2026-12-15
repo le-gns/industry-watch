@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-15",
+ "summary": [
+  "Awin's Adam Ross says affiliate should stop infighting and take on big tech.",
+  "Partnerize tells publishers to ask to be paid for influencing sales even without a click.",
+  "Walmart's Creator Program got consumer press: a new creator made about $1,200 in sales in four days.",
+  "Best Buy and Google are putting hands-on Gemini demos in select stores."
+ ],
+ "partners": [
+  {
+   "id": "awin",
+   "name": "AWIN",
+   "items": [
+    {
+     "title": "Affiliate must stop fighting itself and take on big tech, says Awin's Adam Ross",
+     "url": "https://hellopartner.com/affiliate-must-stop-fighting-itself-and-take-on-big-tech-says-awins-adam-ross/",
+     "source": "Hello Partner",
+     "published": "2026-12-14T10:29:10+00:00",
+     "type": "news",
+     "why": "A big network is saying the real threat is big tech platforms, not other affiliates."
+    }
+   ]
+  },
+  {
+   "id": "partnerize",
+   "name": "Partnerize",
+   "items": [
+    {
+     "title": "Publishers, tell your advertisers: If our work helps shoppers choose your products, we expect to be paid for it even when they never click our link. You have le\u2026",
+     "url": "https://www.linkedin.com/posts/partnerize_affiliatemarketing-publishermonetization-activity-7538249346627321856-zu2H",
+     "source": "LinkedIn \u00b7 Partnerize",
+     "published": "2026-12-14T14:31:38.135000+00:00",
+     "type": "social",
+     "why": "If AI and zero-click shopping grow, the industry is pushing for credit beyond the click."
+    }
+   ]
+  },
+  {
+   "id": "walmart",
+   "name": "Walmart (US)",
+   "items": [
+    {
+     "title": "Woman Joins Walmart's Creator Program and Doesn't Even Notice Her First Sale. Four Days After Signing Up, She Checks Her Dashboard: 'Somebody Pinch Me'",
+     "url": "https://www.aol.com/articles/woman-joins-walmarts-creator-program-130000000.html",
+     "source": "AOL.com",
+     "published": "2026-12-14T13:13:20+00:00",
+     "type": "news",
+     "also": {
+      "source": "RadarOnline",
+      "url": "https://radaronline.com/p/woman-walmarts-creator-program-signing-up-checks-dashboard-somebody-pinch-me/",
+      "paywall": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "bestbuy",
+   "name": "Best Buy (US)",
+   "items": [
+    {
+     "title": "We've teamed up with Google to bring hands-on Gemini experiences to select Best Buy stores. Rather than just telling people what AI can do, we're giving shopper\u2026",
+     "url": "https://www.linkedin.com/posts/best-buy_weve-teamed-up-with-google-to-bring-hands-on-activity-7538336112700837889-Bv7l",
+     "source": "LinkedIn \u00b7 Best Buy",
+     "published": "2026-12-14T20:16:24.778000+00:00",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-15",
+ "summary": [
+  "Quiet for Lasso, URLgenius, Button/Posttap and Amazon's own tools.",
+  "LTK says 485+ of its creators have earned $1M+ to date in its 2026 recap.",
+  "Lnk.Bio now lets users embed forms on their link-in-bio pages.",
+  "YouTube and Canva teamed up so creators can publish Shorts templates straight to YouTube."
+ ],
+ "competitors": [
+  {
+   "id": "ltk",
+   "name": "LTK (LIKEtoKNOW.it)",
+   "priority": false,
+   "items": [
+    {
+     "title": "2026, unwrapped. \u2728 Another year of creators building businesses, brands investing in creators and shoppers turning to creators for inspiration. \u2022 485+ LTK Creat\u2026",
+     "url": "https://www.linkedin.com/posts/shopltk_2026-unwrapped-another-year-of-creators-activity-7538305259656359937-WCRw",
+     "source": "LinkedIn \u00b7 LTK",
+     "published": "2026-12-14T18:13:48.840000+00:00",
+     "type": "social",
+     "why": "LTK leans on big creator earnings numbers to recruit. Creator-commerce platforms are competing hard for top creators."
+    }
+   ]
+  },
+  {
+   "id": "shopmy",
+   "name": "ShopMy",
+   "priority": false,
+   "items": [
+    {
+     "title": "Lauren Santo Domingo, Morgan Stewart McGraw, and Laila Gohar Toast ShopMy\u2019s First Holiday Market",
+     "url": "https://culturedmag.com/article/2026/12/14/parties-fashion-shopmy-holiday-market-vip-preview/",
+     "source": "Cultured Mag",
+     "published": "2026-12-14T18:41:39+00:00",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "id": "lnkbio",
+   "name": "lnk.bio",
+   "priority": false,
+   "items": [
+    {
+     "title": "\ud83d\udcdd Turn your link in bio into an interactive experience! You can now embed forms from forms.app directly on your LnkBio page to collect leads, feedback, survey r\u2026",
+     "url": "https://www.linkedin.com/posts/lnkbio_embed-formsapp-forms-on-your-lnkbio-page-activity-7538464475671171072-whHx",
+     "source": "LinkedIn \u00b7 Lnk.Bio",
+     "published": "2026-12-15T04:46:28.896000+00:00",
+     "type": "product",
+     "why": "Link-in-bio tools keep adding features to keep visitors on their own pages."
+    }
+   ]
+  },
+  {
+   "id": "ytshopping",
+   "name": "YouTube Shopping",
+   "priority": false,
+   "items": [
+    {
+     "title": "Canva + YouTube Shorts just teamed up skip \ud83e\udd1d the blank slate, remix templates made for Shorts, and publish straight to YouTube in a single click. check out templates here \u27a1\ufe0f https://t.co/fuOuBPGp2h",
+     "url": "https://x.com/YouTubeCreators/status/2132612562730545164",
+     "source": "X @YouTubeCreators",
+     "published": "2026-12-14T23:03:51.000Z",
+     "type": "social"
+    }
+   ]
+  }
+ ]
+}

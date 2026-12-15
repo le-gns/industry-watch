@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-15",
+ "intro": "A fairly quiet Monday news cycle. Reddit feeds were rate-limited today, so no Reddit items.",
+ "must_reads": [
+  {
+   "title": "Phia Affiliate Attribution Allegations Deepen After New Bloomberg Report",
+   "url": "https://www.affiversemedia.com/phia-affiliate-cookie-stuffing-allegations/",
+   "source": "Affiverse Media",
+   "published": "2026-12-14T11:31:20+00:00",
+   "why": "Why it matters for Geniuslink: New reporting says a shopping tool may have claimed credit for sales it didn't drive. Trust in who gets credit for a sale is the core of affiliate, so expect brands and networks to check tracking harder."
+  },
+  {
+   "title": "E-bike lawsuit could test whether Amazon is liable for what its AI shopping assistant says",
+   "url": "https://www.geekwire.com/2026/e-bike-lawsuit-could-test-whether-amazon-is-liable-for-what-its-ai-shopping-assistant-says/",
+   "source": "GeekWire",
+   "published": "2026-12-14T20:53:43+00:00",
+   "why": "Why it matters for Geniuslink: A lawsuit argues Amazon is responsible for what its AI shopping assistant tells shoppers. If AI assistants become the 'voice' of the store, how products get recommended (and who gets paid) is up for grabs."
+  },
+  {
+   "title": "CreatorIQ affiliate sales up 302% while creator payments stay flat",
+   "url": "https://hellopartner.com/creatoriq-affiliate-sales-up-302-while-creator-payments-stay-flat/",
+   "source": "Hello Partner",
+   "published": "2026-12-14T09:56:59+00:00",
+   "why": "Why it matters for Geniuslink: Brands on CreatorIQ are paying creators more through commission links and less through flat fees. More money riding on links makes link performance matter more for creators."
+  },
+  {
+   "title": "Amex Offers move into ChatGPT, and the assistant can push them",
+   "url": "https://hellopartner.com/amex-offers-move-into-chatgpt-and-the-assistant-can-push-them/",
+   "source": "Hello Partner",
+   "published": "2026-12-14T10:28:39+00:00",
+   "why": "Why it matters for Geniuslink: American Express is putting merchant deals inside ChatGPT. AI chat is becoming a new place where shopping offers are shown, alongside search and social."
+  },
+  {
+   "title": "TikTok Shop Confirms 2027 Expansion to Canada and South Korea",
+   "url": "https://www.affiversemedia.com/tiktok-shop-canada-south-korea-launch-2027/",
+   "source": "Affiverse Media",
+   "published": "2026-12-15T08:10:22+00:00",
+   "why": "Why it matters for Geniuslink: TikTok Shop plans to launch in South Korea (March 2027) and Canada (first half of 2027). Platforms keep building their own in-app shopping, which competes with creators sending fans to outside stores."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Amazon & retailer programs",
+   "items": [
+    {
+     "title": "GiftList Launches a Creator Program to Help People Earn from Their Gift Guides",
+     "url": "https://www.detroitnews.com/press-release/story/210476/giftlist-launches-a-creator-program-to-help-people-earn-from-their-gift-guides/",
+     "source": "The Detroit News",
+     "published": "2026-12-14T13:42:49+00:00",
+     "summary": "GiftList launched a creator program so people can earn from their gift guides."
+    }
+   ]
+  },
+  {
+   "name": "Affiliate industry",
+   "items": [
+    {
+     "title": "What to Expect From Affiliate Marketing in 2027: The Moon Partners View",
+     "url": "https://www.affiversemedia.com/affiliate-marketing-trends-2027-moon-partners/",
+     "source": "Affiverse Media",
+     "published": "2026-12-14T13:16:18+00:00",
+     "summary": "Moon Partners' outlook on affiliate marketing for 2027."
+    },
+    {
+     "title": "Everflow Pay Goes Local to Pay Global: Fund, Hold, and Pay Out in Your Own Currency",
+     "url": "https://www.affiversemedia.com/everflow-pay-local-currency-wallets/",
+     "source": "Affiverse Media",
+     "published": "2026-12-14T16:28:25+00:00",
+     "summary": "Everflow now lets brands hold and pay partners in EUR, GBP, AUD and MXN."
+    },
+    {
+     "title": "Is AI Recommending Your Brand? Why It Matters to be Part of the Answer (Guest Post)",
+     "url": "https://thepma.org/is-ai-recommending-your-brand-why-it-matters-to-be-part-of-the-answer-guest-post/",
+     "source": "Performance Marketing Association",
+     "published": "2026-12-14T13:28:18+00:00",
+     "summary": "Performance Marketing Association guest post on why brands want to show up in AI chatbot answers."
+    }
+   ]
+  },
+  {
+   "name": "Creator economy & social platforms",
+   "items": [
+    {
+     "title": "Disney+ will soon include TikTok videos from fans and creators",
+     "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+     "source": "TechCrunch",
+     "published": "2026-12-14T18:17:53+00:00",
+     "summary": "Disney+ will show fan and creator TikTok videos, starting with Avengers: Doomsday."
+    },
+    {
+     "title": "Instagram Launches Algorithm Podcast in Australia Ahead of Feed Opt-Out Rules",
+     "url": "https://www.netinfluencer.com/instagram-launches-algorithm-podcast-in-australia-ahead-of-feed-opt-out-rules/",
+     "source": "Net Influencer",
+     "published": "2026-12-14T14:55:52+00:00",
+     "summary": "Instagram launched a podcast explaining its algorithm as Australia prepares to let users opt out of algorithmic feeds."
+    },
+    {
+     "title": "Meta Launches Edits Plus Subscription, Free Cloud Tier for Creators",
+     "url": "https://www.netinfluencer.com/meta-launches-edits-plus-subscription-free-cloud-tier-for-creators/",
+     "source": "Net Influencer",
+     "published": "2026-12-14T14:54:19+00:00",
+     "summary": "Meta's Edits video app gets a $4.99/month tier with 200GB storage."
+    },
+    {
+     "title": "Short Dramas Lead Creator Growth in TikTok\u2019s 2027 Trend Report",
+     "url": "https://www.netinfluencer.com/short-dramas-lead-creator-growth-in-tiktok-2027-trend-report/",
+     "source": "Net Influencer",
+     "published": "2026-12-14T15:40:33+00:00",
+     "summary": "Short dramas had the fastest creator growth on TikTok One, per TikTok's 2027 trend report."
+    },
+    {
+     "title": "2026InReview: Bigger budgets, shorter fame cycles: The changing economics of influencer marketing",
+     "url": "https://www.exchange4media.com/influence-zone-news/2026inreview-bigger-budgets-shorter-fame-cycles-the-changing-economics-of-influencer-marketing-161318.html",
+     "source": "Exchange4Media",
+     "published": "2026-12-15T04:31:43+00:00"
+    }
+   ]
+  },
+  {
+   "name": "AI search & shopping",
+   "items": [
+    {
+     "title": "Google has Started Showing How Many Clicks a Site Gets From AI Overviews: What Has Changed in Search Console",
+     "url": "https://incrypted.com/en/click-analytics-ai-search-search-console/",
+     "source": "Incrypted",
+     "published": "2026-12-14T13:50:16+00:00",
+     "summary": "Search Console reportedly now shows clicks a site gets from AI Overviews."
+    },
+    {
+     "title": "2027 predictions",
+     "url": "https://www.growth-memo.com/p/2027-predictions",
+     "source": "Growth Memo (Kevin Indig)",
+     "published": "2026-12-14T12:05:20+00:00",
+     "summary": "Kevin Indig's 2027 predictions: AI Mode by default, zero-click rates, AI referral traffic, agentic shopping."
+    },
+    {
+     "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "source": "TechCrunch",
+     "published": "2026-12-14T17:00:00+00:00",
+     "summary": "Google's new Gemini agent can do tasks for users in the US, Canada, Australia and South Korea.",
+     "also": {
+      "source": "The Information",
+      "url": "https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app",
+      "paywall": true
+     }
+    },
+    {
+     "title": "NRF increases focus on agentic commerce public policy",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE9ranVQZ1V1R1lQbUM0UGs3bjVVMTJpZ2dPZHBCN1ZqMHBmQ2pzdmplS0I5SnlaWDVnN1liTXV3T1NWTVZQUllKbjlaVWlnMjM0eXBJX3FHZVhWWjN0Wi1DUk9JOXJpczU4R0hmUGhUeHdMZjJrTnlVdzM2Z0dMQ0VPYW5sYmhuWVY3RUo1VU9seXlz?oc=5",
+     "source": "Retail Dive",
+     "published": "2026-12-14T16:54:54+00:00",
+     "summary": "US retailers' trade group is stepping up lobbying on rules for AI agents that shop for people."
+    },
+    {
+     "title": "Why Zoom is betting creator partnerships can lift its standing in AI search",
+     "url": "https://digiday.com/podcasts/why-zoom-is-betting-creator-partnerships-can-lift-its-standing-in-ai-search/",
+     "source": "Digiday",
+     "published": "2026-12-15T05:01:00+00:00",
+     "summary": "Zoom is testing long-term creator deals to get cited more by AI chatbots."
+    },
+    {
+     "title": "People Inc. is turning its publisher authority into an AI visibility business",
+     "url": "https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/",
+     "source": "Digiday",
+     "published": "2026-12-15T05:01:00+00:00",
+     "summary": "People Inc. is selling 'Imprint', a service to help brands show up in AI answers."
+    },
+    {
+     "title": "Dow Jones tests ChatGPT ads to reach new audiences",
+     "url": "https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/",
+     "source": "Digiday",
+     "published": "2026-12-15T05:01:00+00:00",
+     "summary": "Dow Jones is testing paid ads in ChatGPT to make up for falling search traffic."
+    },
+    {
+     "title": "When Ads Enter The Chat",
+     "url": "https://www.adexchanger.com/adexchanger-talks/when-ads-enter-the-chat/",
+     "source": "AdExchanger",
+     "published": "2026-12-15T06:00:59+00:00"
+    },
+    {
+     "title": "Brandtech launches AI index tracking creators in ChatGPT",
+     "url": "https://itbrief.co.uk/story/brandtech-launches-ai-index-tracking-creators-in-chatgpt",
+     "source": "IT Brief UK",
+     "published": "2026-12-14T13:56:49+00:00"
+    },
+    {
+     "title": "The Death of the Click",
+     "url": "https://brandequity.economictimes.indiatimes.com/news/digital/the-death-of-the-click/136746498",
+     "source": "ET BrandEquity",
+     "published": "2026-12-15T04:39:07+00:00"
+    },
+    {
+     "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "source": "TechCrunch",
+     "published": "2026-12-14T20:41:52+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Books & publishing",
+   "items": [
+    {
+     "title": "It\u2019s sapphic summer baby: how BookTok took \u2018sapphic\u2019 mainstream",
+     "url": "https://qnews.com.au/its-sapphic-summer-baby-how-booktok-took-sapphic-mainstream/",
+     "source": "QNews",
+     "published": "2026-12-14T08:41:55+00:00",
+     "summary": "How BookTok pushed 'sapphic' romance into the mainstream."
+    }
+   ]
+  }
+ ]
+}
